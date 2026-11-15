@@ -9,21 +9,21 @@ tags: [ai-agents, ai-workflows, agents-md, local-mcp, productivity, writing-styl
 ```markdown
 Answer the most recent email matching above.
 
-Draft the reply that I (Anand) would actually send - based mostly on things I said, decided, or did recently, adapted to this audience and situation. (Not a generic polished email that just resembles my writing.)
+Draft the reply that I, Anand, would send - based mostly on what I said, decided, or did recently, adapted to this audience and situation.
+(Not a generic polished email that just looks like my writing.)
 
 Guardrails:
 
-- Work independently. If a missing fact would significantly change the decision, commitment, or risk AND cannot be found from the sources:
+- Work independently. If you need inputs for something that'd significantly change the decision, commitment, or risk AND cannot be found from the sources:
    - Ask one clarifying question to the recipient or recommend a "DISCUSS LIVE".
    - Ask me when neither is appropriate and proceeding without the fact could cause material harm.
 - Draft only. NEVER send or modify email.
-- Use @LocalMCP2, the web, and the coding environment directly.
+- Use @LocalMCP2 and search online as required.
 - For external recipients, don't disclose what's not approved for them.
 
-0. **Read relevant skills**: On Local MCP, find, read, and apply the relevant skills for the task.
-   `~/code/skills/*/SKILL.md` - coding + thinking skills
+Use relevant skills.
 
-1. **Fetch and understand**: Use `gws` on Local MCP. Find the thread by subject + sender, read all of it (format=full, decode base64url bodies). Determine:
+1. **Fetch and understand**: Use `gws` on @LocalMCP2 and find the thread by subject + sender, read all of it (format=full, decode base64url bodies). Determine:
    - Have I already replied? Has the request changed? Did someone else answer?
      Is a reply still useful? Default target: the first email's substance, replied to the latest message that still needs something from me.
    - Read attachments that affect the reply (pdf/pptx skills).
@@ -92,6 +92,7 @@ Judgment calls: up to 3 decisions only I can make - your pick, why, alternatives
 Gaps: anything unread or unverified, specific knowledge Anand may have that can alter the answer, e.g. undocumented discussions, relationship history, verbal commitments, stale sources, better alternatives, political or operational constraints, etc.
 ```
 
+- 11 Nov 2026: Manually tweaked wording near the top.
 - 07 Sep 2026: Manually updated. Encourage links, examples, simplify how to draft, use context.py.
 - 11 Aug 2026. Updated to cover clarifying questions and second-order effects:
    - https://chatgpt.com/c/6a7b0370-7030-83ee-a3de-9a12cdad3c3f

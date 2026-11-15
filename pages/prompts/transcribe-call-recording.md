@@ -1,7 +1,7 @@
 ---
 title: Transcribe call recording
 date: "2025-09-10T07:05:28Z"
-lastmod: "2025-12-14T12:55:14Z"
+lastmod: "2026-11-12T15:30:00Z"
 classes: wrap-code
 description: Transcribe call recordings guessing speaker names, including timestamps, translation, bolds key phrases, cleans up verbal tics.
 tags: [google-ai-studio, transcription, prompt-engineering, audio-analysis]
@@ -21,4 +21,5 @@ Break it into LOGICAL paragraphs, each paragraph with a **Speaker**: [Timestamp]
 Guess speaker names. If unsure, use **Unsure**: ...
 **Make key points / takeaways / memorable statements bold**.
 **I repeat: Transcribe EVERY part of the conversation. Don't miss any turns.**
+Reply with ONLY the transcript, starting directly with the first speaker line. No title, introduction, notes, plan, draft, summary or reasoning.
 ```

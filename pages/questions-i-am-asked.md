@@ -1,12 +1,43 @@
 ---
 title: Questions I am asked
 description: Questions people ask me, and my answers.
-tags: [ai-agents, llms, education, data-visualization]
+tags: [ai-agents, llms, agentic-workflows, education]
 ---
 
 # Questions I am asked
 
 Questions people ask me, with names, organizations, and exact dates removed.
+
+## Week ending 15 Nov 2026 {#week-ending-2026-11-15}
+
+- **Question**: How do I turn an AI-generated sports highlights video into an engaging story? Asked after showing a montage with factual captions, music, and selected American football clips.\
+  **Answer**: Start with the story, not the clips. "A child carrying jam encounters an animal" has more information, but "Little Red Riding Hood meets the big bad wolf" tells a story. Make the captions carry the narrative, then select scenes and music to support it.
+- **Question**: Do threats work better than rewards when prompting LLMs? Asked while I explained behavioral benchmarks behind my LLM Psychologist title.\
+  **Answer**: No. The stick is much worse. In my experiments, threatening models worsened performance for roughly 80% of them; incentives also hurt most models, but somewhat less. Smarter models are less affected. Test prompting advice against actual models and problems instead of assuming human psychology applies.
+- **Question**: Are students increasingly worried about their job prospects because of AI? Asked while comparing enterprise AI adoption with what students were experiencing in the employment market.\
+  **Answer**: Not structurally, from what I see. Students worried about placements before AI, during COVID, and during economic downturns. AI gives that anxiety a new anchor. The actual employment evidence is mixed, and I don't have enough data to confidently attribute changes to AI.
+- **Question**: Should I build a Cloudflare connector for AI agents? Asked after building a Flutter CRM in six hours without writing code and considering what infrastructure to integrate next.\
+  **Answer**: No. Cloudflare already has excellent connectors. I disabled its MCP because the CLI was so good. Don't compete with people who are already doing an excellent job. Compete with the rubbish. SAP, Darwinbox, Concur—making clunky enterprise software accessible through agents is worth exploring.
+- **Question**: Can small niche businesses still survive when AI giants can do so much? Asked while considering whether independent businesses could compete with increasingly capable frontier agents.\
+  **Answer**: Yes. Small teams can now do enormous things. But intelligence and domain knowledge are becoming cheap, so they're weaker defenses. Build around assets AI cannot easily copy: customer trust, relationships, exclusive resources, licenses, regulation, and reputation.
+- **Question**: But shouldn't students at least learn to verify what agents produce? Asked after I described designing TDS around capabilities agents cannot already perform.\
+  **Answer**: If an agent can verify it, there's no point learning that either. Test whether agents can perform the verification, not just the original task. That boundary keeps shifting, so what we teach must shift with it.
+- **Question**: Should countries accelerate AI development or slow down when governments disagree about its risks? Asked at the opening of an SUTD guest lecture about conflicting national approaches to AI governance.\
+  **Answer**: I don't spend much time deciding what the world should do. I'm a tiny cog and cannot meaningfully control the global race. I can control how quickly I learn and use AI, so I'm going fast. That doesn't make the safety question unimportant; it's a question I don't have much influence over.
+- **Question**: What should programmers learn to stay competitive? Asked through the audience's questions after seeing an agent complete a week-long data-science examination in minutes.\
+  **Answer**: Programming is not what programmers need to learn. Maybe knowing what to program is important. Play with lots of programs, discover which ideas work and which don't. Stop programming. Continue creating programs like crazy.
+- **Question**: Which industries offer the best opportunities for students learning data science? Asked through the audience's questions about careers as AI becomes better at conventional data-science work.\
+  **Answer**: Look for industries where data is heavily underutilized, especially physical data. I'd bet on manufacturing and logistics over the next few years. Banking and other established digital sectors already use a lot of their easy-to-access data. Video, audio, and telemetry are harder to collect and have more room for growth.
+- **Question**: How do we demonstrate that students have actually learned something in an AI-native course? Asked while planning to use videos and repeated assessments as evidence of learning for academic stakeholders.\
+  **Answer**: Don't assume measurable learning is the only measure of course effectiveness. If a skill is measurable and trainable, an agent may learn it too. Broaden what counts: discovery, exposure, judgment, and changes in how students approach problems. Mine their attempts and discussions for evidence, including things that resist easy quantification.
+- **Question**: Should we create a centralized skills repository so future instructors can reproduce our AI-generated assessments? Asked while planning for course continuity if new teaching assistants or instructors take over TDS.\
+  **Answer**: Maybe, but the material already exists across our repositories. First point good agents at those repositories and see what they cannot figure out. That tells us what actually needs reorganizing. Don't build another repository just because the existing material looks scattered.
+- **Question**: Should we scale a container-based interactive learning application into our main exam portal? Asked after proposing a KodeKloud-style interface with runnable files, exercises, and agent-generated questions.\
+  **Answer**: Don't worry about scaling. Put one question into GA5 and experiment. Don't productionize it for a year. Discover what the right learning experience and assessment design should be; by then agents will probably rebuild the software cheaply. Knowing what to build matters more than preserving what you built.
+- **Question**: What does "review" mean in specifying, reviewing, and verifying agent work? Asked while I explained techniques extracted from my ChatGPT conversations for managing agent workflows.\
+  **Answer**: Review is how I change the agent's direction after seeing what it produces. I may reframe the question, replace assumptions, choose among alternatives, correct what I meant, or push an agent past its hesitation. It's not just checking progress; it's steering the work.
+- **Question**: What should we tell students who ask what they're learning and what we'll teach in live sessions? Asked during TDS course ideation after students complained that unfamiliar assessments didn't identify specific tools or skills.\
+  **Answer**: Tell them to figure it out. Learning is a choice; one question can teach different people different things. We create an environment in which they can learn, not a fixed list of facts to transmit. They can ask an agent to infer the intended learning. Part of the lesson is learning to deal with something they've never seen before.
 
 ## Week ending 08 Nov 2026 {#week-ending-2026-11-08}
 
