@@ -71,6 +71,9 @@ This week, I learned:
 - I said **"LLMs can probably remember 20, 30 things. If you give them 1,000 things, they will almost certainly forget"** while discussing spreadsheet classification.\
   **Correction**: LLMs do not have a fixed memory ceiling of 20–30 items. Modern long-context models can process thousands of examples or records within a single prompt. However, accuracy depends on the model, context length, task complexity, and number of items requiring attention. For classifying 1,000 records, I should compare direct prompting, batched classification, and embedding-based classification against a human-labeled sample rather than assume direct prompting will fail. [Google: Long context](https://ai.google.dev/gemini-api/docs/long-context) · [OpenAI: Optimizing LLM accuracy](https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy)\
   **MEDIUM · FALSE**
+
+  ![](https://files.s-anand.net/images/2026-11-01-til-ai-remembers-20-30-things.avif)
+
 - I described drawing by tilting a mobile phone as **"Your mobile phone's tilting as a Gyroscope basically"** while discussing an educational exercise.\
   **Correction**: A gyroscope measures angular velocity, not absolute tilt. Phone orientation is typically obtained through sensor fusion using the accelerometer, gyroscope, and sometimes magnetometer. An accelerometer can estimate tilt relative to gravity when the device is stationary; a gyroscope helps track rotation. For a browser-based tilt-drawing exercise, DeviceOrientationEvent exposes orientation angles, rather than raw gyroscope readings. [Android: Motion sensors](https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion) · [MDN: Device orientation](https://developer.mozilla.org/en-US/docs/Web/API/DeviceOrientationEvent)\
   **LOW · OVERSTATED**

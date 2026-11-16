@@ -62,3 +62,7 @@ On the other hand, the Telugu movie [Liger (2022)](https://www.imdb.com/title/tt
 In [Sarkaru Vaari Paata](https://youtu.be/zURhyj3nM8g?t=7175), "there are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use..." -- which GitHub Copilot auto-completed without my having to prompt it!
 
 ![](https://files.s-anand.net/images/newspaper-sarkaru-vaari-paata.avif)
+
+In [Aaryan](https://en.wikipedia.org/wiki/Aaryan_(film)) - where the tech was fairly realistic - this is what passes for a Python program:
+
+![](https://files.s-anand.net/images/screenshot-aaryan-tamil-film.avif)

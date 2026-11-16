@@ -284,7 +284,9 @@ Style: expressive characters, comic-style ALL CAPS.
 Prefer pictures over words.
 No need to cover everything - just one key item is enough - e.g. the funniest, most important, or most surprising point.
 Convey the INTENT of the point. An apt analogy that visually communicates instantly might work better than a literal depiction.
-Keep it funny. The strip itself should make readers laugh.
+Think about how great cartoonists convey complex ideas humorously in a single panel.
+Keep it FUNNY. The strip itself should make readers laugh.
+Keep it SIMPLE. One glance, even without any text, is enough to evoke the laugh.
 ```
 
 ## Comic suggestions
