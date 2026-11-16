@@ -15,6 +15,12 @@ Prompt fragments useful to add to other prompts.
 As you analyze, note any interesting findings (patterns, anomalies, alternate perspectives, future explorations) in notes-v1.md.
 ```
 
+## ASD-STE-100 Simple English
+
+```markdown
+Write very clearly and simply, like the UK Govt Comms / ASD-STE-100, for an audience that doesn't know our discussion and forgets what they said or heard.
+```
+
 ## Best practices and ancient wisdom
 
 ```markdown
