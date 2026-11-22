@@ -9,7 +9,7 @@ tags: [prompt-engineering, generative-ai, enterprise-ai, data-science, decision-
 ```markdown
 Find the best ideas for my next occasional email to CIOs and senior technology/data leaders.
 
-Use relevant skills from @LocalMCP2 - expert-lens, ideation-protocol, blind-spot, anand-objectives, ...
+Use @LocalMCP2 and relevant skills: expert-lens, ideation-protocol, blind-spot, anand-objectives, ...
 
 ## 1. Calibrate the newsletter
 

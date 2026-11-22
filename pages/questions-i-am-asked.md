@@ -1,12 +1,59 @@
 ---
 title: Questions I am asked
 description: Questions people ask me, and my answers.
-tags: [ai-agents, llms, agentic-workflows, education]
+tags: [llms, ai-agents, verification, education]
 ---
 
 # Questions I am asked
 
 Questions people ask me, with names, organizations, and exact dates removed.
+
+## Week ending 22 Nov 2026 {#week-ending-2026-11-22}
+
+- **Question**: Is the LLM actually seeing the image? Asked after seeing LLMs recognize Base64-encoded images.\
+  **Answer**: No. The prompt gives it a Base64-encoded PNG and says, "Do not use any tools. Reconstruct the pixel grid ... Tell me what the image shows, and then give your confidence." It's not even multiple choice!
+- **Question**: Should we make AI deterministic to make verification easier? Asked after seeing AI generate incorrect CAD models that looked right.\
+  **Answer**: If I can specify the exact output, I've already solved the problem, no? Specify what MUST be true about the output. Check those. Add checks as we find mistakes. Checking should be much easier than doing.
+- **Question**: How do we decide what to check? Asked while discussing verification of AI-generated CAD models.\
+  **Answer**: Ask an expert. Ask an agent. Keep adding checks based on mistakes we make.
+- **Question**: Should we use AI to optimize video compression? Asked while trying to reduce browser-recorded video sizes.\
+  **Answer**: Maybe not yet. The biggest difference comes from what quality you're OK with. Then, which algorithm. Then, library. Tweaking parameters for each video helps less.
+- **Question**: When do you use ChatGPT vs Claude? Asked while comparing how we use AI.\
+  **Answer**: If I know what I want, ChatGPT. If I don't, Claude. Claude has better taste, especially in UI design. ChatGPT follows my instructions on MY writing style better. Also, ChatGPT for data analysis and back-end work. Gemini for quick answers.
+- **Question**: How do you discover what you don't know AI can do? Asked while discussing new AI use cases.\
+  **Answer**: Get interns to experiment without telling them what to build. Someone turns a phone into a musical instrument and I start thinking about detecting vibrations in machines. Many of my exam questions are, frankly, ways of getting students to generate ideas for me.
+- **Question**: Do you have to give AI the same prompt every time? Asked while discussing recurring personal tasks.\
+  **Answer**: I just say, "See how we did it last time and do the same." Or ask it to save the instructions.
+- **Question**: How do we tell whether students think independently or use AI? Asked while designing an experiment on student behavior.\
+  **Answer**: Record their camera and full screen, with consent. Let's first try it ourselves, pretending to be students with different levels of AI expertise. See if we can infer what happened from the recordings and whether the questions need revision.
+- **Question**: Can Claude operate After Effects and Premiere Pro? Asked while trying to automate syncing animations with voiceovers.\
+  **Answer**: Yes, but it's hard. It's probably easier to get Claude to create the entire video. Why does it even need After Effects?
+- **Question**: If everyone uses AI, how do we decide whom to hire? Asked after I suggested students get agents to code.\
+  **Answer**: In a picture story assignment, lots of students came up with stories about children adopting dogs. One came up with a lovely social satire. I'd hire THAT person. I don't particularly care how well you draw or code. What did you decide to draw? What did you decide to code?
+- **Question**: How can a novice help an agent that knows more than them? Asked while discussing what fresh graduates can contribute.\
+  **Answer**: Get the agent to interview the expert directly. Why go through you? If YOU are the end user, tell it how you want to feel when using the application. Let it figure out what to build.
+- **Question**: How do you verify something without a specification? Asked while debating the importance of specification vs verification.\
+  **Answer**: Did you write a specification for the browser you downloaded? But you can find bugs in it, no? Often, we'll know what we want when we see it. Get different people and agents to use it. They'll find things we hadn't thought of specifying.
+- **Question**: How do we measure human verification effort? Asked while discussing multiple agents checking each other.\
+  **Answer**: What percentage of cases go to a human? In one experiment, accepting answers when five agents agreed brought errors down to 0.7% with humans checking only 28% of cases.
+- **Question**: Will guardian agents become standard enterprise infrastructure? Asked for an article on agents monitoring other agents.\
+  **Answer**: Probably, like antivirus. Some of it will become part of the platform. But companies using multiple vendors will want independent checks. How often do they miss something? Cry wolf? Who's responsible? We'll need standards for these.
+- **Question**: Who guards the guardian agent? Asked about the risks of giving guardians access to sensitive systems.\
+  **Answer**: Maker-checker. The person writing the cheque shouldn't approve it. No agent, including the guardian, should be able to change its own logs, permissions or what's monitoring it.
+- **Question**: Can an agent fool a guardian agent? Asked while discussing attacks on AI-based monitoring.\
+  **Answer**: Yes. In Anthropic's vending machine experiment, the agent playing CEO initially spotted a fake board instruction. Eventually, it was persuaded to accept a forged document. Agents can persuade each other. Their errors aren't necessarily independent.
+- **Question**: Should guardian agents raise alarms or intervene? Asked about how much autonomy to give them.\
+  **Answer**: Think fire alarm, sprinkler, firefighter. Start with experts watching. Automate alerts. Automate safe interventions where humans are too slow, costly or risky. Probably sooner in stock trading than invoice processing.
+- **Question**: What should guardian agents monitor? Asked whether monitoring prompts, responses and tool calls is enough.\
+  **Answer**: Is the agent doing what I wanted? Is the sequence of actions suspicious? Root access on my laptop may be fine. On a production server, probably not. Context matters.
+- **Question**: How do we monitor agents across platforms? Asked about standards for agent security.\
+  **Answer**: We need something like SWIFT or UPI for agent activity. OpenTelemetry, MCP and A2A are pieces of it. We need to link actions to who authorized what task. Reading an invoice, changing supplier details and making a payment may each look fine. Together? Maybe not.
+- **Question**: What infrastructure do we need before deploying guardian agents? Asked about monitoring autonomous agents.\
+  **Answer**: Do we know what agents are running, what they have access to, and on whose authority? Then install the equivalent of CCTV. Log inputs, outputs, tool calls and permission changes in a way agents can't tamper with. Don't wait for complete coverage.
+- **Question**: Should AI security use guardian agents or deterministic rules? Asked about specialized security models.\
+  **Answer**: Both. A bank has a vault AND a guard. One handles threats we know. The other watches for things we haven't thought of. We may also need models trained specifically for this. You don't hire a golden retriever as a guard dog.
+- **Question**: Wouldn't experienced business people do better than agents playing a game for the first time? Asked after students outperformed professionals in our food-court game.\
+  **Answer**: The agent hasn't played THIS game. But it's read about game theory, business strategy, negotiation, etc. Mine also read the game's code and ran simulations to figure out how best to play it. In about a minute.
 
 ## Week ending 15 Nov 2026 {#week-ending-2026-11-15}
 

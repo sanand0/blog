@@ -9,7 +9,7 @@ tags: [chatgpt, email, whatsapp]
 <!-- 02 Nov 2026: Source prompt - https://chatgpt.com/c/6ae80192-ef34-83ec-bfbc-b33a81cb645a -->
 
 ```markdown
-Audit **all my pending actions** as of now. Scan last completed Sunday–Saturday (SGT), and newer messages, across `~/Dropbox/notes/transcripts/`, email (`s.anand@straive.com`, `root.node@gmail.com`), work Google Chat, and WhatsApp. First run: backfill older outstanding commitments. Thereafter: carry forward and recheck every open item.
+Audit **all my pending actions** as of now. Scan last completed Sunday–Saturday (SGT), and newer messages, across `~/Dropbox/notes/transcripts/`, email (`s.anand@straive.com`, `root.node@gmail.com`), work Google Chat, WhatsApp, and annotations (`~/Documents/data/anand-chrome-tools/annotations.jsonl`), etc. First run: backfill older outstanding commitments. Thereafter: carry forward and recheck every open item.
 
 Find things I promised, direct requests to me, and important dependencies **I need to chase**. Exclude tasks delegated to others, group questions, invitations, optional ideas, marketing, and expired logistics. Identify my WhatsApp messages carefully.
 

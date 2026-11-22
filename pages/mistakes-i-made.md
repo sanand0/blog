@@ -5,6 +5,36 @@ tags: [fact-checks, corrections]
 ---
 
 
+## Week ending 22 Nov 2026 {#week-ending-2026-11-22}
+
+- I said **"if any system of intelligence is able to figure out if that input is correct or wrong, they will learn it"** while explaining reinforcement learning to students.\
+  **Correction**: Having an objective verifier makes reinforcement learning possible but does not guarantee successful learning. Exploration, computational complexity, training resources, reward design and generalization remain important constraints. Even with instantaneous, inexpensive verification, discovering a correct solution can be computationally prohibitive. [Research on statistical limits of reinforcement learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC13341602/) · [OpenAI: Reward hacking](https://openai.com/index/chain-of-thought-monitoring/).\
+  **HIGH · OVERSTATED**
+- I said **"they read the PNG compression almost like they read English"** while demonstrating LLMs interpreting Base64-encoded images.\
+  **Correction**: Some reasoning models can reconstruct tiny 8×8 images from Base64-encoded PNG files without external tools. In our experiment, GPT-6 Sol decoded all 35 inputs across five formats, but PNG decoding took most of a minute and cost 4–7 cents per image. This demonstrates a remarkable binary-decoding capability, not general fluency in reading compressed images comparable to natural language. [Experiment methodology and results](https://github.com/atharva-729/base64-image-probe).\
+  **MEDIUM · OVERSTATED**
+- I said **"the brightness of red, yellow, green"** while explaining the BMP image format.\
+  **Correction**: Conventional RGB bitmaps represent colors using red, green and blue components. Indexed bitmaps may instead store references to a color palette. The particular experiment used one-bit monochrome BMP files. [Microsoft: Bitmap storage](https://learn.microsoft.com/en-us/windows/win32/gdi/bitmap-storage) · [Microsoft: RGBQUAD structure](https://learn.microsoft.com/windows/win32/api/wingdi/ns-wingdi-rgbquad).\
+  **LOW · FALSE**
+- I said **"the entire history of the chat gets passed for every subsequent request"** while advising developers on reducing Codex token consumption.\
+  **Correction**: Continuing a session generally carries forward conversational context, but not necessarily the entire original history. Codex automatically compacts conversations when they approach a configured context threshold, replacing earlier material with a smaller representation. Prompt caching can also substantially reduce the cost of repeated input tokens. Evaluate actual token usage, cached tokens and compaction events before deciding whether to restart sessions. [OpenAI: Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) · [OpenAI: Compaction](https://developers.openai.com/api/docs/guides/compaction).\
+  **MEDIUM · OVERSTATED**
+- I said **"Atul Gawande went, ran a bunch of surveys"** while explaining how empowering nurses to enforce checklists reduced hospital infections.\
+  **Correction**: The well-known catheter-infection intervention described in The Checklist Manifesto was pioneered by Peter Pronovost and his colleagues. Their intervention included an evidence-based checklist, staff education, standardized supplies and authority for nurses to stop noncompliant catheter insertions. A subsequent Michigan study involving 103 ICUs reported a 66% reduction in infection rates at 16–18 months. Gawande separately helped lead the WHO Surgical Safety Checklist study. [Original Michigan study](https://pubmed.ncbi.nlm.nih.gov/17192537/) · [Johns Hopkins intervention](https://pubmed.ncbi.nlm.nih.gov/15483409/) · [WHO surgical checklist study](https://pubmed.ncbi.nlm.nih.gov/19144931/).\
+  **MEDIUM · FALSE**
+- I said **"Atul Gawande ... used to be the Surgeon General of the US"** while introducing The Checklist Manifesto.\
+  **Correction**: Atul Gawande is a surgeon, author and public-health researcher who served as Assistant Administrator for Global Health at USAID from January 2022 to January 2025. He was not the US Surgeon General. [Atul Gawande's biography](https://atulgawande.com/about/).\
+  **LOW · FALSE**
+- I said **"get washed ... at water at 120°C"** while illustrating surgical safety checklists.\
+  **Correction**: Surgical instrument cleaning and sterilization are separate processes. Steam sterilization requires controlled temperature, pressure and exposure time, commonly 121°C for 30 minutes or 132°C for four minutes for wrapped instruments under specified autoclave conditions. The WHO Surgical Safety Checklist asks nurses to confirm sterilization, including sterility-indicator results, before incision. [CDC: Steam sterilization](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html) · [WHO: Surgical safety checklist](https://www.ncbi.nlm.nih.gov/books/NBK143238/).\
+  **LOW · FALSE**
+- I said **"there aren't many professions, if any, where the agents are being beaten by experts"** while presenting GDPval results to experienced professionals.\
+  **Correction**: Frontier AI models increasingly match or outperform expert-produced deliverables on selected, well-specified knowledge-work tasks across 44 occupations. GDPval measures performance on these sampled tasks, not overall professional competence. It does not establish superiority in entire occupations, particularly where work involves ambiguous requirements, interpersonal relationships, accountability or sustained real-world execution. [OpenAI: GDPval methodology and limitations](https://openai.com/index/gdpval/).\
+  **HIGH · OVERSTATED**
+- I said **"Anything that has been published, it has read"** while explaining why AI agents have an advantage over human domain experts.\
+  **Correction**: Frontier models are trained on extensive but selective collections of publicly available, licensed and generated data. Published material may be excluded because of paywalls, access restrictions, filtering, collection dates or other dataset-selection decisions. Even inclusion in training data does not guarantee accurate recall or comprehension. [OpenAI: Approach to training data](https://openai.com/index/approach-to-data-and-ai/).\
+  **MEDIUM · OVERSTATED**
+
 ## Week ending 15 Nov 2026 {#week-ending-2026-11-15}
 
 - I said **"US ... is supposed to airdrop support within 24 hours of incidents"** while discussing Singapore's defence arrangements.\

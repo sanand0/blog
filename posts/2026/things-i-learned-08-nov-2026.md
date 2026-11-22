@@ -40,9 +40,6 @@ This week, I learned:
 - I said **"If they do it better, then TDS has taught them that skill"** while proposing to measure learning by comparing students' performance on successive questions.\
   **Correction**: Better performance on a later question is evidence of improvement, not proof that the course caused it. Differences in question difficulty, prior knowledge, independent practice, agent assistance, and other factors may explain the change. Establish comparable assessments and use a suitable comparison group or research design before attributing improvement to teaching. [Institute of Education Sciences: Research Design Standards](https://ies.ed.gov/ncee/wwc/glossary).\
   **HIGH · OVERSTATED**
-
-  ![](https://files.s-anand.net/images/2026-11-08-til-score-improvement-is-not-learning.avif)
-
 - I said **"the accelerometer tells me how much the phone is moved"** while explaining why measuring distances and reconstructing scenes with a phone should be simple.\
   **Correction**: An accelerometer measures acceleration, not displacement or distance. Estimating motion by integrating acceleration accumulates errors. Reliable mobile augmented reality combines camera observations with inertial measurements and may use depth sensors; distance estimates require suitable visual geometry and calibration. [Android: Motion sensors](https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion); [Google ARCore: Fundamental concepts](https://developers.google.com/ar/develop/fundamentals).\
   **MEDIUM · FALSE**

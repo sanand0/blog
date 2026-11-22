@@ -68,7 +68,7 @@ I was later told by our recruiting team that many of these exams are conducted i
 
 For example:
 
-- One question asked how to filter a Pandas table. Luna used' `query()`, which worked when executed, but iMocha marked it wrong.
+- One question asked how to filter a Pandas table. Luna used `query()`, which worked when executed, but iMocha marked it wrong.
 - One compound-interest question had four answer choices. **None were correct.** Luna picked one and got the mark anyway.
 - One reasoning question gave facts about robins and sparrows, then asked what we could conclude about finches. **Nothing about finches followed from the facts given**, but the test still had a "correct" answer.
 - One SQL question asked to join salary history and department history. Luna gave an answer that iMocha accepted, but that was a **wrong join** that could assign an old salary to the wrong department!

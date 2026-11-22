@@ -18,9 +18,10 @@ Here's AI advice I generally give people.
 - If it's easy, anyone can do it. _Struggle_ differentiates, creating value. AI SHIFTS where that struggle is.
 - Delegate _blindly_ what AI does well (if it doesn't hurt others). Use saved time to learn required skills.
 
-<!-- 28 Jul 2026: AI-era skills based on software judgement - https://claude.ai/chat/64cfb97d-1058-4379-9617-9b6de1835a0b - added blast radius, reversibility, detecting false confidence, communication > mis-interpret, sequencing -->
+<!-- 19 Nov 2026: Added self-awareness based on https://sidu.in/essays/after-ai-there-is-no-average.html -->
 <!-- 29 Sep 2026: Added ambition; updated ownership/agency to include exploring and pushing boundaries with curiosity -->
 <!-- 15 Oct 2026: Karpathy's AI-gap HN thread - added gyms, who pays when skills erode, reputation, physical-world skills - https://claude.ai/chat/ec4d1185-b285-41f6-b1c3-8eb44448c52a +  -->
+<!-- 28 Jul 2026: AI-era skills based on software judgement - https://claude.ai/chat/64cfb97d-1058-4379-9617-9b6de1835a0b - added blast radius, reversibility, detecting false confidence, communication > mis-interpret, sequencing -->
 
 Critical skills AI might never learn or be allowed to.
 
@@ -31,8 +32,11 @@ Critical skills AI might never learn or be allowed to.
 - **Governance.** Values. Ethics. What _should_ we do? How do we decide? How do we make it happen? Who/what represents or decides for us?
 - **Scepticism.** Detecting false confidence, especially for new ways in which AI can fail.
 - **Noticing.** Spotting important, interesting, risky, ... stuff before anyone asks for it.
+- **Self-awareness.** Knowing your biases, preferences, blind spots, limits, and constantly compensating for them. Avoids AI amplifying your flaws.
 - **Intuition.** Learn shortcuts to find mistakes and give feedback - even in unfamiliar areas. (Consultants learn this well.)
 - **Reputation.** Everyone has / uses AI. People open (and trust) stuff from a reputed few. Character, kindness, charisma help.
+
+<!-- #TODO Evaluate mental wellness, resilience, stability; discipline, decision stamina; -->
 
 Growing skills that AI might not learn easily.
 

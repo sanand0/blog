@@ -268,11 +268,12 @@ Prefer pictures over words. Use recurring visual metaphors so the reader underst
 Research relevant content as required.
 Then, write a memorable storyline that captures the most important points to convey - as a single cohesive story.
 Just reading the storyline should communicate the entire message unambiguously.
-Critique the storyline: what is confusing, doesn't flow, or has low impact? Revise. Repeat until the storyline is GOOD!
+Write very clearly and simply, like the UK Govt Comms / ASD-STE-100, for an audience that doesn't know the context.
+Critique the storyline: what is confusing, doesn't flow, or has low impact? Revise. Repeat until the storyline is SIMPLE, CLEAR, and GOOD!
 
 Draw each storyline element (typically a sentence, but sometimes a continued phrase, or multiple sentences) as a panel's caption. (If there are 8 panels, there must be 8 storyline elements)
 Each panel's image should support and strengthen its caption - and reinforcing past panels / anticipating future panels where helpful.
-Draw Anand (if present) with a square face, white-hair, and a receding hairline.
+Draw Anand (if present) using the reference image (if available), else with square face, white-hair, and a receding hairline.
 ```
 
 ## Comic strip
