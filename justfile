@@ -8,9 +8,8 @@ update:
   #!/usr/bin/env bash
   set -euo pipefail
 
-  # summarize.py loads OPENAI_API_KEY from ~/code/scripts/.env.
   mapfile -t markdown < <(find posts pages -name '*.md' -print | sort)
-  uv run ~/code/scripts/summarize.py blog "${markdown[@]}" --provider openai --model gpt-5.6-luna --workers 8
+  uv run ~/code/scripts/summarize.py blog "${markdown[@]}" --provider chatgpt --workers 8
 
   just build
   just test
