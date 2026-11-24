@@ -1,5 +1,59 @@
 # Prompts
 
+## Review project, 24 Nov 2026
+
+<!--
+cd ~/code/blog
+claude --model opus --effort high
+-->
+
+You are the owner and long-term maintainer of this codebase. Its design is up to you.
+Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed.
+Fix what you’re sure about and list the rest for me to review.
+
+---
+
+`posts/2026/ilaiyaraaja-mridangam-songs.md` is a draft - let it be.
+
+`uv run scripts/til.py --start 2026-01-04 --end 2026-11-22 --format text --dry-run` shows me several diffs, but a number of them are just the indentation of the category `til`. Let's standardize the indendation of categories (and metadata formatting in general) across scripts consistently. After that, apply `til.py` for past posts, ensuring that only what needs to change changes.
+
+Update my sources at ~/code/til/ to include the images I added manually, so that `just mistakes` will not wipe them out.
+
+Correct the categories: visualization and data-visualization -> visualisation.
+Drop unused categories: short-stories and uncategorized.
+Add linkedin as a category to metadata.yaml.
+
+Rewrite tests/test_embedding_cache.py appropriately.
+
+Fix broken links on analysis/embeddings/README.md and blogmap/README.md if possible.
+
+The footer containing "Questions" and "Questions I am asked" is intentional.
+
+--- <!-- steering -->
+
+Here is a note offered by a side agent:
+
+> Heads up · The Mistakes images don't live in ~/code/til. Their source is a Dropbox notes file, and just mistakes already keeps hand-added images.
+>
+> Mistakes images belong in Dropbox notes, not ~/code/til
+> - The "Mistakes I made" sections in TIL posts are built from ~/Dropbox/notes/mistakes-i-made.md. ~/code/til/til.md and llms.md only feed the "This week, I learned" bullets.
+> - If the images go into ~/code/til, they'll show up a second time among the weekly bullets, in the wrong section.
+> - The Mistakes script also reads only one line per mistake, so an image placed on its own line in the Dropbox file would be ignored unless the script is changed.
+> - Earlier in this session, just mistakes was changed to keep images you indent under an entry in the post. It refuses to run, rather than deleting them, if an entry's wording changes.
+> - Decide which you want: keep adding images in the posts (already safe now), or have the main agent support images in the Dropbox source file.
+
+I prefer to retain my current workflow, which is to manually add images in the blog. The Dropbox file is semi-automatically generated. Can we ensure that just mistakes will either not update the mistakes section if it exists, or update without messing up or removing manually added entries, whatever is better?
+
+---
+
+Do the new files in analysis/embeddings/ need to be committed?
+
+---
+
+I prefer keeping the repo lean. Update .gitignore and commit everything so far - including my other changes.
+
+<!-- claude --resume 9a985696-d44f-4c06-b06d-64af9bb8594a -->
+
 ## Improve Calvin swiping, 08 Nov 2026
 
 <!--
@@ -64,8 +118,8 @@ I embed videos in my blog posts like this:
 
 ```markdown
 <video controls autoplay loop? muted? playsinline preload="metadata" width="1600" height="1200" style="max-width: 100%; height: auto;">
-  <source src="https://example.com/video.webm" type="video/webm">
-  <a href="https://example.com/video.webm">Video</a>
+<source src="https://example.com/video.webm" type="video/webm">
+<a href="https://example.com/video.webm">Video</a>
 </video>
 ```
 

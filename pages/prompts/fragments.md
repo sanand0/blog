@@ -689,11 +689,14 @@ Implement and test.
 
 ## Review Project
 
-Via [Alex Albert](https://x.com/alexalbert__/status/2119884951550386671).
-
 ```markdown
-Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed. Fix what you’re sure about and list the rest for me to review.
+You are the owner and long-term maintainer of this codebase. Its design is up to you.
+Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed.
+Fix what you’re sure about and list the rest for me to review.
 ```
+
+Via [Simon Willison](https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/).
+Via [Alex Albert](https://x.com/alexalbert__/status/2119884951550386671).
 
 ## Revision artifacts first-time viewer no history
 
