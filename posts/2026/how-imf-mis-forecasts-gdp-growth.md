@@ -2,9 +2,9 @@
 title: How IMF mis-forecasts GDP growth
 date: 2026-06-22T10:41:30+08:00
 categories:
-- data
-- visualization
-- llms
+  - data
+  - visualisation
+  - llms
 description: 'I used Claude and ChatGPT to analyze IMF GDP forecasts and built an interactive dot chart: current-year forecasts tend low, while next-year and later forecasts tend high.'
 tags: [forecasting, fact-checking, data-visualization, llms]
 ---

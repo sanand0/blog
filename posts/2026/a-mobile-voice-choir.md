@@ -2,7 +2,7 @@
 title: A Mobile Voice Choir
 date: 2026-10-26T05:06:29+01:00
 categories:
-- visualization
+  - visualisation
 description: I tested a mobile voice choir where about 20 Straive participants hummed along to a tone on their phones. After 45 seconds, they had barely converged, prompting a question about whether people differ sharply in their ability to match pitch.
 tags: [experiments, convergence, data-visualization, mobile-phones]
 cover:

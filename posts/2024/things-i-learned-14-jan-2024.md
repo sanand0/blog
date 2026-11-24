@@ -92,6 +92,5 @@ This week, I learned:
 - RV Athimber health tips:
   - Eat foods with low glycemic index
   - Eliminate free salt completely
-- [Voyage AI Embeddings](https://docs.voyageai.com/docs/embeddings) have a [higher quality, similar price](https://blog.voyageai.com/2025/01/07/voyage-3-large/) compared to OpenAI embeddings. There's a clear benefit to replacing `text-embedding-3-large` with `voyage-3-lite`. There's a 200 MTok free tier currently.
 - [mixtral-offloading](https://github.com/dvmazur/mixtral-offloading) cleverly loads only the model layer required at any point, letting you run Mixtral 8x7b on Colab Free and on 16GB GPUs. [This notebook](https://colab.research.google.com/gist/chigkim/5521120118fd7533a224b36a3167972f/mixtral.ipynb) runs on Colab Free too.
 - [CodeGPT](https://docs.codegpt.co/) is an alternative to Github Copilot that can use any LLM.

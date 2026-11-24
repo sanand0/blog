@@ -31,6 +31,7 @@ This week, I learned:
     - **Evaluator-optimizer**: One model checks another in a loop. A->B->A->B->...->Z. E.g. Literary translation. Self-healing code. Policy violation checks.
     - **Human-in-the-loop Checkpoints**: The workflow explicitly requests human review at certain stages. A->B->(Human)->C->Z. E.g. Sensitive content review. High-stakes decision making. Ambiguous tasks.
   - **Agents** are LLMs that dynamically direct their own processes and tool usage, consulting tools or the user as needed.
+- A clever trick to prevent voice models from speaking too quickly. Use a "stay silent" function call. [Ref](https://x.com/ilanbigio/status/1870218818288558396?t=Bo-BdgJ0hFKOJ0urC0HYBQ)
 - To download YouTube subtitles, use: `yt-dlp -q --skip-download --convert-subs srt --write-sub --sub-langs "en" --write-auto-sub --print "requested_subtitles.en.url" "$url"` [Simon Willison](https://simonwillison.net/2024/Dec/19/q-and-qv-zsh-functions/#atom-everything)
 - o1-preview diagnoses better than doctors. [Harvard](https://arxiv.org/pdf/2412.10849)
 - OpenAI's release of ephemeral tokens via sessions (valid for 1 minute) are a useful way of exposing apps for public demos. Currently it works only for the Realtime API, though.

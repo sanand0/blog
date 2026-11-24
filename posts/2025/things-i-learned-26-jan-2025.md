@@ -12,7 +12,6 @@ This week, I learned:
 - Something I learned from a Sikkil Gurucharan concert.
   - Make the subject of your talk the hero. Not yourself. Be a fan. Share your enthusiasm
   - Get into the zone while presenting.
-- We reject opposite world views. It's too much effort. But exposure reduces effort and can let us see things from other points of view. So expose yourself to difficult alternative perspectives. [Gemini](https://gemini.google.com/share/0a567488cc7a)
 - Something I learnt from [Aboorva Singeetham](https://youtu.be/AjoQTODx0rY):
   - Kamal Hassan: "A farmer invests in crops. I'm an actor. So I invest in films." As a technologist, I guess I would invest in technology.
   - "A person who has much more to give is unfazed by overwhelming demands because there is too much in him to overwhelm. He gives you 2 options in place of one."

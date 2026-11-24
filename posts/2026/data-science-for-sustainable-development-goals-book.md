@@ -2,9 +2,9 @@
 title: Data Science for Sustainable Development Goals Book
 date: 2026-07-14T15:18:33+08:00
 categories:
-- data
-- visualization
-- llms
+  - data
+  - visualisation
+  - llms
 description: I share an open-access data science book chapter I forgot writing, then use ChatGPT to excavate years of emails and discover my own past as an AI-like ghostwriter.
 tags: [chatgpt, archives, writing-style, open-access]
 ---

@@ -2,8 +2,8 @@
 title: Creating a scrollytelling map
 date: 2026-07-12T16:25:50+05:30
 categories:
-- visualization
-- llms
+  - visualisation
+  - llms
 description: I used Claude Code and Fable to build a self-contained scrollytelling map of my Bangalore walk, capturing routes in Google My Maps, exporting KML, and rendering them with MapLibre and OpenFreeMap. Coding agents can also suggest useful authoring features.
 tags: [data-visualization, mapping, ai-coding-agents, google-maps]
 ---

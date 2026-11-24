@@ -2,8 +2,8 @@
 title: Rainy seasons on schedule
 date: 2026-06-27T20:01:59+08:00
 categories:
-- visualization
-- data
+  - visualisation
+  - data
 linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7476854979048407040/
 description: I used 10 years of Open-Meteo data to see when rain is most likely in different cities. Seasonal timing makes umbrella advice useful in some places, but Mumbai is wet almost anytime.
 tags: [data-analysis, data-visualization]

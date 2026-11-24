@@ -5,10 +5,13 @@ categories:
   - til
 description: I discovered Anthropic’s condensed documentation, Gemini’s OpenAI-compatible API, and Alphafold 3's open-sourcing. I also learned about LLM attention sinks, compared Whisper and Gemini for transcription, and explored using Prefect as a lightweight alternative to Airflow.
 tags: [anthropic, gemini-api, cloudflare-r2, whisper, claude]
+aliases:
+  - /things-i-learned-16-nov-2014/
 ---
 
 This week, I learned:
 
+- Write tutorials or blog posts as you learn. [Steve Klabnik](https://steveklabnik.github.io/jujutsu-tutorial/)
 - Anthropic has single-plage docs for LLMs. [Condensed version](https://docs.anthropic.com/llms.txt) and [Full version](https://docs.anthropic.com/llms-full.txt)
 - [Malcolm Gladwell on the importance of self-correction](https://www.ted.com/pages/malcolm-gladwell-on-the-importance-of-self-correction-transcript)
   - Belonging to multiple social worlds is a good way to defend against no longer being good at what you used to be. Diverse values and social groups help.
@@ -17,6 +20,7 @@ This week, I learned:
   - Mono cultures are good to accomplish a known mission. Diversity is good to pivot during uncertainty. So, localize mono cultures
   - Diversity helps only if there are sufficient numbers, or if they have enough power to change the organization's thinking.
 - Use a standardized password strategy, e.g. use the month like GramNov2024 (via Namit)
+- List of Gen AI companies disrupting SaaS incumbents: [LinkedIn](https://www.linkedin.com/posts/sjbrinker_martech-activity-7261021751705243649-M28M)
 - Gemini has an OpenAI compatible API. [Gemini Docs](https://ai.google.dev/gemini-api/docs/openai)
 - Ethan Mollick says Claude is solving MBA case studies well. [x.com](https://x.com/emollick/status/1856161026238025835)
 - LLMs pay a lot of attention to the first 6 tokens. [Ref](https://huggingface.co/blog/tomaarsen/attention-sinks)

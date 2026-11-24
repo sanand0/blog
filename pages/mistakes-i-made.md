@@ -4,7 +4,6 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
-
 ## Week ending 22 Nov 2026 {#week-ending-2026-11-22}
 
 - I said **"if any system of intelligence is able to figure out if that input is correct or wrong, they will learn it"** while explaining reinforcement learning to students.\

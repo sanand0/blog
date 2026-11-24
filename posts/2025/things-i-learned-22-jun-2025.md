@@ -14,7 +14,7 @@ This week, I learned:
 - Notes from [Anthropic's How we built our multi-agent research system](https://www.anthropic.com/engineering/built-multi-agent-research-system):
   - Sub-agents are like humans -> society. The improvement is dramatic.
   - "Sub-agents facilitate compression by operating in parallel with their own context windows, exploring different aspects of the question simultaneously before condensing..."
-  - "Each sub-agent also provides separation of concerns—distinct tools, prompts, and exploration trajectories ... (enabling) independent investigations."
+  - "Each sub-agent also provides separation of concerns - distinct tools, prompts, and exploration trajectories ... (enabling) independent investigations."
   - Using sub-agents spends ~15x more tokens. (That explained ~80% of the improved accuracy!)
   - Particularly effective when tasks are independent and parallelizable. This also speeds it up.
   - Teach the orchestrator how to delegate: how many sub-agents, what objective + output format + task boundaries (MECE to avoid overlap with other agents) in prompt, what tools.
@@ -178,6 +178,6 @@ This week, I learned:
   - GPT 4.1 is fast and good, the go-to for usual coding tasks.
   - Claude easily swings toward your style but Gemini is stubborn.
   - GPT models tend to hallucinate more on bigger tasks.
-- Documentation can become technical debt. If LLMs can read code and understand it well enough, maybe docs become a build artifact rather than a version controlled source of truth. [Refactoring Podcast: The Future of Dev Tools 🔧 — with Dennis Pilarinos](https://podcasters.spotify.com/pod/show/lucaronin/episodes/The-Future-of-Dev-Tools---with-Dennis-Pilarinos-e345aa6) [35:56](https://anchor.fm/s/ee484c90/podcast/play/104032006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-12%2F402043134-44100-2-ca0ced06f32e2.mp3#t=2156) #ai-coding
+- Documentation can become technical debt. If LLMs can read code and understand it well enough, maybe docs become a build artifact rather than a version controlled source of truth. [Refactoring Podcast: The Future of Dev Tools 🔧 - with Dennis Pilarinos](https://podcasters.spotify.com/pod/show/lucaronin/episodes/The-Future-of-Dev-Tools---with-Dennis-Pilarinos-e345aa6) [35:56](https://anchor.fm/s/ee484c90/podcast/play/104032006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-12%2F402043134-44100-2-ca0ced06f32e2.mp3#t=2156) #ai-coding
 - AI should be explicitly contrarian to avoid sycophancy. [Ref](https://dayafter.substack.com/p/the-emperors-new-llm)
   - To enable this, I've added this line to my ChatGPT traits: `Adopt a skeptical, questioning approach. Challenge the user.`

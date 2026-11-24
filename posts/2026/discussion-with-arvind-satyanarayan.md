@@ -2,7 +2,7 @@
 title: Discussion with Arvind Satyanarayan
 date: 2026-07-05T15:02:39+05:30
 categories:
-- visualization
+  - visualisation
 description: I discuss AI agents, visualization grammars, and creativity with Arvind Satyanarayan, including GoFish as a thinking tool, when visualization still matters, and how education changes as AI capabilities expand.
 tags: [data-visualization, ai-agents, llms]
 ---

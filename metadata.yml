@@ -1,12 +1,3 @@
-site:
-  title: S Anand
-  link: https://www.s-anand.net/blog
-  description: Technology, education and fun
-  language: en-US
-  pub_date: Sun, 28 Dec 2025 01:25:40 +0000
-  base_site_url: https://www.s-anand.net/blog
-  base_blog_url: https://www.s-anand.net/blog
-  wxr_version: '1.2'
 authors:
 - id: '2'
   login: sanand
@@ -83,6 +74,10 @@ categories:
   slug: llms
   name: LLMs
   parent: ''
+- id: '53'
+  slug: linkedin
+  name: LinkedIn
+  parent: ''
 - id: '52'
   slug: til
   name: Things I learned
@@ -111,10 +106,6 @@ categories:
   slug: quizzes
   name: Quizzes
   parent: ''
-- id: '24'
-  slug: short-stories
-  name: Short stories
-  parent: ''
 - id: '12'
   slug: simple-explanations
   name: Simple explanations
@@ -131,36 +122,10 @@ categories:
   slug: top-10-lists
   name: Top 10 lists
   parent: ''
-- id: '1'
-  slug: uncategorized
-  name: Uncategorized
-  parent: ''
 - id: '20'
   slug: visualisation
   name: Visualisation
   parent: ''
-tags:
-- id: '41'
-  slug: book
-  name: book
-terms:
-- id: '49'
-  taxonomy: monsterinsights_note_category
-  slug: blog-post
-  name: Blog Post
-  parent: ''
-- id: '50'
-  taxonomy: monsterinsights_note_category
-  slug: promotion
-  name: Promotion
-  parent: ''
-- id: '48'
-  taxonomy: monsterinsights_note_category
-  slug: website-updates
-  name: Website Updates
-  parent: ''
-- id: '43'
-  taxonomy: nav_menu
-  slug: years
-  name: Years
-  parent: ''
+  aliases:
+  - /category/visualization/
+  - /category/data-visualization/

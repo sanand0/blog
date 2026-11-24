@@ -27,7 +27,7 @@ This week, I learned:
 - [Emoji Kitchen](https://emojikitchen.dev/) lets you create stickers from emoji combinations.
 - Another way of scaling LLMs is generating multiple options and self evaluating. [Eric Zhao](https://x.com/ericzhao28/status/1901704339229732874)
 - `duckdb -ui` launches a DuckDB notebook. This is built into newer DuckDB releases
-- [Monolith](https://github.com/Y2Z/monolith) downloads web pages as a single HTML file by embedding content.
+- [Monolith](https://github.com/Y2Z/monolith) downloads web pages as a single HTML file by embedding content - a good MHTML alternative.
 - [Archgw](https://github.com/katanemo/archgw?tab=readme-ov-file) is an LLM proxy/router from the makers of Envoy proxy.
 - There's an [annotated Terry Pratchett](https://www.lspace.org/books/apf/the-colour-of-magic.html)!
 - Gemini API allows YouTube videos as a part. [Google](https://ai.google.dev/gemini-api/docs/vision?lang=python#youtube)

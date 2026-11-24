@@ -4,8 +4,6 @@ description: Questions people ask me, and my answers.
 tags: [llms, ai-agents, verification, education]
 ---
 
-# Questions I am asked
-
 Questions people ask me, with names, organizations, and exact dates removed.
 
 ## Week ending 22 Nov 2026 {#week-ending-2026-11-22}

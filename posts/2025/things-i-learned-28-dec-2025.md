@@ -267,4 +267,3 @@ This week, I learned:
   - Grok: https://grok.com/?q=hi
   - Mistral: https://chat.mistral.ai/chat?q=%s
   - Perplexity: https://www.perplexity.ai/search?q=%s
-- A clever trick to prevent voice models from speaking too quickly. Use a "stay silent" function call. [Ref](https://x.com/ilanbigio/status/1870218818288558396?t=Bo-BdgJ0hFKOJ0urC0HYBQ)

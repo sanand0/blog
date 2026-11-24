@@ -19,6 +19,7 @@ This week, I learned:
   - Set a max price.
   - Compare 2+ options (TOTAL price) early.
   - Shop logged-out for big purchases.
+- We reject opposite world views. It's too much effort. But exposure reduces effort and can let us see things from other points of view. So expose yourself to difficult alternative perspectives. [Gemini](https://gemini.google.com/share/0a567488cc7a)
 - [Vortex](https://github.com/vortex-data/vortex) is supported by [DuckDB](https://duckdb.org/2026/01/23/duckdb-vortex-extension). It's a better format than parquet for analysis and querying remotely. [Gemini](https://gemini.google.com/share/f83ec3ef584a)
 - Research suggests that insight emerges when we struggle with a problem, get stuck, then DISENGAGE (to inhibit distractions). EEGs can predict insight ~8 seconds before it happens using this pattern. [Gemini](https://www.s-anand.net/blog/notes/gemini-neuroscience-of-aha-moments/)
   - Books that have suggested this are:

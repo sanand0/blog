@@ -44,16 +44,16 @@ This week, I learned:
 - With AI, some skills that beome more valuable are (and will soon be in short supply, hence need to be taught) are: [#](https://claude.ai/chat/68410b38-514f-4301-9c85-a9534a0cd7f8)
   - Problem formulation ("What question should we actually ask?")
     - Traits: Curiosity (absolutely), systems thinking, comfort with ambiguity, metacognition (thinking about your thinking)
-    - Practice reframing exercises ("What are 5 other ways to frame this?"), study great questions in your field, work backward from outcomes, learn adjacent domains. The "5 Whys" technique helps. Also: deliberately pause before diving into solutions—force yourself to spend time in the question space.
+    - Practice reframing exercises ("What are 5 other ways to frame this?"), study great questions in your field, work backward from outcomes, learn adjacent domains. The "5 Whys" technique helps. Also: deliberately pause before diving into solutions - force yourself to spend time in the question space.
   - Taste and judgment ("Is this response appropriate?")
     - Traits: Pattern recognition from experience, cultural literacy, empathy, contextual awareness, aesthetic sense
-    - How to strengthen: Immerse yourself in excellent examples, study spectacular failures (they're more instructive!), get feedback on your calls, practice explaining why you made a judgment. Build a "swipe file" of great/terrible examples. The key is volume—you need lots of reps.
+    - How to strengthen: Immerse yourself in excellent examples, study spectacular failures (they're more instructive!), get feedback on your calls, practice explaining why you made a judgment. Build a "swipe file" of great/terrible examples. The key is volume - you need lots of reps.
   - Quality assessment ("Is this AI output correct?")
     - Traits: Healthy skepticism, attention to detail, domain knowledge, logical reasoning, understanding of edge cases
     - How to strengthen: Study common AI failure modes, build verification checklists, practice the "does this make sense?" test, learn what "good" looks like in your domain, cross-reference claims. Develop your "bullshit detector" by analyzing why wrong answers feel wrong.
   - Creative synthesis ("How do these ideas connect?")
     - Traits: Associative thinking, wide knowledge base, playfulness, comfort with non-obvious connections, intellectual courage
-    - How to strengthen: Consume diverse inputs outside your field, practice analogical thinking ("X is like Y because..."), use visual thinking tools like concept maps, study how innovations happen in other domains, give yourself permission to make weird connections. Read broadly—fiction, history, science.
+    - How to strengthen: Consume diverse inputs outside your field, practice analogical thinking ("X is like Y because..."), use visual thinking tools like concept maps, study how innovations happen in other domains, give yourself permission to make weird connections. Read broadly - fiction, history, science.
   - Domain expertise ("Does this solution work in reality?")
     - Traits: Deep curiosity, persistence, willingness to get hands dirty, learning from failure, long-term commitment
     - How to strengthen: Deliberate practice on real problems, seek mentorship, study edge cases and failure modes, build things (don't just read about them), learn your field's history. The "10,000 hours" thing is real, but it's quality hours that matter.

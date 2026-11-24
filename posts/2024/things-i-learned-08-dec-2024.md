@@ -18,7 +18,7 @@ This week, I learned:
   - Everyone building things with AI has an economic incentive to limit the amount of AI because of cost, which inherent limits the value prop. This will change as intelligence goes up and cost goes down.
   - What this means is:
     - **Admin automation**: Administrative tasks vanish into background AI. Booking meetings, managing finances, or even planning family activities will require less thought.
-    - **Hyper-personalization**: Individuals get tailor-made everything—from medical advice to product recommendations to daily schedules. Systems learn your quirks.
+    - **Hyper-personalization**: Individuals get tailor-made everything - from medical advice to product recommendations to daily schedules. Systems learn your quirks.
     - **AI co-brains**: AI co-worker “assistants support you at any moment. Productivity soars in knowledge work. “I’ll have my AI follow up becomes a normal response.
     - **Humanity valued more**: As AI handles rote tasks, humans move up the value chain, focusing on creativity, empathy, or the “last-mile decisions.
     - **New business models**:

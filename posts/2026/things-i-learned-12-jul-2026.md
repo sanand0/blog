@@ -9,6 +9,13 @@ tags: [llms, business-models, claude-code, ai-agents]
 
 This week, I learned:
 
+- Most of my coding agent tasks are small and take just a few minutes. Mostly because I can't think of complex tasks. Today, I asked Claude "What are things Simon Willison's blog is doing that mine isn't? Give me the top things to implement. It suggested 5 ideas - which Codex with GPT 5.5 took about an hour for. (This was my last use of GPT 5.5 before GPT 5.6 Sol was released.) That gives me an idea for ambitious tasks: copy from good implementations, e.g. re-write Bun in Zig (Anthropic did this), implement and deploy a CRM system (my non-coder friend Kalidas did this), etc. The features it added to my blog were: <!-- https://claude.ai/chat/6a861ed5-5437-4033-8879-625e574d8b8a -->
+  - Add tags to all pages, and a mechanism to auto-generate and human-maintain them (this is tricky to do efficiently!)
+  - Show related posts on all pages (this is pretty tough, too)
+  - Add a [search](https://www.s-anand.net/blog/search/) using Pagefind
+  - Create an [llms.txt](https://www.s-anand.net/llms.txt) for agents
+  - ... that includes a [full blog dump](https://www.s-anand.net/blog/corpus.jsonl) with [schema](https://www.s-anand.net/blog/corpus.schema.json) and [tags](https://www.s-anand.net/blog/tags.json)
+    https://claude.ai/chat/6a861ed5-5437-4033-8879-625e574d8b8a
 - [How to become an applied AI engineer](https://x.com/eyad_khrais/article/2074519552277336571) is a concise, well-written, and suprisingly current summary of what AI engineering is.
 - [Xinjiang](https://en.wikipedia.org/wiki/Xinjiang_conflict) seems to be China's Kashmir problem. [Not quite](https://share.gemini.google/cDYpzSmjOlJ6), but similar. <!-- https://gemini.google.com/app/8b3dd829d3bbde14 -->
 - Analogies for how forward deployed engineers work:
@@ -20,8 +27,8 @@ This week, I learned:
 - Using a Unicode character like `🟢` is unusually low-risk across file systems today. It works well across OSs, mobile, ZIP, attachments, file share systems, etc. Some old apps might have trouble, but for storing and sharing, it's fine. I've been using Unicode symbols like these a lot in my notes, and extending to file names feels like a natural next step. <!-- https://chatgpt.com/c/6a4ddcfb-3c54-83ec-be17-30659786de9f -->
 - Though swimming gets the most Olympic medals (11%), for a country chasing its first medals, 78% of first-medal breakthroughs came from Athletics, Wrestling, Shooting, Boxing, Judo, Weightlifting, or Taekwondo (which are 44% of medals) - where single athletes can win without a support ecosystem. [ChatGPT](https://chatgpt.com/share/6a4ddbd0-026c-83ec-b268-50c8a40925aa) <!-- https://chatgpt.com/c/6a2e276a-949c-83ec-96b1-085284eaa484 -->
 - JMFL accidentally emailed several people a letter intended for their brokers. It roughly said: "Many of you are recording client calls. That's a regulatory risk. If you keep doing this, we'll hold your payments, even fire you."
-- Several Smart TVs have software that let your TVs act as proxies for data collection companies. [Include Security](https://blog.includesecurity.com/2026/06/the-smart-tv-in-your-livingroom-is-a-node-in-the-aiscraping-economy/)
-- [MapDraw](https://www.mapdraw.net/) is a convenient tool to annotate maps (e.g. routes, boundaries, places) and share or download it.
+- Several Smart TVs have software that let your TVs act as proxies for data collection companies. #ForNow [Include Security](https://blog.includesecurity.com/2026/06/the-smart-tv-in-your-livingroom-is-a-node-in-the-aiscraping-economy/)
+- [MapDraw](https://www.mapdraw.net/) is a convenient tool to annotate maps (e.g. routes, boundaries, places) and share or download it. #ForNow
 - There seems to be no way to edit the "About" message on WhatsApp Web. Though the [help](https://faq.whatsapp.com/859240711908360/?cms_platform=web) suggests steps, and the "About" mood/status _is_ visible, there's no way to edit it. (Editing on the phone works.)
 - Cloudflare optimised a reader component by sometimes letting the input buffer fill fully. This inadvertently introduced a hard to reproduce race bug because the producer would close the socket if the buffer was full. The producer bug was old (it didn't check if a flush succeeded or not) but was never visible since the readers never let the buffer fill in the past. [Cloudflare](https://blog.cloudflare.com/hyper-bug/)
 - A **neofirm** is a start-from-scratch AI-native business, e.g. Crosby's AI-first law firm. An **AI rollup** is where a company buys small traditional firms and AI-enables them - like [General Catalyst proposed](https://www.generalcatalyst.com/stories/europes-ai-transformation-in-services). **AI SaaS** is selling AI agents to services firms.
