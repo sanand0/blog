@@ -1,4 +1,8 @@
 #!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["pyyaml>=6.0"]
+# ///
 """Create deterministic blog posts for the latest talks in ~/code/talks/config.json.
 
 Existing files are never modified. `talk_url` in blog front matter is the explicit
@@ -9,11 +13,13 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from datetime import date
+from datetime import date, datetime
 import json
 from pathlib import Path
 import re
 import unicodedata
+
+import front_matter
 
 TALKS_BASE = "https://talks.s-anand.net/"
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,11 +48,6 @@ def source_link(talk: dict) -> tuple[int | None, dict | None]:
 def talk_url(talk: dict) -> str:
     _, link = source_link(talk)
     return absolute_url(link["url"]) if link else ""
-
-
-def yaml_value(value) -> str:
-    """JSON is valid YAML and gives deterministic quoting without a YAML dependency."""
-    return json.dumps(value, ensure_ascii=False, separators=(", ", ": "))
 
 
 def link_label(link: dict) -> str:
@@ -101,18 +102,16 @@ def render_post(talk: dict) -> str:
     source = talk_url(talk)
     description = talk_description(talk)
 
-    front = [
-        "---",
-        f"title: {yaml_value(talk['title'])}",
-        f"date: {yaml_value(session_datetime(talk))}",
-        "categories:",
-        "- talks",
-        "tags: []",
-        f"description: {yaml_value(description)}",
-        f"talk_url: {yaml_value(source)}",
-        "---",
-        "",
-    ]
+    front = front_matter.render(
+        {
+            "title": talk["title"],
+            "date": datetime.fromisoformat(session_datetime(talk)),
+            "categories": ["talks"],
+            "tags": [],
+            "description": description,
+            "talk_url": source,
+        }
+    )
 
     body: list[str] = []
     event = talk.get("event")
@@ -164,7 +163,7 @@ def render_post(talk: dict) -> str:
             )
         body.append("")
 
-    return "\n".join(front + body).rstrip() + "\n"
+    return front + "\n" + "\n".join(body).rstrip() + "\n"
 
 
 def covered_talk_urls(posts_dir: Path) -> set[str]:

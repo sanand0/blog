@@ -7,17 +7,17 @@ import argparse
 import re
 import sys
 from dataclasses import dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
+
+import til_sections
+from til_sections import ManagedSectionError, week_ending
 
 TIL_HEADING = "Mistakes I made"
 SITE_URL = "https://www.s-anand.net/blog/mistakes-i-made/"
-COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 ROW_RE = re.compile(
     r"^- (?P<day>\d{1,2} \S+ \d{4})\. (?P<tags>(?:#\S+\s+)*)(?P<body>.+)$"
 )
-TIL_RE = re.compile(r"^things-i-learned-(?P<day>\d{2}-[a-z]{3}-\d{4})\.md$")
-HEADING_RE = re.compile(r"(?m)^#{1,6}[ \t]+(?P<title>.+?)[ \t]*$")
 
 
 class ParseError(ValueError):
@@ -39,19 +39,13 @@ class SyncResult:
     til_changed: int
     public_mistakes: int
     skipped_weeks: int
-
-
-def _without_html_comments(markdown: str) -> str:
-    """Remove HTML comments while preserving line numbers for diagnostics."""
-    if markdown.count("<!--") != markdown.count("-->"):
-        raise ParseError("unbalanced HTML comment markers")
-    return COMMENT_RE.sub(lambda match: "\n" * match.group(0).count("\n"), markdown)
+    kept: list[str]
 
 
 def parse_mistakes(markdown: str) -> list[Mistake]:
     """Parse date, leading tags, and the text on either side of #FIX."""
     mistakes: list[Mistake] = []
-    for line_no, line in enumerate(_without_html_comments(markdown).splitlines(), 1):
+    for line_no, line in enumerate(til_sections.without_html_comments(markdown, ParseError).splitlines(), 1):
         if not (match := ROW_RE.match(line)):
             continue
         try:
@@ -83,11 +77,6 @@ def parse_mistakes(markdown: str) -> list[Mistake]:
     return mistakes
 
 
-def week_ending(day: date) -> date:
-    """Return the Sunday ending the Sunday-through-Saturday TIL week containing day."""
-    return day + timedelta(days=7 - ((day.weekday() + 1) % 7))
-
-
 def public_by_week(items: list[Mistake]) -> dict[date, list[Mistake]]:
     """Group public mistakes by TIL week, newest first within each week."""
     grouped: dict[date, list[Mistake]] = {}
@@ -117,7 +106,6 @@ def render_page(items: list[Mistake]) -> str:
         "description: What I got wrong, and what I should say instead. This excludes opinions, predictions, harmless approximations, and debatable claims.",
         "tags: [fact-checks, corrections]",
         "---",
-        "",
     ]
     for sunday in sorted(grouped, reverse=True):
         parts.extend(
@@ -131,101 +119,30 @@ def render_page(items: list[Mistake]) -> str:
     return "\n".join(parts) + "\n"
 
 
-def render_til_block(sunday: date, items: list[Mistake]) -> str:
-    """Render the public mistakes section for one TIL post."""
-    link = f"{SITE_URL}#week-ending-{sunday:%Y-%m-%d}"
-    return "\n".join(
-        [
-            f"## {TIL_HEADING}",
-            "",
-            f"[Week ending {sunday:%d %b %Y}]({link})",
-            "",
-            *(render_entry(item) for item in items),
-        ]
-    )
-
-
 def replace_til_section(content: str, block: str | None) -> str:
     """Replace/remove the managed Mistakes I made Markdown section, wherever it appears."""
-    headings = list(HEADING_RE.finditer(content))
-    targets = [
-        (index, match)
-        for index, match in enumerate(headings)
-        if re.sub(r"[ \t]+#+[ \t]*$", "", match["title"]).strip().casefold()
-        == TIL_HEADING.casefold()
-    ]
-    if len(targets) > 1:
-        raise ParseError(f"found {len(targets)} '{TIL_HEADING}' headings")
-    if not targets:
-        if block is None:
-            return content
-        separator = (
-            ""
-            if content.endswith("\n\n")
-            else "\n"
-            if content.endswith("\n")
-            else "\n\n"
-        )
-        return f"{content}{separator}{block.rstrip()}\n"
-
-    index, target = targets[0]
-    end = headings[index + 1].start() if index + 1 < len(headings) else len(content)
-    start = target.start() - (
-        target.start() > 0 and content[target.start() - 1] == "\n"
-    )
-    before = content[:start]
-    if block is None:
-        return (
-            before
-            + ("\n" if end < len(content) and before.endswith("\n") else "")
-            + content[end:]
-        )
-    separator = (
-        "" if before.endswith("\n\n") else "\n" if before.endswith("\n") else "\n\n"
-    )
-    replacement = separator + (
-        f"{block.rstrip()}\n\n" if end < len(content) else f"{block.rstrip()}\n"
-    )
-    return before + replacement + content[end:]
-
-
-def _til_posts(posts_dir: Path) -> dict[date, Path]:
-    posts: dict[date, Path] = {}
-    for path in posts_dir.glob("*/things-i-learned-*.md"):
-        match = TIL_RE.match(path.name)
-        if match:
-            sunday = datetime.strptime(match["day"], "%d-%b-%Y").date()  # noqa: DTZ007
-            posts[sunday] = path
-    return posts
+    return til_sections.replace_section(content, TIL_HEADING, block)
 
 
 def sync(source: Path, page: Path, posts_dir: Path) -> SyncResult:
     """Plan all outputs, validate them, then write only byte-different files."""
     items = parse_mistakes(source.read_text(encoding="utf-8"))
     grouped = public_by_week(items)
-    til_posts = _til_posts(posts_dir)
-
-    planned: list[tuple[Path, str]] = [(page, render_page(items))]
-    for sunday, path in til_posts.items():
-        current = path.read_text(encoding="utf-8")
-        block = render_til_block(sunday, grouped[sunday]) if sunday in grouped else None
-        planned.append((path, replace_til_section(current, block)))
-
-    changed = [
-        (path, desired)
-        for path, desired in planned
-        if not path.exists() or path.read_text(encoding="utf-8") != desired
-    ]
-    til_changed = sum(path != page for path, _ in changed)
-    for path, desired in changed:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(desired, encoding="utf-8")
-
+    result = til_sections.sync(
+        page,
+        render_page(items),
+        posts_dir,
+        TIL_HEADING,
+        SITE_URL,
+        {sunday: [render_entry(item) for item in values] for sunday, values in grouped.items()},
+        [render_entry(item) for item in items],
+    )
     return SyncResult(
-        written=len(changed),
-        til_changed=til_changed,
+        written=result.written,
+        til_changed=result.til_changed,
         public_mistakes=sum(len(values) for values in grouped.values()),
-        skipped_weeks=len(set(grouped) - set(til_posts)),
+        skipped_weeks=result.skipped_weeks,
+        kept=result.kept,
     )
 
 
@@ -239,14 +156,14 @@ def main() -> int:
     args = parser.parse_args()
     try:
         result = sync(args.source, args.page, args.posts_dir)
-    except ParseError as error:
-        print(f"WARNING: {error}; no files written", file=sys.stderr)
+    except (ParseError, ManagedSectionError) as error:
+        print(f"WARNING: {error}\nNo files written.", file=sys.stderr)
         return 1
     print(
         f"mistakes: {result.public_mistakes} public; {result.written} files written "
         f"({result.til_changed} TIL); {result.skipped_weeks} weeks without TIL posts"
     )
-    return 0
+    return til_sections.report_kept(result.kept)
 
 
 if __name__ == "__main__":

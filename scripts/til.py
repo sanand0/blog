@@ -1,14 +1,14 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["typer>=0.12"]
+# dependencies = ["pyyaml>=6.0", "typer>=0.12"]
 # ///
 """Create weekly blog posts from ~/code/til/{til,llms}.md."""
 
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 import difflib
 import json
 from pathlib import Path
@@ -17,9 +17,12 @@ from typing import Annotated
 
 import typer
 
+import front_matter
+
 
 app = typer.Typer(add_completion=False, no_args_is_help=False)
 NOTE_RE = re.compile(r"^- (?P<day>\d{1,2} [A-Za-z]{3} \d{4})\.\s*(?P<body>.*)$")
+HEADING_RE = re.compile(r"(?m)^#{1,6}[ \t]")
 
 
 @dataclass(frozen=True)
@@ -105,25 +108,48 @@ def load_notes(paths: list[Path]) -> list[Note]:
     return notes
 
 
-def render_post(sunday: date, sources: list[Path], notes: list[Note] | None = None) -> str:
-    """Render the post for the Sunday covering the preceding Sunday through Saturday."""
+def week_notes(sunday: date, notes: list[Note]) -> list[Note]:
+    """Return notes from the preceding Sunday through Saturday, newest first."""
     start = sunday - timedelta(days=7)
-    available_notes = notes if notes is not None else load_notes(sources)
-    notes = sorted(
-        (note for note in available_notes if start <= note.day < sunday),
+    return sorted(
+        (note for note in notes if start <= note.day < sunday),
         key=lambda note: (-note.day.toordinal(), note.order),
     )
-    body = "\n".join(note.body for note in notes)
-    return (
-        "---\n"
-        f"title: Things I Learned - {sunday:%d %b %Y}\n"
-        f"date: {sunday:%Y-%m-%d}T00:00:00+00:00\n"
-        "categories:\n"
-        "  - til\n"
-        "---\n\n"
-        "This week, I learned:\n\n"
-        f"{body}\n"
-    )
+
+
+def post_fields(sunday: date) -> dict:
+    """Front matter that til.py owns."""
+    return {
+        "title": f"Things I Learned - {sunday:%d %b %Y}",
+        "date": datetime(sunday.year, sunday.month, sunday.day, tzinfo=timezone.utc),
+        "categories": ["til"],
+    }
+
+
+def post_body(sunday: date, notes: list[Note]) -> str:
+    """The generated body: an intro and the week's notes."""
+    return "This week, I learned:\n\n" + "\n".join(note.body for note in week_notes(sunday, notes)) + "\n"
+
+
+def render_post(sunday: date, sources: list[Path], notes: list[Note] | None = None) -> str:
+    """Render the post for the Sunday covering the preceding Sunday through Saturday."""
+    notes = notes if notes is not None else load_notes(sources)
+    return front_matter.render(post_fields(sunday)) + "\n" + post_body(sunday, notes)
+
+
+def merge_existing(sunday: date, notes: list[Note], existing: str) -> str:
+    """Update only what til.py owns in an existing post, leaving everything else byte-identical.
+
+    Front matter keys til.py owns (title, date, categories) change only if their values differ.
+    Other keys (e.g. summarize.py's description/tags) and everything from the first heading
+    onwards (e.g. questions.py/mistakes.py sections) are kept as is.
+    """
+    old = front_matter.FRONT_MATTER_RE.match(existing)
+    if not old:
+        return render_post(sunday, [], notes)
+    head = front_matter.merge(existing[: old.end()], post_fields(sunday))
+    tail = HEADING_RE.search(existing, old.end())
+    return f"{head}\n{post_body(sunday, notes)}" + (f"\n{existing[tail.start():]}" if tail else "")
 
 
 def write_post(path: Path, content: str, force: bool) -> None:
@@ -209,32 +235,27 @@ def main(
         planned = []
         for sunday in sundays:
             path = posts_dir / str(sunday.year) / f"things-i-learned-{sunday:%d-%b-%Y}.md".lower()
-            content = render_post(sunday, sources, notes)
             exists = path.exists()
+            content = (
+                merge_existing(sunday, notes, path.read_text(encoding="utf-8"))
+                if exists
+                else render_post(sunday, sources, notes)
+            )
             diff = file_diff(path, content) if exists and not force else None
+            changed = not exists or path.read_text(encoding="utf-8") != content
             result = Result(
                 sunday=sunday.isoformat(),
                 start=(sunday - timedelta(days=7)).isoformat(),
                 end=(sunday - timedelta(days=1)).isoformat(),
-                notes=sum(
-                    1
-                    for line in content.split("This week, I learned:\n\n", 1)[1].splitlines()
-                    if line.startswith("- ")
-                ),
+                notes=len(week_notes(sunday, notes)),
                 path=str(path),
-                status=(
-                    "would-overwrite"
-                    if exists and (force or diff)
-                    else "unchanged"
-                    if exists
-                    else "would-create"
-                ),
-                diff=diff,
+                status="would-create" if not exists else "would-overwrite" if changed else "unchanged",
+                diff=diff or None,
             )
             planned.append((path, content, result))
         if not dry_run:
             for path, content, result in planned:
-                if not path.exists() or force:
+                if result.status == "would-create" or (force and result.status == "would-overwrite"):
                     existed = path.exists()
                     write_post(path, content, force)
                     result.status = "overwritten" if existed else "written"

@@ -63,15 +63,19 @@ def write_tags_json(
 ) -> list[dict]:
     """Write canonical tags with public corpus counts."""
     corpus_counts = corpus_tag_counts(records)
+    counts = {
+        slug: rendered_tag_count(public_root, slug) or corpus_counts.get(slug, 0)
+        for slug in descriptions
+    }
     tags = [
         {
             "slug": slug,
             "url": f"{BLOG_ROOT}/tag/{slug}/",
-            "count": rendered_tag_count(public_root, slug) or corpus_counts.get(slug, 0),
+            "count": counts[slug],
             "description": description,
         }
         for slug, description in descriptions.items()
-        if (rendered_tag_count(public_root, slug) or corpus_counts.get(slug, 0)) > 0
+        if counts[slug] > 0
     ]
     tags.sort(key=lambda item: (-item["count"], item["slug"]))
     output_path.write_text(

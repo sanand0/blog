@@ -1,0 +1,5 @@
+{{- /* Return the count that maps to a full-width footer bar: the 3rd largest, so outliers don't flatten the rest. */ -}}
+{{- $counts := sort . "value" "desc" -}}
+{{- $scale := 1 -}}
+{{- if ge (len $counts) 3 }}{{ $scale = index $counts 2 }}{{ else if $counts }}{{ $scale = index $counts 0 }}{{ end -}}
+{{- return $scale -}}

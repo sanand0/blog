@@ -192,9 +192,7 @@ def write_term_pages(
             continue
         seen.add(slug)
         name = (term.get(name_key) or "").strip() or slug
-        params = {}
-        if term.get("description"):
-            params["description"] = term["description"]
+        params = {key: term[key] for key in ("description", "aliases") if term.get(key)}
         write_index(base_dir / slug / "_index.md", name, params)
 
 
@@ -266,7 +264,7 @@ def build(
 
     metadata = load_metadata(metadata_path)
     categories = metadata.get("categories") or []
-    tags = load_tag_metadata(tag_metadata_path) or metadata.get("tags") or []
+    tags = load_tag_metadata(tag_metadata_path)
     authors = metadata.get("authors") or []
 
     write_term_pages(content_dir, "categories", "Categories", categories)

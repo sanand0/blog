@@ -4,11 +4,15 @@
         {{- $main_sections := site.Params.mainSections | default (slice "posts") -}}
         {{- $base_path := (urls.Parse site.BaseURL).Path | strings.TrimSuffix "/" -}}
         {{- $posts := where site.RegularPages "Type" "in" $main_sections -}}
+        {{- $categories := site.Taxonomies.categories.ByCount -}}
+        {{- $counts := slice -}}
+        {{- range $categories }}{{ $counts = $counts | append .Count }}{{ end -}}
+        {{- $scale := partial "bar_scale.html" $counts }}
         <details class="footer-section" id="footer-categories" open>
             <summary>Categories</summary>
             <ul>
-                {{- range site.Taxonomies.categories.ByCount }}
-                <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" .Page.RelPermalink) }}"><span class="nav-name">{{ .Page.LinkTitle }}</span><span class="nav-count">{{ .Count }}</span></a></li>
+                {{- range $categories }}
+                <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" .Page.RelPermalink) }}" style="--bar-width: {{ partial "bar_width.html" (dict "count" .Count "scale" $scale) }}"><span class="nav-name">{{ .Page.LinkTitle }}</span><span class="nav-count">{{ .Count }}</span></a></li>
                 {{- end }}
             </ul>
         </details>
@@ -18,26 +22,33 @@
                 {{- $byYear := $posts.GroupByDate "2006" -}}
                 {{- $latestYear := "" -}}
                 {{- if $byYear -}}{{- $latestYear = (index $byYear 0).Key -}}{{- end -}}
-                {{- range $posts.GroupByDate "2006-01" }}
+                {{- $byMonth := where ($posts.GroupByDate "2006-01") "Key" "like" (printf "^%s-" $latestYear) -}}
+                {{- $counts = slice -}}
+                {{- range $byMonth }}{{ $counts = $counts | append (len .Pages) }}{{ end -}}
+                {{- range $byYear }}{{ if ne .Key $latestYear }}{{ $counts = $counts | append (len .Pages) }}{{ end }}{{ end -}}
+                {{- $scale = partial "bar_scale.html" $counts -}}
+                {{- range $byMonth }}
                     {{- $parts := split .Key "-" -}}
                     {{- $year := index $parts 0 -}}
-                    {{- if eq $year $latestYear }}
                     {{- $t := time.AsTime (printf "%s-01T00:00:00Z" .Key) -}}
-                    <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" (printf "%s/%s/%s/" $base_path $year (index $parts 1))) }}"><span class="nav-name">{{ $t.Format "Jan 2006" }}</span><span class="nav-count">{{ len .Pages }}</span></a></li>
-                    {{- end }}
+                    <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" (printf "%s/%s/%s/" $base_path $year (index $parts 1))) }}" style="--bar-width: {{ partial "bar_width.html" (dict "count" (len .Pages) "scale" $scale) }}"><span class="nav-name">{{ $t.Format "Jan 2006" }}</span><span class="nav-count">{{ len .Pages }}</span></a></li>
                 {{- end }}
                 {{- range $byYear }}
                     {{- if ne .Key $latestYear }}
-                    <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" (printf "%s/%s/" $base_path .Key)) }}"><span class="nav-name">{{ .Key }}</span><span class="nav-count">{{ len .Pages }}</span></a></li>
+                    <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" (printf "%s/%s/" $base_path .Key)) }}" style="--bar-width: {{ partial "bar_width.html" (dict "count" (len .Pages) "scale" $scale) }}"><span class="nav-name">{{ .Key }}</span><span class="nav-count">{{ len .Pages }}</span></a></li>
                     {{- end }}
                 {{- end }}
             </ul>
         </details>
+        {{- $tags := first 24 site.Taxonomies.tags.ByCount -}}
+        {{- $counts = slice -}}
+        {{- range $tags }}{{ $counts = $counts | append .Count }}{{ end -}}
+        {{- $scale = partial "bar_scale.html" $counts }}
         <details class="footer-section" id="footer-tags" open>
             <summary>Tags</summary>
             <ul>
-                {{- range first 24 site.Taxonomies.tags.ByCount }}
-                <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" .Page.RelPermalink) }}"><span class="nav-name">{{ .Page.LinkTitle }}</span><span class="nav-count">{{ .Count }}</span></a></li>
+                {{- range $tags }}
+                <li><a href="{{ partial "rel_link.html" (dict "from" $ "to" .Page.RelPermalink) }}" style="--bar-width: {{ partial "bar_width.html" (dict "count" .Count "scale" $scale) }}"><span class="nav-name">{{ .Page.LinkTitle }}</span><span class="nav-count">{{ .Count }}</span></a></li>
                 {{- end }}
             </ul>
         </details>
@@ -78,11 +89,9 @@
 
 {{- $enable_code_copy := and (eq .Kind "page") (ne .Layout "archives") (ne .Layout "search") (.Param "ShowCodeCopyButtons") -}}
 {{- $script_src := partial "rel_link.html" (dict "from" . "to" "js/site.js") -}}
-{{- $nav_json_src := partial "rel_link.html" (dict "from" . "to" "nav.json") -}}
 <script
     src="{{ $script_src }}"
     data-site-script="true"
-    data-nav-json="{{ $nav_json_src }}"
     data-enable-scroll-top="{{ if not site.Params.disableScrollToTop }}true{{ else }}false{{ end }}"
     data-enable-theme-toggle="{{ if not site.Params.disableThemeToggle }}true{{ else }}false{{ end }}"
     data-enable-code-copy="{{ if $enable_code_copy }}true{{ else }}false{{ end }}"

@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["pyyaml>=6.0", "scikit-learn>=1.6", "typer>=0.12"]
+# dependencies = ["numpy", "pyyaml>=6.0", "scikit-learn>=1.6", "typer>=0.12"]
 # ///
 """Build static related-post rankings without network access."""
 

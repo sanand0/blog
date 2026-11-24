@@ -1,10 +1,11 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["typer>=0.9", "ruamel.yaml"]
+# dependencies = ["pyyaml>=6.0", "typer>=0.9", "ruamel.yaml"]
 # ///
 """Evaluate and explicitly promote proposed blog tags."""
 
+from collections import Counter
 import difflib
 from hashlib import sha256
 from io import StringIO
@@ -16,8 +17,10 @@ import tempfile
 from typing import Annotated, Any
 
 from ruamel.yaml import YAML
-from ruamel.yaml.comments import CommentedMap, CommentedSeq
+from ruamel.yaml.comments import CommentedMap
 import typer
+
+import front_matter
 
 
 app = typer.Typer(add_completion=False)
@@ -45,12 +48,6 @@ def parse_frontmatter(text: str) -> tuple[dict, str]:
     if not text.startswith("---") or (end := text.find("\n---", 3)) < 0:
         return CommentedMap(), text
     return make_yaml().load(text[3:end]) or CommentedMap(), text[end + 4 :].lstrip("\n")
-
-
-def dump_document(metadata: dict, body: str) -> bytes:
-    stream = StringIO()
-    make_yaml().dump(metadata, stream)
-    return f"---\n{stream.getvalue()}---\n\n{body}".encode()
 
 
 def load_yaml(path: Path) -> dict:
@@ -166,6 +163,42 @@ def atomic_replace_many(updates: dict[Path, bytes]) -> None:
             path.unlink(missing_ok=True)
 
 
+def tag_counts(root: Path) -> Counter[str]:
+    """Count posts and pages under root whose front matter lists each tag."""
+    loader = YAML(typ="safe")
+    counts: Counter[str] = Counter()
+    for path in sorted([*(root / "posts").rglob("*.md"), *(root / "pages").rglob("*.md")]):
+        text = path.read_text(encoding="utf-8")
+        if not text.startswith("---") or (end := text.find("\n---", 3)) < 0:
+            continue
+        frontmatter = loader.load(text[3:end]) or {}
+        tags = frontmatter.get("tags") if isinstance(frontmatter, dict) else None
+        counts.update({str(tag) for tag in (tags if isinstance(tags, list) else [tags] if tags else [])})
+    return counts
+
+
+@app.command()
+def recount(
+    root: Annotated[Path, typer.Option("--root")] = Path("."),
+    metadata: Annotated[Path, typer.Option("--metadata")] = Path("metadata-tags.yml"),
+) -> None:
+    """Refresh each canonical tag's `count` (used by summarize.py to rank tags)."""
+    counts = tag_counts(root)
+    data = load_yaml(metadata)
+    tags = data.get("tags") or {}
+    changed = 0
+    for tag, details in tags.items():
+        if details.get("count") != counts[str(tag)]:
+            details["count"] = counts[str(tag)]
+            changed += 1
+    if "canonical_tag_count" in data:
+        data["canonical_tag_count"] = len(tags)
+    content = yaml_bytes(data)
+    if content != metadata.read_bytes():
+        atomic_replace_many({metadata: content})
+    typer.echo(f"tag-counts\t{changed} changed\t{len(tags)} tags")
+
+
 @app.command("evaluate")
 def evaluate_command(
     root: Annotated[Path, typer.Option("--root")] = Path("."),
@@ -207,13 +240,11 @@ def promote(
     updates = {metadata: yaml_bytes(metadata_data)}
     for source in row["sources"]:
         path = Path(source) if Path(source).is_absolute() else root / source
-        frontmatter, body = parse_frontmatter(path.read_text(encoding="utf-8"))
+        text = path.read_text(encoding="utf-8")
+        frontmatter, _ = parse_frontmatter(text)
         existing_tags = [str(tag) for tag in frontmatter.get("tags") or []]
         values = sorted(set([*existing_tags, canonical_tag]))
-        sequence = CommentedSeq(values)
-        sequence.fa.set_flow_style()
-        frontmatter["tags"] = sequence
-        updates[path] = dump_document(frontmatter, body)
+        updates[path] = front_matter.merge(text, {"tags": values}).encode()
 
     ledger_data = load_yaml(ledger)
     ledger_data.setdefault("proposals", {}).pop(row["proposal"], None)

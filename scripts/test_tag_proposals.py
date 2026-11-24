@@ -102,7 +102,7 @@ def test_promote_updates_metadata_posts_and_ledger(tmp_path):
     sources = {}
     for index in range(3):
         relative = f"posts/{index}.md"
-        text = f"---\ntags: [llms]\n---\n\nPost {index}\n"
+        text = f"---\ntitle: 'Quoted: {index}'\ncategories:\n- flush\ntags: [llms]\n---\n\nPost {index}\n"
         sources[relative] = {"content_hash": write_post(tmp_path, relative, text)}
     write_ledger(ledger, {"agent-memory": {"sources": sources}})
 
@@ -118,6 +118,9 @@ def test_promote_updates_metadata_posts_and_ledger(tmp_path):
     for index in range(3):
         frontmatter = tag_proposals.parse_frontmatter((tmp_path / f"posts/{index}.md").read_text())[0]
         assert frontmatter["tags"] == ["agent-memory", "llms"]
+        assert (tmp_path / f"posts/{index}.md").read_text() == (
+            f"---\ntitle: 'Quoted: {index}'\ncategories:\n- flush\ntags: [agent-memory, llms]\n---\n\nPost {index}\n"
+        ), "only the tags line changes"
 
 
 def test_promote_refuses_stale_evidence_without_writes(tmp_path):
@@ -136,3 +139,18 @@ def test_promote_refuses_stale_evidence_without_writes(tmp_path):
 
     assert result.exit_code != 0
     assert (metadata.read_bytes(), ledger.read_bytes()) == before
+
+
+def test_recount_refreshes_counts_from_front_matter(tmp_path):
+    metadata = tmp_path / "metadata-tags.yml"
+    write_metadata(metadata)
+    write_post(tmp_path, "posts/2026/a.md", "---\ntitle: A\ntags: [llms, data-visualization]\n---\nBody\n")
+    write_post(tmp_path, "pages/b.md", "---\ntitle: B\ntags:\n  - llms\n---\nBody\n")
+    write_post(tmp_path, "posts/2026/c.md", "No front matter, tags: [llms]\n")
+
+    result = RUNNER.invoke(tag_proposals.app, ["recount", "--root", str(tmp_path), "--metadata", str(metadata)])
+    assert result.exit_code == 0, result.output
+    tags = YAML_LOADER.load(metadata.read_text())["tags"]
+    assert tags["llms"]["count"] == 2
+    assert tags["data-visualization"]["count"] == 1
+    assert "aliases: [large language models]" in metadata.read_text()

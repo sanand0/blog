@@ -1,7 +1,5 @@
-build: description
+build:
   bash setup.sh
-description:
-  find posts pages -type f -name '*.md' -exec awk 'FNR==1{d="0000-00-00"} /^date:/{d=$2} /^(summary|description|tags):/{print d "\t" FILENAME ":" $0}' {} + | sort -r | cut -f2- > description.md
 talks:
   uv run scripts/talks.py
 update:
@@ -10,11 +8,14 @@ update:
 
   mapfile -t markdown < <(find posts pages -name '*.md' -print | sort)
   uv run ~/code/scripts/summarize.py blog "${markdown[@]}" --provider chatgpt --workers 8
+  uv run scripts/tag_proposals.py recount
 
   just build
   just test
 test:
-  uv run --with pytest --with pyyaml --with typer --with numpy --with pandas --with pyarrow --with ruamel.yaml --with scikit-learn pytest -q scripts
+  uv run --with pytest --with pyyaml --with typer --with numpy --with ruamel.yaml --with scikit-learn --with duckdb --with rich --with tenacity --with python-dotenv pytest -q scripts
+tags-recount:
+  uv run scripts/tag_proposals.py recount
 tags-review:
   uv run scripts/tag_proposals.py evaluate
 tags-promote tag description:
@@ -33,4 +34,4 @@ embeddings:
   uv run analysis/embeddings/blogmap.py
   cp -R analysis/embeddings/blogmap ~/r2/files/blog/
 serve:
-  cd public && python -m http.server 8000
+  cd public && uv run python -m http.server 8000

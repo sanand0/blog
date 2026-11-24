@@ -134,3 +134,75 @@ def test_sync_updates_archive_and_matching_til_without_touching_frontmatter(tmp_
     assert hidden.written == 2
     assert "Too much" not in page.read_text()
     assert post.read_text() == base
+
+
+def _til_with_image(tmp_path):
+    source = tmp_path / "mistakes.md"
+    page = tmp_path / "pages/mistakes-i-made.md"
+    posts = tmp_path / "posts"
+    post = posts / "2026/things-i-learned-06-sep-2026.md"
+    post.parent.mkdir(parents=True)
+    post.write_text("---\ntitle: TIL\n---\n\nThis week, I learned:\n\n- Existing.\n")
+    source.write_text(
+        "- 02 Sep 2026. #PUBLIC #LOW I said **AI learns anything it can verify.** #FIX Verification enables learning.\n"
+        "- 01 Sep 2026. #PUBLIC #LOW I said **Two.** #FIX Fix two.\n"
+    )
+    mistakes.sync(source, page, posts)
+    image = "  ![](https://example.com/one.avif)"
+    post.write_text(post.read_text().replace("  **LOW**\n- I said **Two.**", f"  **LOW**\n\n{image}\n\n- I said **Two.**"))
+    return source, page, posts, post, image
+
+
+def test_sync_keeps_hand_added_images_with_their_entry(tmp_path):
+    source, page, posts, post, image = _til_with_image(tmp_path)
+    assert mistakes.sync(source, page, posts).written == 0
+
+    # Corrections and rewording (e.g. a regenerated source) keep the image under the same entry.
+    source.write_text(
+        source.read_text()
+        .replace("Fix two.", "Fix two, revised.")
+        .replace("anything it can verify.**", "anything that it can verify.**")
+    )
+    result = mistakes.sync(source, page, posts)
+    assert result.til_changed == 1 and result.kept == []
+    text = post.read_text()
+    assert f"**AI learns anything that it can verify.**\\\n  **Correction**: Verification enables learning.\\\n  **LOW**\n\n{image}\n\n- I said **Two.**" in text
+    assert "Fix two, revised." in text
+
+
+def test_sync_leaves_post_unchanged_when_hand_edits_cannot_be_placed(tmp_path, capsys):
+    source, page, posts, post, image = _til_with_image(tmp_path)
+
+    # The imaged entry is made private: don't drop the image; leave the post for a human.
+    source.write_text(source.read_text().replace("02 Sep 2026. #PUBLIC", "02 Sep 2026. #PRIVATE"))
+    before = post.read_text()
+    result = mistakes.sync(source, page, posts)
+    assert post.read_text() == before
+    assert result.written == 1 and "gone" in result.kept[0] and "AI learns" in result.kept[0]
+    assert mistakes.til_sections.report_kept(result.kept) == 1
+    assert "left these TIL sections unchanged" in capsys.readouterr().err
+
+
+def test_sync_keeps_hand_written_entries(tmp_path):
+    source, page, posts, post, image = _til_with_image(tmp_path)
+    post.write_text(post.read_text().rstrip("\n") + "\n- I also said something not in the source.\n")
+    source.write_text(source.read_text().replace("Fix two.", "Fix two, revised."))
+    before = post.read_text()
+
+    result = mistakes.sync(source, page, posts)
+    assert post.read_text() == before
+    assert "not in the source" in result.kept[0]
+
+
+def test_sync_keeps_existing_page_front_matter(tmp_path):
+    source = tmp_path / "mistakes.md"
+    page = tmp_path / "pages/mistakes-i-made.md"
+    (tmp_path / "posts").mkdir()
+    page.parent.mkdir(parents=True)
+    page.write_text("---\ntitle: Mistakes I made\ntags: [hand-picked]\n---\n\nold body\n")
+    source.write_text("- 01 Sep 2026. #PUBLIC I said **X.** #FIX Y.\n")
+
+    mistakes.sync(source, page, tmp_path / "posts")
+    text = page.read_text()
+    assert text.startswith("---\ntitle: Mistakes I made\ntags: [hand-picked]\n---\n")
+    assert "old body" not in text and "I said **X.**" in text

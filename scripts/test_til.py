@@ -144,3 +144,33 @@ def test_existing_post_is_not_overwritten_and_prints_diff(tmp_path):
     assert forced.exit_code == 0
     assert "overwritten" in forced.stdout
     assert "--- " not in forced.stdout
+
+
+def test_force_keeps_added_front_matter_and_later_sections(tmp_path):
+    source_dir = tmp_path / "source"
+    posts_dir = tmp_path / "posts"
+    source_dir.mkdir()
+    path = posts_dir / "2026/things-i-learned-07-jun-2026.md"
+    path.parent.mkdir(parents=True)
+    (source_dir / "til.md").write_text("- 06 Jun 2026. Corrected note\n- 05 Jun 2026. Other note\n")
+    (source_dir / "llms.md").write_text("")
+    path.write_text(
+        "---\ntitle: Old title\ndate: 2026-06-07T00:00:00+00:00\ncategories:\n- til\n"
+        "description: Keep me.\ntags:\n  - keep\n---\n\nThis week, I learned:\n\n- Typo note\n\n"
+        "## Mistakes I made\n\n- Keep this section.\n"
+    )
+    args = ["--week", "2026-06-07", "--source-dir", str(source_dir), "--posts-dir", str(posts_dir)]
+
+    result = CliRunner().invoke(til.app, [*args, "--force"])
+    assert result.exit_code == 0
+    assert '"notes": 2' in result.stdout
+    text = path.read_text()
+    assert text.startswith(
+        "---\ntitle: Things I Learned - 07 Jun 2026\ndate: 2026-06-07T00:00:00+00:00\ncategories:\n- til\n"
+        "description: Keep me.\ntags:\n  - keep\n---\n"
+    ), "only the changed title is rewritten; other keys keep their formatting"
+    assert "- Corrected note\n- Other note\n\n## Mistakes I made\n\n- Keep this section.\n" in text
+    assert "Typo note" not in text
+
+    again = CliRunner().invoke(til.app, args)
+    assert '"status": "unchanged"' in again.stdout

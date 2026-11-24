@@ -146,3 +146,8 @@ def test_parse_questions_warns_on_date_like_typos_and_unclosed_comments():
         questions.parse_questions(
             "<!--\n- 22 Aug 2026. Alice: #PUBLIC This must stay commented? #ANS Yes.\n"
         )
+
+
+def test_render_page_does_not_repeat_title_as_heading():
+    page = questions.render_page(questions.parse_questions("- 22 Aug 2026. Alice: #PUBLIC Q? #ANS A.\n"))
+    assert "\n# Questions I am asked" not in page

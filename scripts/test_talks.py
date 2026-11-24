@@ -61,13 +61,13 @@ def write_config(path: Path, entries: list[dict]) -> None:
 def test_render_post_is_natural_and_uses_config_only():
     text = talks.render_post(SAMPLE)
 
-    assert 'title: "How Do You Manage Something Smarter Than You?"' in text
-    assert 'date: "2026-09-19T09:30:00+05:30"' in text
-    assert "categories:\n- talks" in text
+    assert "title: How Do You Manage Something Smarter Than You?\n" in text
+    assert "date: 2026-09-19T09:30:00+05:30\n" in text
+    assert "categories:\n  - talks\n" in text
     assert "tags: []" in text
-    assert 'description: "Managing AI resembles managing experts."' in text
+    assert "description: Managing AI resembles managing experts.\n" in text
     assert (
-        'talk_url: "https://talks.s-anand.net/2026-08-07-data-hack-summit/"'
+        "talk_url: https://talks.s-anand.net/2026-08-07-data-hack-summit/\n"
         in text
     )
     assert "talk_categories:" not in text
@@ -225,7 +225,7 @@ def test_session_datetime_defaults_to_noon_ist():
     sample = {**SAMPLE}
     sample.pop("time")
     assert talks.session_datetime(sample) == "2026-09-19T12:00:00+05:30"
-    assert 'date: "2026-09-19T12:00:00+05:30"' in talks.render_post(sample)
+    assert "date: 2026-09-19T12:00:00+05:30\n" in talks.render_post(sample)
 
 
 def test_session_datetime_preserves_config_offset():

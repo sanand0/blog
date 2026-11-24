@@ -98,6 +98,11 @@ def content_hash(path: Path) -> str:
     return hashlib.sha256(payload).hexdigest()[:16]
 
 
+def is_current(row: tuple[str, str | None] | None, digest: str) -> bool:
+    """Whether a stored (hash, hash_version) vector was made from this exact input under the current contract."""
+    return bool(row) and row[0] == digest and row[1] == CACHE_HASH_VERSION
+
+
 def strip_comments(text: str) -> str:
     """Drop trailing blog comment sections from markdown content."""
     return _COMMENTS_RE.sub("", text).strip()
@@ -236,7 +241,7 @@ def main(
         rel = str(f.relative_to(ROOT))
         h = content_hash(f)
         row = existing.get(rel)
-        if row and row[0] == h and row[1] == CACHE_HASH_VERSION:
+        if is_current(row, h):
             hash_hits += 1
             continue  # content unchanged — skip
         if row and row[1] != CACHE_HASH_VERSION:

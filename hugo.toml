@@ -72,15 +72,8 @@ cleanDestinationDir = true
 [params.github]
   rawMarkdownBase = "https://raw.githubusercontent.com/sanand0/blog/main"
 
-[outputFormats]
-  [outputFormats.navjson]
-    mediaType = "application/json"
-    baseName = "nav"
-    isPlainText = true
-    notAlternative = true
-
 [outputs]
-  home = ["HTML", "RSS", "navjson"]
+  home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
   term = ["HTML", "RSS"]

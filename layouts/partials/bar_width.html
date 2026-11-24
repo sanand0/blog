@@ -1,0 +1,2 @@
+{{- /* Footer bar width (%) for a count, capped at 100. Pass (dict "count" n "scale" s). */ -}}
+{{- return printf "%.1f%%" (math.Min 100 (div (mul 100.0 .count) .scale)) -}}
