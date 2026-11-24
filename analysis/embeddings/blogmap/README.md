@@ -1,12 +1,12 @@
 # Embedding Visualization
 
-This visualization uses the refreshed embeddings in `analysis/embeddings.parquet`:
+This visualization uses the refreshed embeddings in `analysis/embeddings/embeddings.parquet`:
 
 - comments stripped before embedding
 - long image/link dumps removed when the remaining prose is tiny
 - truncation cap increased to 20k characters
 
-The plots linked below were regenerated from the refreshed embeddings under [`../2026-03-15-embedding-visualization/`](../2026-03-15-embedding-visualization/).
+The plots linked below were regenerated from the refreshed embeddings in [`analysis/embeddings/`](../README.md).
 
 ## What The UMAP Shows
 
@@ -34,7 +34,7 @@ The embedding space now has a main body plus a handful of detached points or tin
 
 ### UMAP Colored By Year
 
-![UMAP by year](../2026-03-15-embedding-visualization/umap-year.png)
+![UMAP by year](../umap-year.png)
 
 This is the clearest plot in the set.
 
@@ -44,7 +44,7 @@ This is the clearest plot in the set.
 
 ### UMAP Colored By Cluster
 
-![UMAP by cluster](../2026-03-15-embedding-visualization/umap-clusters.png)
+![UMAP by cluster](../umap-clusters.png)
 
 The refreshed run produces **12** semantic regions. The largest visually meaningful ones are:
 
@@ -61,7 +61,7 @@ The cluster view is useful mainly as a shape map. The category view is still bet
 
 ### Yearly Embedding Centroids
 
-![Yearly centroids](../2026-03-15-embedding-visualization/year-centroid-drift.png)
+![Yearly centroids](../year-centroid-drift.png)
 
 The centroid plot shows the same story in simpler form:
 
@@ -129,10 +129,10 @@ The practical result is that the modern region reads more clearly as a semantic 
 
 If you are scanning the plots quickly:
 
-1. Start with [`umap-year.png`](../2026-03-15-embedding-visualization/umap-year.png) to understand the broad motion of the corpus.
-2. Then open [`umap-clusters.png`](../2026-03-15-embedding-visualization/umap-clusters.png) to see the semantic regions.
-3. Use [`year-centroid-drift.png`](../2026-03-15-embedding-visualization/year-centroid-drift.png) to verify that the "recent shift" is real and not just a local visual quirk.
-4. Use [`category-overlap-heatmap.png`](../2026-03-15-embedding-visualization/category-overlap-heatmap.png) when you want to understand why some categories visually bleed into each other.
+1. Start with [`umap-year.png`](../umap-year.png) to understand the broad motion of the corpus.
+2. Then open [`umap-clusters.png`](../umap-clusters.png) to see the semantic regions.
+3. Use [`year-centroid-drift.png`](../year-centroid-drift.png) to verify that the "recent shift" is real and not just a local visual quirk.
+4. Use [`category-overlap-heatmap.png`](../category-overlap-heatmap.png) when you want to understand why some categories visually bleed into each other.
 
 ## Takeaways
 
