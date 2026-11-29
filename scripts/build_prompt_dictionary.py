@@ -70,7 +70,7 @@ def collect(source: Path) -> dict[str, str]:
 
 def build(source: Path, output: Path) -> dict[str, str]:
     entries = collect(source)
-    data = HEADER + "".join(f"{key}\t{value}\t\t\n" for key, value in sorted(entries.items()))
+    data = HEADER + "".join(f"{key}\t{value}\ten-GB\t\n" for key, value in sorted(entries.items()))
     output.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(output, "w") as archive:
         archive.writestr(ZipInfo("dictionary.txt"), data, compress_type=ZIP_DEFLATED)

@@ -37,7 +37,7 @@ def test_zip(tmp_path):
     assert build(source, output) == {"xalpha": "Hello world!", "xbeta": "Unicode: café ✓"}
     with ZipFile(output) as archive:
         assert archive.namelist() == ["dictionary.txt"]
-        assert archive.read("dictionary.txt").decode() == HEADER + "xalpha\tHello world!\t\t\nxbeta\tUnicode: café ✓\t\t\n"
+        assert archive.read("dictionary.txt").decode() == HEADER + "xalpha\tHello world!\ten-GB\t\nxbeta\tUnicode: café ✓\ten-GB\t\n"
         assert archive.testzip() is None
     (source / "fragments.md").write_text("<!-- shortcut: xalpha -->\n```\nDuplicate\n```\n")
     with pytest.raises(ValueError, match="duplicate"):
