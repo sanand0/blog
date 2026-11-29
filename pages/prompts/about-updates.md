@@ -4,6 +4,7 @@ date: 2026-06-30T19:27:24+08:00
 classes: wrap-code
 description: Update people summary pages based on transcripts every week
 tags: [mcp, transcripts, system-prompt, markdown]
+shortcut: xabout
 ---
 
 <!--

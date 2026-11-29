@@ -5,6 +5,7 @@ lastmod: "2025-09-21T11:44:00Z"
 classes: wrap-code
 description: I created a prompt to transform behavioral notes and post-mortems into actionable habit cards. It uses a structured pipeline—including fact-checking, ranking tactics, and role-play stress-testing—to turn vague reflections into robust, testable daily habits.
 tags: [prompt-engineering]
+shortcut: xhabit
 ---
 
 Generate habits to follow from reviews / post-mortems / notes.

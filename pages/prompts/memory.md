@@ -4,6 +4,7 @@ date: 2026-11-26T23:03:00+08:00
 classes: wrap-code
 description: Maintain useful, evidence-backed personal context for AI agents.
 tags: [generative-ai, memory, system-prompt]
+shortcut: xmemory
 ---
 
 ```markdown

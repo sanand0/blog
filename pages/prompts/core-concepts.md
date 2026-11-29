@@ -5,6 +5,7 @@ lastmod: "2025-12-14T12:55:14Z"
 classes: wrap-code
 description: Extract the most useful, non-intuitive, and well-established principles from any domain using this prompt.
 tags: [prompt-engineering, mental-models, fact-checking]
+shortcut: [xconcepts, xconceptold]
 ---
 
 Distill core concepts from a topic.

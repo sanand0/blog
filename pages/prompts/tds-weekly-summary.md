@@ -4,6 +4,7 @@ date: 2026-10-29T22:57:16+01:00
 classes: wrap-code
 description: Summarize TDS student discussions
 tags: [data-analysis, learning, teaching]
+shortcut: xtds
 ---
 
 ```markdown

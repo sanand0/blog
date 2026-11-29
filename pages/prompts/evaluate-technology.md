@@ -5,6 +5,7 @@ lastmod: "2025-12-07T12:16:08Z"
 classes: wrap-code
 description: I evaluate technologies using a rigorous rubric centered on popularity, momentum, cost, and documentation. My criteria prioritize CLI-first tools, open standards, and declarative configurations, ensuring I select the top three options backed by verified primary sources and benchmarks.
 tags: [cli-tools, open-source, benchmarking, llm-evaluation]
+shortcut: xtech
 ---
 
 Evaluate technologies on criteria I care about.

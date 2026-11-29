@@ -11,30 +11,35 @@ Prompt fragments useful to add to other prompts.
 
 ## Analysis notes
 
+<!-- shortcut: xnotes -->
 ```markdown
 As you analyze, note any interesting findings (patterns, anomalies, alternate perspectives, future explorations) in notes-v1.md.
 ```
 
 ## ASD-STE-100 Simple English
 
+<!-- shortcut: xsimple -->
 ```markdown
 Write very clearly and simply, like the UK Govt Comms / ASD-STE-100, for an audience that doesn't know our discussion and forgets what they said or heard.
 ```
 
 ## Best practices and ancient wisdom
 
+<!-- shortcut: xwisdom -->
 ```markdown
 Research best practices from modern research and ancient wisdom.
 ```
 
 ## Binding constraints and slow variables
 
+<!-- shortcut: xconstraints -->
 ```markdown
 Identify the binding constraints and slow variables - what governs here regardless of improvements elsewhere?
 ```
 
 ## Blog post
 
+<!-- shortcut: xblog -->
 ```markdown
 Write in a crisp first-person blog voice: conversational, curious, and slightly mischievous, describing exactly what you did and what happened.
 Be terse: short sentences, short punchy paragraphs, and occasional lists. Use simple words. Avoid corporate fluff and jargon. Max 300 words.
@@ -48,6 +53,7 @@ Show key snippets of actual prompts & results verbatim in code blocks.
 
 ## Blog description and tags metadata
 
+<!-- shortcut: xmetadata -->
 ```markdown
 Generate a description and tags as metadata for this blog post. Format:
 
@@ -63,6 +69,7 @@ Tags are the smallest set of canonical topics that would help an AI agent decide
 
 ## Blog illustration
 
+<!-- shortcut: xillustrate -->
 ```markdown
 Pick an appropriate, impactful, illustration style for this blog post from the following list.
 Draw as a visually rich, intricately detailed, colorful, and funny, illustration.
@@ -90,18 +97,21 @@ Think about the most important points, structure it logically so that the illust
 
 ## Book summary
 
+<!-- shortcut: xbook -->
 ```markdown
 Comprehensively and engagingly summarize and fact-check, writing in Malcolm Gladwell's style (ELI15), the book:
 ```
 
 ## Book cluster
 
+<!-- shortcut: xbooks -->
 ```
 Comprehensively and engagingly summarize, compare and fact-check, writing in Malcolm Gladwell's style (ELI15), the books:
 ```
 
 ## Book implications
 
+<!-- shortcut: xbookapply -->
 ```
 Based on what you know of me, what are the implications for me? Use relevant skills.
 ```
@@ -152,6 +162,7 @@ Other styles: SCAMPER, TRIZ, lateral thinking, etc.
 
 ## Browsing history
 
+<!-- shortcut: xbrowse -->
 ```markdown
 Based on my browsing history below, summarize what I did, grouping into logical groups like:
 
@@ -166,6 +177,7 @@ Ask me questions for whatever's unclear.
 
 <!--- https://chatgpt.com/c/6a577f6d-7c98-83ee-b6ae-a7f13369caf1 -->
 
+<!-- shortcut: xhalf -->
 ```markdown
 Review the notes below. Output only claims needing #ForNow (likely to change within months) or #Wrong (false, unsupported, or incorrect) tags, quoting the shortest identifying fragment.
 Skip claims that already have a #ForNow or #Wrong tag - or this is clearly implied by the context.
@@ -179,6 +191,7 @@ Older version:
 
 <!-- https://claude.ai/chat/e7d1e20f-b7b7-4e1a-9cd8-d6b40be16079 -->
 
+<!-- shortcut: xhalfold -->
 ```markdown
 Research and categorize each claim's accuracy half-life with a concise (2-6, max 10 word) reason and next review time (if required) added inline. Categorize as:
 
@@ -193,12 +206,14 @@ e.g. (⚪), (⚫ ... reason ...), (🔴 Model & methods change rapidly. Review O
 
 ## Claude Code Chunk / Fragment data story
 
+<!-- shortcut: xchunk -->
 ```markdown
 IMPORTANT: Because Claude will almost certainly stall when generating such a large file at one shot, you MUST break this into parts, generating the .html in chunks or layered edits (keeping each chunk small, max 100KB of edits) and saving it, checking it, then updating it with the next iteration, and so on.
 ```
 
 ## Coding style prompt
 
+<!-- shortcut: xcodeprompt -->
 ```markdown
 Share a concise prompt I can pass to Codex / Claude Code to implement this.
 In @LocalMCP2 look at ~/code/scripts/prompts/ to see how I prompt.
@@ -210,6 +225,7 @@ Align with these. Avoid duplication.
 
 <!-- https://chatgpt.com/c/6a5deadb-a5b8-83ee-80f0-a9f67bfcf9ae + https://claude.ai/chat/e2e01959-fda1-468b-80e0-59294450a282 -->
 
+<!-- shortcut: xinbound -->
 ```markdown
 Help me decide what to do with this inbound message by researching the person, filtering for meaningful signals, and recommending the best low-commitment response.
 
@@ -243,6 +259,7 @@ Output only:
 
 ## Compare models
 
+<!-- shortcut: xcompare -->
 ```markdown
 Here's how another agent answered the same question.
 Fact-check and critically evaluate yours and theirs - only the parts that'll change the outcome and where there's disagreement.
@@ -256,10 +273,13 @@ Take what's better, drop what's worse, explore any new thoughts this leads you t
 
 ## Core concepts
 
+<!-- shortcut: xcore https://www.s-anand.net/blog/prompts/core-concepts/ -->
+
 Migrated to [`~/code/blog/pages/prompts/core-concepts.md`](https://github.com/sanand0/blog/blob/24aa51c7c16a3b6432371571b9a4465edb4ec4d3/pages/prompts/core-concepts.md#version-2-31-mar-2026)
 
 ## Comic page
 
+<!-- shortcut: xcomic -->
 ```markdown
 Draw this as a full-color explainer comic page (portrait) - sequential explanation, friendly narrator, diagrams embedded inside panels, visual metaphors, self-aware captions, and clear cause-and-effect storytelling.
 Style: expressive characters, comic-style ALL CAPS, vibrant modern colors, clear visual hierarchy.
@@ -278,6 +298,7 @@ Draw Anand (if present) using the reference image (if available), else with squa
 
 ## Comic strip
 
+<!-- shortcut: xstrip -->
 ```markdown
 Draw this as a simple black and white line drawing comic strip (1:1) with minimal shading.
 Single panel.
@@ -292,6 +313,7 @@ Keep it SIMPLE. One glance, even without any text, is enough to evoke the laugh.
 
 ## Comic suggestions
 
+<!-- shortcut: xcomicideas -->
 ```markdown
 Give me ideas for a single panel comic that VISUALLY communicates the spirit of (or the central or key message of) the content below.
 Pick a SINGLE point to convey.
@@ -305,6 +327,7 @@ DO NOT DRAW. Just give me simple, funny ideas.
 
 Copy-paste content from an application to demo as Markdown. Then add this.
 
+<!-- shortcut: xdemo -->
 ```markdown
 Given this content from an application, how should I demo it and what should I point out as specific examples. Use concise bullets.
 ```
@@ -313,12 +336,14 @@ Given this content from an application, how should I demo it and what should I p
 
 ## Draw Infographic poster
 
+<!-- shortcut: xinfographic -->
 ```
 Draw this as a visually rich, intricately detailed, colorful, and funny, infographic poster.
 ```
 
 ## Draw Sketchnote (thinking)
 
+<!-- shortcut: xsketch -->
 ```markdown
 Draw this as a visually rich, intricately detailed, colorful, and funny, sketchnote.
 Use a comic-style ALL CAPS font.
@@ -328,12 +353,14 @@ Think about the most important points, structure it logically so that the sketch
 
 ## Draw Visual metaphor diagram
 
+<!-- shortcut: xmetaphor -->
 ```markdown
 Draw this as a visually rich, intricately detailed, colorful, and funny, visual metaphor diagram.
 ```
 
 ## Explain quotes
 
+<!-- shortcut: xquotes -->
 ```markdown
 Sing the beauty of these words, and their meaning.
 (I don't really mean sing. I mean, write in a way that'd really make me appreciate the beauty.
@@ -343,10 +370,13 @@ In fact, I'd love for you to think about who some of the best authors are who ac
 
 ## Expert Lens
 
+<!-- shortcut: xexpert https://github.com/sanand0/skills/blob/main/expert-lens/SKILL.md -->
+
 Moved to the [expert lens skill](https://github.com/sanand0/skills/blob/main/expert-lens/SKILL.md).
 
 ## Fact check mistakes I made
 
+<!-- shortcut: xmistakes -->
 ```markdown
 Fact-check claims I made in the last 7 days until Saturday midnight (SGT).
 
@@ -374,6 +404,7 @@ Ensure at least 5 items.
 
 Paste [Google Meet captions](https://tools.s-anand.net/gmeetcaptions/) and add this prompt, e.g. to Claude, to guide during meetings.
 
+<!-- shortcut: xmeetcontext -->
 ```markdown
 Think about my objectives. Based on that, how should I participate in this discussion? What should I say - verbatim - and why?
 Here is the Google Meet captions (with lots of phonetic errors).
@@ -381,6 +412,7 @@ Here is the Google Meet captions (with lots of phonetic errors).
 
 ## Hacker News Thread Summary
 
+<!-- shortcut: xhn -->
 ```markdown
 Help me learn from this discussion thread. Share these sections:
 
@@ -404,6 +436,7 @@ Style:
 
 ## Hotel preference
 
+<!-- shortcut: xhotel -->
 ```markdown
 Recommend hotels in CITY (FROM - TO).
 Pick the most happening location, e.g. Connaught Place in Delhi, Brigade Road in Bangalore. Where walking the streets at night will be a delight.
@@ -415,6 +448,7 @@ Give me multiple location options with a few hotels in each, explaining why the 
 
 Inspired by [Simon Willison's interactive explanations](https://simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/):
 
+<!-- shortcut: xinteractive -->
 ```markdown
 Create an animated, interactive explanation of this.
 Use smooth animation to help the user feel the flow.
@@ -424,6 +458,8 @@ Include clear explanation of each step with visual cues to highlight relevant pa
 
 ## Interactions, tooltips and popups
 
+<!-- shortcut: xtooltips https://github.com/sanand0/skills/blob/main/interactions/SKILL.md -->
+
 <!-- https://claude.ai/chat/038c0bea-8d76-4ea4-85ff-b0be231c2457 -->
 
 https://github.com/sanand0/skills/blob/main/interactions/SKILL.md
@@ -432,6 +468,7 @@ https://github.com/sanand0/skills/blob/main/interactions/SKILL.md
 
 <!-- https://claude.ai/chat/ab468619-5951-4602-bb07-6a9cd1f0a3e0 + https://chatgpt.com/c/6a1684eb-010c-83ec-8799-969901df5c21 -->
 
+<!-- shortcut: xinterview -->
 ```markdown
 If my intent is unclear, ask me questions that most narrow the direction (max 1-3 per round until you're clear).
 ```
@@ -440,6 +477,7 @@ If my intent is unclear, ask me questions that most narrow the direction (max 1-
 
 <!-- https://chatgpt.com/c/6a73e5d2-1054-83ec-8bbb-c048886a06a9 -->
 
+<!-- shortcut: xlinkedinblog -->
 ```markdown
 Shorten the supplied blog post into a LinkedIn post using **extractive compression**.
 
@@ -456,6 +494,7 @@ No new hooks, interpretations, conclusion, or framing.
 
 ## LinkedIn Post
 
+<!-- shortcut: xlinkedin -->
 ```markdown
 Max 3,000 characters (ideally less than 2,000). The first 200 characters should engage the reader honestly. (The aim is not to get clicks, but to entertain and educate - so it's perfectly fine to give the full answer upfront.)
 ```
@@ -466,6 +505,7 @@ Max 3,000 characters (ideally less than 2,000). The first 200 characters should 
 <!-- 30 May 2026: https://chatgpt.com/c/6a1913dd-c5a0-83ec-a2e1-536b001bcbb8 + https://claude.ai/chat/b0e39207-4836-4b11-875f-c53629029c90 -->
 <!-- 26 Jun 2026: https://claude.ai/chat/400ae81a-6f8a-48ae-8905-d9fe517c552a + https://chatgpt.com/c/6a3e4f1f-3fd8-83ec-bb6e-cc70b700d063 -->
 
+<!-- shortcut: xsmells -->
 ```markdown
 - Vary paragraph lengths. Vary sentence lengths. Vary sentence organization/structure, use uneven rhythms.
 - Write plain & simple. No aphoristic punchlines, no slogan-like closers, no puffery or promotion, no forced threes, no synonym cycling, no generic upbeat endings, no excessive bullets, no "-ing" padding, no subjectless phrases.
@@ -512,6 +552,7 @@ Skills are available via `head /home/sanand/code/scripts/agents/*/SKILL.md`.
 
 <!-- https://claude.ai/chat/e876e5b6-e461-42f7-90a2-3f4023072fea + https://chatgpt.com/c/6a5c36f2-1d34-83ee-9be5-b0aaa3cd13a8 -->
 
+<!-- shortcut: xtranscript -->
 ```markdown
 Below are Google Meet notes and a diarized transcript of a call. The speaker names and diarization are perfect. The transcript has phonetic errors.
 Another AI model will re-transcribe the audio and needs a short CONTEXT note to infer speaker names from what each person says.
@@ -532,6 +573,7 @@ Max: 500 words.
 
 ## Meeting transcript summary
 
+<!-- shortcut: xmeetsummary -->
 ```markdown
 Summarize the transcript, along with action items, to share with the attendees.
 Write in the light style of Matt Levine reporting on this meeting.
@@ -541,6 +583,7 @@ Write in the light style of Matt Levine reporting on this meeting.
 
 <!-- Based on https://chatgpt.com/c/6a4ba6ff-da2c-83ec-9637-3c9dbaa860ab -->
 
+<!-- shortcut: xmeetideas -->
 ```markdown
 List the top 40-60 learnings / interesting and reusable ideas from this transcript.
 Group under clear themes.
@@ -554,6 +597,7 @@ End with **Small gems** for memorable observations that do not fit the main them
 
 ## Personal productivity application / actions
 
+<!-- shortcut: xapply -->
 ```markdown
 Research online. From what you know of me, what are the top areas where and how (specifically) I can apply this principle on myself and others to maximize impact?
 ```
@@ -562,6 +606,7 @@ Research online. From what you know of me, what are the top areas where and how 
 
 Nano-banana 2 finds it hard to follow instructions. "Pay extra attention to the faces and get the EXACTLY as in the original" worsens the result. So I just say:
 
+<!-- shortcut: xphoto -->
 ```markdown
 Upscale this image into a modern digital color photograph retaining EVERYTHING in the original perfectly.
 ```
@@ -570,6 +615,7 @@ Upscale this image into a modern digital color photograph retaining EVERYTHING i
 
 To generate podcast scripts for [podcast.py](https://github.com/sanand0/scripts/blob/main/podcast.py).
 
+<!-- shortcut: xpodcast -->
 ```markdown
 Help me learn & understand by writing an engaging two-person podcast script in this format:
 
@@ -585,6 +631,7 @@ Plan like an expert podcaster on how best to deliver the most important messages
 
 <!-- Source: https://chatgpt.com/c/6ae60733-d474-83ec-8a25-b3e497b0dfe9 -->
 
+<!-- shortcut: xpossible -->
 ```markdown
 Expand the solution space before optimizing within it. Find opportunities the user may not know to ask about, not just improvements to the chosen approach.
 
@@ -613,6 +660,7 @@ Complete the main task. Integrate useful improvements directly whenever possible
 
 ## Pre-mortems
 
+<!-- shortcut: xpremortem -->
 ```markdown
 What kills things like this?
 If a year later this CLEARLY failed, how might that have happened?
@@ -625,6 +673,7 @@ How would one make this fail?
 
 Alternative:
 
+<!-- shortcut: xcheck -->
 ```markdown
 Did you fully address both the letter AND spirit of my question?
 List any shortcuts taken, corners cut, or ways you optimized for appearing correct rather than being correct.
@@ -637,6 +686,7 @@ Usually, I run this on Claude to improve prompts:
 
 <!-- Source: https://claude.ai/chat/c565d179-43e9-4126-affe-74a247938021 + https://chatgpt.com/c/6a699c24-cfe0-83ec-8724-5214d74f2083 -->
 
+<!-- shortcut: ximprove -->
 ```markdown
 Help me improve the prompt below.
 Infer the prompt's objective and how it'll be used.
@@ -665,6 +715,7 @@ The prompt is everything below.
 
 ## Question unclear
 
+<!-- shortcut: xreframe -->
 ```markdown
 I may not be framing the question well. So, reframe my question better first, aligning with my objectives. THEN respond.
 (If my intent is not clear enough, ask me the most important question(s) that will clarify your path.)
@@ -674,12 +725,14 @@ I may not be framing the question well. So, reframe my question better first, al
 
 Use on press releases, contracts, policies.
 
+<!-- shortcut: xbetween -->
 ```markdown
 Read between the lines and explore implications and trends
 ```
 
 ## Refactor smaller code
 
+<!-- shortcut: xsmaller -->
 ```markdown
 Is this the smallest clean implementation of what we want? Or can we refactor to make it even smaller, keeping it readable and maintainable?
 List all such opportunities, prioritized.
@@ -689,6 +742,7 @@ Implement and test.
 
 ## Review Project
 
+<!-- shortcut: xreview -->
 ```markdown
 You are the owner and long-term maintainer of this codebase. Its design is up to you.
 Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed.
@@ -702,6 +756,7 @@ Via [Alex Albert](https://x.com/alexalbert__/status/2119884951550386671).
 
 <!-- https://chatgpt.com/c/6a5ef5e3-f384-83ee-b2a3-99dc74efaa8f + https://claude.ai/chat/d7f7230b-8fbf-4d48-bde8-164566b82c7a -->
 
+<!-- shortcut: xrevision -->
 ```markdown
 Produce a clean, standalone final response for a first-time reader, as if no earlier draft or conversation exists.
 Integrate all corrections and new context directly, leaving no revision traces - no "previously," "originally," "now," revised headings, changelogs, explanations of what changed, etc.
@@ -714,6 +769,7 @@ Reduce a skill's size.
 
 <!-- Maybe Fable? https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6a65aef2-9a1c-83ec-b4c8-69c70f696d59 -->
 
+<!-- shortcut: xskills -->
 ```markdown
 Rewrite this skill for a highly capable model.
 Remove generic advice, repetition, obvious instructions, and examples that narrow the solution space.
@@ -723,6 +779,7 @@ Explain each deletion in five words or fewer.
 
 ## Slide deck
 
+<!-- shortcut: xslides -->
 ```markdown
 Convert this into a beautiful slide deck, McKinsey style with action titles. Just reading the titles should give the audience the entire message of the deck.
 Follow the pyramid principle. The contents of the slide should prove the title.
@@ -735,6 +792,7 @@ For Gemini, to generate Google Slides, remove the last (HTML) line.
 
 ## Song narrative
 
+<!-- shortcut: xsong -->
 ```markdown
 Create a narrative summarizing this article.
 Narrate it rather than sing it.
@@ -744,12 +802,14 @@ Keep the music MINIMAL, NO intro/outro music, and focus ENTIRELY on the voice.
 
 ## Spoken style
 
+<!-- shortcut: xspoken -->
 ```markdown
 Write like spoken text. Use spoken clause order, selective repetition where it aids understanding, concrete verbs and short dependency chains.
 ```
 
 ## Style detection
 
+<!-- shortcut: xdetectstyle -->
 ```markdown
 Think about whose style of writing would be the most engaging and informative to write the following content.
 List options, mentioning their style, why they're suitable, and pick the best, with reason.
@@ -758,6 +818,7 @@ Then rewrite it in their style.
 
 ## Talk topic suggestions
 
+<!-- shortcut: xtalkideas -->
 ```markdown
 Suggest prioritized talk topics aligned with the conference, not overlapping with other talks.
 
@@ -781,6 +842,7 @@ Prefer what makes me think, "I don't know, this is a great place to find out."
 
 See `~/Dropbox/notes/trending-repos.md` for the output history.
 
+<!-- shortcut: xtrending -->
 ```markdown
 On @LocalMCP2 ~/code/til/trending-repos.tsv has trending GitHub repos extracted roughly weekly.
 🟣 is what's un-evaluated,
@@ -800,6 +862,7 @@ https://chatgpt.com/c/6a4227a0-c910-83ec-861c-90146860faec
 https://claude.ai/chat/5e5abb37-7541-437b-be93-54611dd50069
 -->
 
+<!-- shortcut: xtwitter -->
 ```markdown
 Convert this Twitter-list thread into a prioritized briefing of things I can actually use. Align with my objectives.
 
@@ -829,6 +892,7 @@ End with the ONE highest-leverage thing to do next, and why.
 
 <!-- 31 Aug 2026: https://chatgpt.com/c/6a9510da-8b04-83ec-810d-d8ad4409ceef -->
 
+<!-- shortcut: xwascan -->
 ```markdown
 Scan the latest messages in these WhatsApp groups on @LocalMCP2 ~/Documents/data/whatsapp/
 

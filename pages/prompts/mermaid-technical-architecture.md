@@ -5,6 +5,7 @@ lastmod: "2025-11-12T03:04:36Z"
 classes: wrap-code
 description: I share a prompt for generating rich Mermaid architecture diagrams from codebases. It emphasizes semantic labeling, custom node shapes, and emoji styling while providing a structured architectural explanation and a validation process to ensure accuracy.
 tags: [technical-documentation, prompt-engineering, data-visualization]
+shortcut: xmermaid
 ---
 
 Generate a detailed Mermaid technical architecture diagram for the given files.

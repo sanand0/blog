@@ -5,6 +5,7 @@ lastmod: "2026-11-12T15:30:00Z"
 classes: wrap-code
 description: Transcribe call recordings guessing speaker names, including timestamps, translation, bolds key phrases, cleans up verbal tics.
 tags: [google-ai-studio, transcription, prompt-engineering, audio-analysis]
+shortcut: xcalltext
 ---
 
 

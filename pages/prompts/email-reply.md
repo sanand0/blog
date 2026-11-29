@@ -4,6 +4,7 @@ date: 2026-07-17T12:26:03+08:00
 description: Use to draft an email reply as me. Fetch the thread with gws, decide whether and how to respond, and write what I'd actually say in my voice, grounded in my recent positions. Skip for searching, reading, or summarizing email, and for net-new outreach written from scratch.
 classes: wrap-code
 tags: [ai-agents, ai-workflows, agents-md, local-mcp, productivity, writing-style]
+shortcut: xemail
 ---
 
 ```markdown

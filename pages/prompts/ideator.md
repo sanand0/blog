@@ -5,6 +5,7 @@ lastmod: "2025-12-21T07:26:52Z"
 classes: wrap-code
 description: I created a prompt for radical concept synthesis to generate non-obvious startup ideas. It uses specific thinking lenses like inversion and scale-jump, scoring candidates by novelty and feasibility to produce actionable, testable business insights.
 tags: [prompt-engineering, ideation, product-development]
+shortcut: xideate
 ---
 
 Generate new ideas by combining multiple concepts.

@@ -5,6 +5,7 @@ lastmod: "2025-12-28T16:09:56Z"
 classes: wrap-code
 description: I share my iterative custom instructions for ChatGPT. I prioritize eloquent, conversational language over fragments, and push the AI to use systems thinking, inversion, and mental models to challenge my assumptions and blindspots.
 tags: [chatgpt, custom-instructions, prompt-engineering, systems-thinking, mental-models]
+shortcut: xcustom
 ---
 
 Custom instructions for all my ChatGPT conversations.

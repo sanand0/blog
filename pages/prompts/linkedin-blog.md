@@ -4,6 +4,7 @@ date: 2026-07-31T22:40:14+08:00
 description: Recommend LinkedIn posts from my blog
 classes: wrap-code
 tags: [linkedin, personal-blog, data-analysis, productivity, developer-workflow]
+shortcut: xlinkedinplan
 ---
 
 ```markdown

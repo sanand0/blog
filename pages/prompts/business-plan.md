@@ -5,6 +5,7 @@ lastmod: "2025-09-21T11:44:00Z"
 classes: wrap-code
 description: Use this structured framework to evaluate business ideas against specific goals. It covers industry trends, stakeholder perspectives, mental models like unit economics, and pre-mortems to generate validated go/no-go decisions and resilient action plans.
 tags: [mental-models, prompt-engineering, pre-mortem]
+shortcut: xbiz
 ---
 
 Evaluate a business idea in different ways, recommending a go/no-go decision and action plan.

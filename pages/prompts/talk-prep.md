@@ -4,6 +4,7 @@ date: 2026-07-24T16:00:00+08:00
 classes: wrap-code
 description: "Prepare an announced talk/workshop once the forum, audience, topic, and description are known. Use for audience research, session and exercise design, demos, page copy, announcement posts, pre-session engagement, scripts, and cheat sheets."
 tags: [talk, workshop, learning, communication, research]
+shortcut: xtalkprep
 ---
 
 ```markdown

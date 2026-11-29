@@ -4,6 +4,7 @@ date: 2026-05-13T08:00:00+08:00
 classes: wrap-code
 description: I use this prompt with ChatGPT prepare for meetings
 tags: [meeting, productivity]
+shortcut: xmeetprep
 ---
 
 ```markdown

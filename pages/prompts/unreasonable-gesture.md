@@ -4,6 +4,7 @@ date: 2026-05-31T16:18:16+08:00
 classes: wrap-code
 description: Find out who to express gratitude towards every week
 tags: [local-mcp, bash, gratitude]
+shortcut: xnotice
 ---
 
 ```markdown
@@ -41,7 +42,7 @@ If a candidate is weak, say so.
 
 ## STEP 3. Worth remembering
 
-Add up to 10 concise `#NOTICE` entries for good things worth remembering but probably not messaging now.
+Add up to 10 concise, prepend-ready Markdown bullets for good things worth remembering but probably not messaging now. Format: `- DD Mon YYYY. #NOTICE Person: What they did and why it mattered to me.` Write in first person, latest first. No tables.
 Include small, recent, indirect, or borderline things rather than discarding them.
 
 Finally, ask me for the 3 **most memorable things** I noticed that you missed:
@@ -50,6 +51,7 @@ like backstage help, a kind gesture, somebody who made my day easier, a conversa
 
 <!--
 
+- 29 Nov 2026. Use lists, not tables, for #NOTICE https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6b0bacd9-1d64-83ec-898b-b1016111a8f1
 - 04 Oct 2026: Notice more. https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6ac1e2f7-9234-83ec-b646-9e2e84d75359
 
 -->

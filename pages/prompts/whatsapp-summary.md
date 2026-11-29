@@ -5,6 +5,7 @@ lastmod: "2025-10-19T03:07:42Z"
 classes: wrap-code
 description: I shared a prompt to transform WhatsApp logs from my scraper and viewer tools into engaging, fast-paced news bulletins. It produces conversational summaries using plain language and short quotes to keep the update lively.
 tags: [whatsapp, summarization, prompt-engineering, llms]
+shortcut: xwasummary
 ---
 
 Summarize a WhatsApp thread from https://tools.s-anand.net/whatsappscraper/ | https://tools.s-anand.net/whatsappview/

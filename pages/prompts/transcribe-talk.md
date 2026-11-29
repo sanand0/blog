@@ -6,6 +6,7 @@ classes: wrap-code
 model: https://aistudio.google.com/prompts/new_chat
 description: Transcribe talk recordings with Q&A, including timestamps, translation, bolds key phrases, cleans up verbal tics.
 tags: [transcription, llm-prompts, speech-to-text, markdown]
+shortcut: [xtalktext, xscreen]
 ---
 
 ```markdown

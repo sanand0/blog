@@ -4,6 +4,8 @@ date: 2026-05-11T21:18:41+08:00
 lastmod: 2026-05-16T13:45:00+08:00
 description: I codified my personal blogging style and keep it up to date
 tags: [technical-writing, blogging, style-guide, minimalism]
+shortcut: xblogstyle
+shortcut_reference: https://github.com/sanand0/skills/blob/main/anand-writing-style/SKILL.md
 ---
 
 **ARCHIVED**: From 30 May 2026 onwards, I track this on [GitHub](https://github.com/sanand0/skills/blob/main/anand-writing-style/SKILL.md).

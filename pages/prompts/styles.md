@@ -5,6 +5,8 @@ lastmod: 2026-01-08T13:45:20+08:00
 classes: wrap-code
 description: I compiled this reference of developer, author, and publication styles to help AI agents emulate specific voices. Use these profiles as prompts to generate more distinctive code, technical writing, or visual data art.
 tags: [prompt-engineering, ai-agents]
+shortcut: xstyles
+shortcut_reference: https://www.s-anand.net/blog/prompts/styles/
 ---
 
 <!-- https://chatgpt.com/c/691fbb53-d00c-8322-b115-68ddf245ea76 -->

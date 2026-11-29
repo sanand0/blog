@@ -32,6 +32,7 @@ uv run scripts/postprocess_feed_paths.py public/blog
 # Export canonical corpus
 uv run scripts/export_corpus.py
 uv run scripts/build_agent_exports.py
+uv run scripts/build_prompt_dictionary.py
 
 # Copy root pages and site files
 uv run scripts/promote_root_pages.py

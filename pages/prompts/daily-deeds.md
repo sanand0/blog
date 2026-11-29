@@ -4,6 +4,7 @@ date: 2026-07-27T19:44:00+08:00
 description: Find out what I really accomplished last week.
 classes: wrap-code
 tags: [system-prompt, prompt-engineering, productivity, personal-data, ai-agents, personal-blog, ai-automation]
+shortcut: xdeeds
 ---
 
 <!-- 26 Jul 2026: Source prompt - https://chatgpt.com/c/6a66b84b-41c4-83ec-b539-e65a08e910a5. The Claude Prompt was weak: https://claude.ai/chat/8dab40e3-9f59-4a86-a15c-b81544bef7f1 -->
