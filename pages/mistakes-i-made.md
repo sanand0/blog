@@ -4,6 +4,48 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
+## Week ending 29 Nov 2026 {#week-ending-2026-11-29}
+
+- I said **"an obfuscated or complicated unguessable link, which is perfectly fine"** when discussing an experimental MCP server controlling a phone through a Cloudflare tunnel.\
+  **Correction**: An unguessable URL alone is insufficient protection for a service exposing sensitive device-control capabilities, even during experimentation. URLs can leak through logs, browser history and other systems. Use authentication, restricted permissions and network isolation wherever possible. [Cloudflare: Protecting self-hosted applications](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).\
+  **HIGH · OVERSTATED**
+- I said **"everything that we keep adding will go to people when they need it"** while proposing skills as an enterprise knowledge-distribution mechanism.\
+  **Correction**: Shared skills can improve knowledge discovery, but automatic invocation depends on the agent recognizing their relevance, the installed skill version, trigger descriptions, permissions and available context. Measure retrieval recall and verify that updates propagate before relying on skills as a knowledge-distribution mechanism. [Google: Create and manage skills](https://docs.cloud.google.com/gemini/enterprise/docs/skills).\
+  **MEDIUM · OVERSTATED**
+- I said **"we can also extract that confidence level and mark"** while explaining how recorded homework responses could be assessed.\
+  **Correction**: Speech contains acoustic cues associated with perceived and subjective confidence, but these are not automatically reliable measures of a student's actual confidence or understanding. Before using inferred confidence in grading, validate it against independent measurements and test for biases associated with accent, language and speaking style. [Research on confidence and accuracy in speech prosody](https://pubmed.ncbi.nlm.nih.gov/33756151/) · [Research on accent and perceived credibility](https://pubmed.ncbi.nlm.nih.gov/31293191/).\
+  **MEDIUM · UNSUPPORTED**
+- I said **"Telegram Web doesn't support calls"** while demonstrating a conversational AI agent.\
+  **Correction**: Telegram WebK supports voice calls, video calls and screen sharing, including calls between web and native clients. Compatibility may vary by browser, web-client variant and version. [Telegram WebK changelog](https://github.com/TelegramOrg/Telegram-web-k/blob/master/CHANGELOG.md).\
+  **MEDIUM · FALSE**
+- I said **"your laptop audio will not appear on Meet"** while advising someone to play a downloaded video through a browser tab.\
+  **Correction**: Since December 2025, Google Meet has supported sharing system audio when presenting a window or the entire screen on supported operating systems, including Windows 11 and macOS 14.2 or newer. Sharing a browser tab remains a useful alternative, particularly on unsupported systems. [Google Workspace announcement](https://workspaceupdates.googleblog.com/2025/12/share-devices-audio-when-presenting.html) · [System requirements](https://support.google.com/meet/answer/16581830).\
+  **LOW · OVERSTATED**
+- I said **"I can just blindly and insecurely share any kind of HTTP service"** when explaining the benefits of Tailscale.\
+  **Correction**: Tailscale encrypts network traffic and restricts connectivity according to tailnet access policies. It does not eliminate application vulnerabilities, compromised devices, unauthorized access by permitted peers, or accidental exposure through other network interfaces. Sensitive services still need appropriate access controls and, where warranted, application-level authentication. [Tailscale security best practices](https://tailscale.com/docs/reference/best-practices/security).\
+  **HIGH · OVERSTATED**
+- I said **"bookmarklets are a great way of bypassing all kinds of controls"** while demonstrating browser customization without extensions.\
+  **Correction**: Bookmarklets allow user-initiated JavaScript to modify webpages without installing extensions. They are not a general mechanism for bypassing browser security, server-side authorization, cross-origin restrictions or organizational security policies. Technical feasibility does not imply authorization. [Chromium security FAQ](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/security/faq.md) · [MDN: Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy).\
+  **MEDIUM · OVERSTATED**
+- I said **"The only animal that preferred freeloading was the domesticated cat"** while explaining contrafreeloading.\
+  **Correction**: Many tested animal species are willing to work for food even when equivalent food is freely available, but willingness is different from preference. A 2024 study of 38 domestic dogs found that they were willing to work for food but did not prefer doing so. Cats are not unique in this respect, and individual cats also exhibit varying degrees of contrafreeloading. [2024 dog study](https://doi.org/10.1038/s41598-024-51663-x) · [2021 cat study](https://doi.org/10.1007/s10071-021-01530-3).\
+  **MEDIUM · FALSE**
+- I said **"that is the spread of the scores, which means that there's a certain amount of skill involved near the top"** while interpreting an examination game's score distribution.\
+  **Correction**: Score dispersion alone cannot establish that an assessment differentiates participants by skill. Random events can produce score dispersion even among equally skilled players. Estimate the contribution of skill through repeated attempts, controlled random seeds, simulations of baseline strategies, and consistency across independent trials. [Ofqual: Assessment reliability](https://www.gov.uk/government/publications/reliability-of-assessment-compendium/introduction-to-the-concept-of-reliability).\
+  **MEDIUM · UNSUPPORTED**
+- I said **"only a single binary, and it can be directly executed across operating systems"** while recommending Rust for a cross-platform CLI.\
+  **Correction**: Rust allows us to maintain one codebase and distribute a standalone executable for each supported operating system and architecture. Conventional native Rust binaries must be compiled separately for the relevant compilation targets; the same executable does not ordinarily run directly on Windows, macOS and Linux. [Rust platform support](https://doc.rust-lang.org/stable/rustc/platform-support.html).\
+  **LOW · FALSE**
+- I said **"the newer codecs ... they're not supported by most browsers"** while advising against exploring video compression.\
+  **Correction**: Modern codecs such as AV1 already have widespread browser decoding support and substantial desktop encoding support. Encoding availability, hardware acceleration, compression efficiency and computational cost vary by device and browser. Test these using VideoEncoder.isConfigSupported() and representative recordings before dismissing newer codecs. [MDN: Codec selection](https://developer.mozilla.org/en-US/docs/Web/API/WebCodecs_API/Codec_selection).\
+  **MEDIUM · OVERSTATED**
+- I said **"The File Reader API lets you access a folder where you can just save whatever files you want"** while discussing browser-based application storage.\
+  **Correction**: The FileReader API reads the contents of files or blobs. The File System Access API provides directory selection and file-writing capabilities, subject to browser support and user permissions, through methods such as showDirectoryPicker() and createWritable(). [MDN: FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) · [MDN: File System API](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API).\
+  **LOW · FALSE**
+- I said **"The mountain near Hollywood where they have the statues of the four presidents"** while suggesting visual metaphors for presentations.\
+  **Correction**: Mount Rushmore National Memorial is in the Black Hills of South Dakota, not near Hollywood, California. Its sculptures depict George Washington, Thomas Jefferson, Theodore Roosevelt and Abraham Lincoln. [US National Park Service](https://www.nps.gov/articles/000/mount-rushmore-national-memorial-501080.htm).\
+  **LOW · FALSE**
+
 ## Week ending 22 Nov 2026 {#week-ending-2026-11-22}
 
 - I said **"if any system of intelligence is able to figure out if that input is correct or wrong, they will learn it"** while explaining reinforcement learning to students.\
