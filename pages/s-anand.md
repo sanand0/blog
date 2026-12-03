@@ -21,6 +21,7 @@ Call me Anand. **nicknames**: Bal, Bhalla, Stud, Prof.\
 **whatsapp**: [+91 9741 552 552](https://api.whatsapp.com/send?phone=919741552552)\
 **phone**: [+65 8646 2570](tel:+6586462570)\
 **e-mail**: [root.node@gmail.com](mailto:root.node@gmail.com)\
+**calendar**: [s-anand.net/calendar](/calendar)\
 **social**: [LinkedIn](http://www.linkedin.com/in/sanand0) | [GitHub](http://github.com/sanand0) | [YouTube](https://www.youtube.com/channel/UCBOUVZF7VkeXzGaQ89CxiTQ)
 
 **WORKING WITH ME**
