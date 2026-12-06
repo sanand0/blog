@@ -4,6 +4,33 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
+## Week ending 06 Dec 2026 {#week-ending-2026-12-06}
+
+- I said **"you only need 30 people"** to estimate a survey response with 2% prevalence to within five percentage points.\
+  **Correction**: Even if NONE of the 30 people say yes, the actual percentage could be as high as 11.6% at 95% confidence. We need to specify how confident we want to be before deciding how many people to survey. [Calculation method](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm).\
+  **MEDIUM · OVERSTATED**
+- I said **"Then it is just quoting from there"** upon discovering that a survey report whose results an LLM closely reproduced was publicly available.\
+  **Correction**: AI might have read the report during training. Or it might have guessed well. We don't know. Let's try with unpublished surveys.\
+  **MEDIUM · UNSUPPORTED**
+- I said **"which justifies why every element of the skill would be required"** when recommending benchmarks comparing AI performance with and without a skill.\
+  **Correction**: That tells us whether the skill helps, not which parts help. To figure that out, remove parts of the skill and see if the results get worse.\
+  **MEDIUM · FALSE**
+- I said **"it's only with the extension that you can schedule it in an automated way"** when discussing browser-based synchronization.\
+  **Correction**: Chrome supports [periodic background sync](https://developer.chrome.com/docs/capabilities/periodic-background-sync) for installed web apps too. But Chrome decides when to run it. We can't specify an exact schedule.\
+  **LOW · FALSE**
+- I said **"I can't give you the right to only add files, not delete files"** while explaining Google Drive's permissions.\
+  **Correction**: Google Shared Drives have a [Contributor role](https://support.google.com/a/users/answer/12380484) that lets people add and edit files but not trash them. They can still overwrite existing content, though.\
+  **MEDIUM · OVERSTATED**
+- I said **"Teams or others, which don't support this"** while demonstrating real-time speech translation in Google Meet.\
+  **Correction**: Teams has an [Interpreter agent](https://support.microsoft.com/en-us/teams/copilot/interpreter-in-microsoft-teams-meetings-and-calls) that translates speech in real time and can even sound like the speaker.\
+  **MEDIUM · FALSE**
+- I said **"you can shoot yourself in the foot by submitting a wrong expense, worst case"** when discussing AI automation of employee-facing enterprise applications.\
+  **Correction**: What if the agent submits the same expense 100 times? Even normal employee permissions can cause damage at scale. Limit how much an agent can do, not just what it can do.\
+  **HIGH · OVERSTATED**
+- I said **"found one site that so far had not been documented anywhere"** when recounting an AI-assisted discovery of a Maya archaeological site.\
+  **Correction**: [Pietro Miotti's agents](https://pietromiotti.com/latest/maya-site/) found the site using LiDAR data, not satellite photos. But archaeologists had already published it in 2025. The agents were good at finding the site, not so good at finding the paper!\
+  **MEDIUM · FALSE**
+
 ## Week ending 29 Nov 2026 {#week-ending-2026-11-29}
 
 - I said **"an obfuscated or complicated unguessable link, which is perfectly fine"** when discussing an experimental MCP server controlling a phone through a Cloudflare tunnel.\

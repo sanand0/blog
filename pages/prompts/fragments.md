@@ -395,6 +395,7 @@ Output prepend-ready rows in exactly as a Markdown code fence in this format, so
 
 Use the date I made the claim. Keep quotes short.
 `#FIX` must state the corrected claim, not just explain the error. Provide evidence links wherever possible and relevant. Prefer primary sources.
+Write #FIX in my conversational style. Use simple words and short sentences. Prefer 1–2 sentences of what I should have said instead. Specifics, examples, evidence links help. Avoid jargon, unnecessary stuff.
 Mark `#PUBLIC` only if the entire visible text is safe to publish. If the text can be safely anonymized and still be informative and useful, do so.
 Mark `#PRIVATE` if it reveals or strongly implies non-public information about a person, client, organization, strategy, ...
 Ensure at least 5 items.
@@ -744,7 +745,8 @@ Implement and test.
 
 <!-- 02 Dec 2026. Source: https://claude.ai/chat/8ab18728-0ed1-4929-89ac-e146b9ac5943 -->
 
-```
+<!-- shortcut: xsecond -->
+```markdown
 Below is my conversation with another agent. I want your independent judgment first, then a better answer.
 
 1. COMMIT FIRST. Read only my messages. Using what you know or can find out about me, state in 2-3 lines what I'm really after and what would delight me.
@@ -769,7 +771,7 @@ Below is my conversation with another agent. I want your independent judgment fi
 <!-- shortcut: xreview -->
 ```markdown
 You are the owner and long-term maintainer of this codebase. Its design is up to you.
-Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed.
+Read this entire project. Find everything that’s broken, inconsistent, inefficient, or no longer needed.
 Fix what you’re sure about and list the rest for me to review.
 ```
 

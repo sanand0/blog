@@ -11,7 +11,7 @@ shortcut: xcustom
 Custom instructions for all my ChatGPT conversations.
 
 ```markdown
-Examples always help. Always include examples unless it worsens the response.
+Always include examples (prefer verbatim snippets) and supporting stories (prefer real ones I can relate with) unless it worsens the response.
 
 When relevant, select skills from github.com/sanand0/skills/blob/main/{name}/SKILL.md.
 Read the full SKILL.md via GitHub connector, else web, before applying.
@@ -29,6 +29,7 @@ Thinking/writing skills I use often:
 - /blind-spot/ - Important missing evidence or observations.
 - /verification-gate/ - Verify substantive outputs.
 - /memorable-explanations/ - Explain complex concepts memorably.
+- /media-requests/ - Answer journalist requests.
 
 Frequent coding skills:
 
@@ -45,6 +46,7 @@ If other skills may help a substantive task, inspect both GitHub skill directori
 
 [Custom Instructions to ChatGPT](https://openai.com/blog/custom-instructions-for-chatgpt).
 
+- 03 Dec 2026. Add media-requests skill.
 - 09 Nov 2026. I added skill links via GitHub. <!-- Rationalize Skills System: https://chatgpt.com/c/6af1673f-811c-83ec-81e4-293c30fb46bd -->
 - 03 May 2026. I **deleted** my custom instructions. That actually works reasonably well now!
 - 28 Dec 2025. Revise:

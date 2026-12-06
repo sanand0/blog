@@ -1,5 +1,16 @@
 # Prompts
 
+## Fix issue
+
+<!--
+cd ~/code/blog
+claude --model opus --effort medium
+-->
+
+`cd ~/code/blog/; just til talks mistakes questions linkedin update` failed. If it's an obvious issue, fix it.
+
+<!-- claude --resume e241b42b-e049-4233-b33c-94671e079546 -->
+
 ## Review project, 24 Nov 2026
 
 <!--

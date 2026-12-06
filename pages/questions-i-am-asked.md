@@ -6,6 +6,45 @@ tags: [llms, ai-agents, verification, education]
 
 Questions people ask me, with names, organizations, and exact dates removed.
 
+## Week ending 06 Dec 2026 {#week-ending-2026-12-06}
+
+- **Question**: Don't collaborative applications need a central server or a long-running process on someone's machine? Asked while designing peer-to-peer file sharing.\
+  **Answer**: Not necessarily our own server. My polling app communicates via MQTT and saves results locally using the browser's File API. My preference is website > bookmarklet > extension > local application > server. Move up in complexity only when required. Servers create an expectation of maintenance.
+- **Question**: How do we benchmark a model that converts videos into structured data? Asked while exploring video JSON as a searchable representation.\
+  **Answer**: Take actual innovation team meeting videos and a real task: find demos relevant to different people's interests. Can an agent find a demo where I never described what was happening, just from the visuals?
+- **Question**: Can we detect cheating in remote interviews without installing anything on the candidate's machine? Asked while exploring eye movements as indicators of cheating.\
+  **Answer**: Cheating is a depreciating problem. Having collected screens, webcams and agent logs from students, I'd rather use their agent logs to assess their capabilities. Flip the problem: measure capability, not cheating.
+- **Question**: What should banking and fintech leaders have on their radar for 2027? Asked while preparing a feature on US tokenization and fintech strategy.\
+  **Answer**: Agents spending money. When I imposed a $1 AI usage limit on students, some spent $7-12 because I was checking the limit AFTER the transaction. Imagine that happening with banking transactions. Programmable payments and agents together will be particularly interesting.
+- **Question**: How can technology help financial institutions adapt to new regulations? Asked in the context of emerging stablecoin standards and compliance requirements.\
+  **Answer**: Use AI to convert policies into computer programs. Have compliance experts review the rules, then run deterministic tests whenever relevant data changes, rather than waiting for a report post facto. We don't need AI to MAKE the compliance decision.
+- **Question**: Why should fintech leaders care about programmable payments? Asked while exploring practical applications of payment tokenization and AI agents.\
+  **Answer**: If I ask an agent to book a business class flight below $2,000, I don't want to give it my entire credit card. Give it authority for that specific transaction. There's also an opportunity for banks to help customers decide WHAT to pay, not just execute the payment.
+- **Question**: What additional security considerations should banks have as AI agents start making payments? Asked at the end of a discussion on fintech strategy and agentic transactions.\
+  **Answer**: Hire people to try psychological and phishing tactics on agents. Can you persuade an agent to pay a fake invoice or convince it that a payment is a refund? We've spent decades studying how humans get conned. We need to study how AI gets conned.
+- **Question**: Will closed-source frontier models survive as open-weight models catch up? Asked while discussing the AI bubble and convergence between model providers.\
+  **Answer**: Intelligence begets intelligence. If the smartest models help build even smarter models, frontier labs could keep pulling ahead. If intelligence gains plateau, open-weight models will catch up.
+- **Question**: For those who don't use an agent development environment, do you switch between multiple harnesses? Asked while comparing agent development setups.\
+  **Answer**: Half the time, one harness. The rest, VS Code / Haven + SSH + tmux + CLI agents. Herdr and Moshi felt like "Wow", but I felt more at home with the boring stack.
+- **Question**: Is benchmarking another document extraction model a worthwhile research project? Asked while choosing innovation experiments around newly released models.\
+  **Answer**: Not a very promising direction unless we have a unique dataset. Benchmarks become obsolete so rapidly that just-in-time benchmarks are more valuable. The datasets are increasingly the asset.
+- **Question**: Should we experiment with Manim for AI-generated videos? Asked while choosing between several programmatic video generation tools.\
+  **Answer**: If you can think of an innovative KIND of video you want to create, go ahead. Manim, Blender, Remotion, whatever — that's secondary. The concept is more important than exploring a specific tool.
+- **Question**: If agents can learn and improve themselves, what is the student's role? Asked while analyzing student-agent co-learning in repeated TDS maze exams.\
+  **Answer**: One student's agent stopped playing after scoring 150, as instructed. She learned to change the objective to "Get the maximum marks till the timer clocks — 300, 500, I don't care." The agent then built more specialized solvers. She understood the strategy without necessarily understanding the underlying mathematics.
+- **Question**: Could AI-generated 3D city maps accelerate game development? Asked after demonstrating a Three.js model of Kathmandu generated from OpenStreetMap data.\
+  **Answer**: Yes, but replacing existing workflows is slower than creating possibilities that didn't exist before. What if we walked through a factory or retail store with a camera and created a 3D model suitable for simulations?
+- **Question**: Should always-on agents subscribe to real-time notifications from email, calendars and other applications? Asked while comparing operating system notifications with Gmail's Watch API.\
+  **Answer**: Not unless seconds matter. "Get something done" requires no inbound notifications. "Tell me if there's something I need to act on this afternoon" requires hourly polling. Even two-minute polling is fine for many applications.
+- **Question**: Should an agent's memory be portable across machines? Asked while arranging for different team members to run the meeting agent.\
+  **Answer**: Yes. It's the TEAM's knowledge, not the machine's. Tomorrow, you should be able to run our innovation team meetings yourself with the same agent memory.
+- **Question**: My agent stopped working midway through the exam and I had to take over manually. Am I missing something from the course? Asked after relying almost entirely on Claude during repeated maze practice sessions.\
+  **Answer**: No. Ideally, YOU decide when to take over based on where the agent is struggling. Another student found that agents were poor at navigation, so he navigated while they solved problems. Learning to switch control between humans and agents is itself a powerful skill.
+- **Question**: How do we give employees AI-based wellness monitoring without making it intrusive? Asked while discussing periodic webcam-based posture assessments.\
+  **Answer**: Make it a web page that employees voluntarily open. Process their posture, keep the scores locally, and let them decide whether to share them. They can turn it off whenever they want. Build for what people CAN do, not what they MUST do.
+- **Question**: What sources do you follow to keep up with AI developments? Asked while discussing how to identify emerging technology and business opportunities.\
+  **Answer**: I follow about 20 people on Twitter, plus blogs. LinkedIn is less useful. Benchmarks tell me which models are good, but what I'm more interested in is how people are USING them.
+
 ## Week ending 29 Nov 2026 {#week-ending-2026-11-29}
 
 - **Question**: Should we spend time designing a modular AI architecture upfront, or just iterate? Asked while considering an engineering design pipeline that could work across different manufactured components.\
