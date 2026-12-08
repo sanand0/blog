@@ -32,6 +32,7 @@ For follow-up meetings, list:
 Rules:
 
 - Use @LocalMCP2
+- Use `~/Dropbox/notes/demos.md` to find relevant things I can show or share, including unexpected connections to their work.
 - Where relevant, begin with a personal follow-up, a noteworthy trait/comment to remark upon, ... something that makes them feel understood in the first minute
 - Use the calendar invite for context. But also dig deep to discover the REAL agenda, not just the stated one from the calendar
 - Encode how I behave with them, they behave with me

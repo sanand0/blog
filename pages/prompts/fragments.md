@@ -851,6 +851,7 @@ Suggest prioritized talk topics aligned with the conference, not overlapping wit
 I use talks to push myself to learn something new, test ideas live, learn from the audience, give them a useful surprise, and build compounding assets before/during/after.
 
 Infer what I'm exploring from memory, chat history, then @LocalMCP2 - unresolved questions, emerging ambitions, changed beliefs, recurring interests, recent surprises, and connections across unrelated work. Prefer recent choices, excitements, what I keep returning to.
+Read `~/Dropbox/notes/demos.md` for experiments that can be repurposed, or tested with this audience.
 
 Find questions I genuinely don’t know the answer to (I might not even know they're worth pursuing),
 that solve a REAL, frequent audience need,

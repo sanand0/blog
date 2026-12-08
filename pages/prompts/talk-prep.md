@@ -42,7 +42,13 @@ Research my work that will be relevant to the audience:
 - What are assumptions this room holds that I, uniquely, can make them question in front of their eyes?
   What experience or evidence could change it? What they should do differently after?
 - What in my work (blog, ~/code, past talks, experiments) will enable this? Remember: if an agent can do it, it's not a differentiator.
+  Start with `~/Dropbox/notes/demos.md`. Search beyond it for recent or overlooked work.
   Filter by utility (useful frequently) x novelty (can't learn it elsewhere) x engagement.
+- Find atoms, not containers: specific screens, interactions, charts, findings, experiments or stories I can recombine.
+- Match underlying themes, not just topics or industries.
+- Prefer demos I've shown, understood, liked, and examples with universal appeal.
+  Include unfamiliar demos if they'll work repeatedly for a wide audience.
+- For each, give prioritized links, exactly what to show, and what I should say while showing it.
 
 ## Suggest delivery ideas
 

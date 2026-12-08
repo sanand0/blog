@@ -39,6 +39,7 @@ Use a staged search:
 
 Prioritize:
 
+- `~/Dropbox/notes/demos.md` - prefer recent demos;
 - recent meeting transcripts and notes under `~/Dropbox/notes/` and ``~/Dropbox/notes/transcripts/`;
 - `~/code/talks/README.md` and linked talks;
 - `~/code/blog/description.md` and targeted posts;

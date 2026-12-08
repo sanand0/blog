@@ -22,6 +22,7 @@ Read and apply, as relevant:
 
 - `~/Dropbox/notes/talk-event-list.tsv` - talk registry
 - `~/Dropbox/notes/talks.md` - talk ideas, proposals and preparation
+- `~/Dropbox/notes/demos.md` - demos I've worked on / spoken about
 - `~/code/talks/README.md` and relevant talk transcripts - delivered talks and formats
 - my current calendars via `gws`
 - the `anand-objectives`, `reframe-question`, `expert-lens` and `blind-spot` skills
