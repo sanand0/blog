@@ -11,7 +11,7 @@ shortcut: xtodo
 <!-- 02 Nov 2026: Source prompt - https://chatgpt.com/c/6ae80192-ef34-83ec-bfbc-b33a81cb645a -->
 
 ```markdown
-Audit **all my pending actions** as of now using @LocalMCP2.
+Identify outstanding commitments that I might otherwise forget using @LocalMCP2.
 
 Scan the last completed Sunday–Saturday (SGT), and newer messages, across `~/Dropbox/notes/transcripts/`, email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, etc. Verify WhatsApp sender identity; do not rely solely on outgoing-message flags.
 
@@ -21,6 +21,7 @@ Backfill older outstanding commitments where necessary.
 
 Find things I promised, direct requests to me, and important dependencies **I need to chase**.
 Exclude tasks delegated to others, group questions, invitations, optional ideas, marketing, and expired logistics.
+Exclude actions covered by upcoming calendar events, and emails still in my inbox. Check live calendar and inbox status.
 
 Follow threads and later evidence; use `~/code/scripts/context.py` and live sources when exports are stale.
 Mark `[x]` only with proof the **outcome** happened or I explicitly marked it complete, `[ ]` if I still need to act, or `#SKIP` otherwise.
@@ -43,12 +44,12 @@ Rules:
 - Always include the most directly actionable URL or exact file path. Prefer the artifact I need to act on over the message requesting action.
 - Include source/context links or file paths with line numbers where useful. Use the correct account for email links.
 - Verify references against original sources. Never invent links. Explicitly flag unavailable references.
-- Deduplicate semantically, including against my TODO history.
+- Deduplicate against the entire @todo.md, including informal / differently worded / previously skipped ones.
 - No task IDs, verbose explanations, tables, or separate metadata fields.
 
 Return three separate Markdown code fences:
 
-- **OPEN**: The entire outstanding commitment list, replacing the previous audited commitment list.
+- **OPEN**: Only new outstanding commitments not already tracked in @todo.md.
 - **CLOSED**: Existing TODO entries to mark complete, as `- [x] exact original text #RESULT outcome and source`. Preserve the original text so I can locate it.
 - **SKIP**: Existing TODO entries to remove or retire, as `- #SKIP exact original text #REASON reason and source`.
 
