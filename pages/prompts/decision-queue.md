@@ -11,6 +11,10 @@ Find ~30 interesting, useful decisions I can make on my phone in 20 minutes. I p
 
 Read `~/Dropbox/Apps/swipe/*.jsonl` on @LocalMCP2 or @Remote Desktop Commander.
 Learn from my choices and especially comments. Don't repeat existing questions.
+Check how many playable, unanswered cards remain. Generate roughly enough new cards for my next session.
+Check @todo.md, daily-predictions.md, preferences/review.md, actual project outcomes and recent pending-actions feedback to see what my decisions led to.
+Learn from what I pasted, rewrote or rejected, especially feedback about repetitive, confusing or uninteresting questions.
+Include follow-up cards only if they resolve meaningful remaining uncertainty, or new evidence or completed work makes another decision useful. Consider follow-up suggestions from pending-actions.
 
 Scan my recent ChatGPT / Claude / coding agent conversations, transcripts, email, chats, notes and projects using @LocalMCP2 and `~/code/scripts/context.py`.
 Focus on what's new since the last deck, but look for older unresolved decisions and interesting opportunities too.

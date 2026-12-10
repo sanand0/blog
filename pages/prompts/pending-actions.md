@@ -7,54 +7,117 @@ tags: [chatgpt, email, whatsapp]
 shortcut: xtodo
 ---
 
+```markdown
+Find commitments I might otherwise forget, and actions worth taking based on my decisions.
+
+Use @LocalMCP2 and if that fails, use @Remote Desktop Commander. Read `~/Dropbox/notes/@todo.md` and its rules first.
+
+Find previous audits in this chat and `~/Documents/{chatgpt,claude}/`, especially chats titled `Daily YYYY-MM-DD`.
+If there is no previous audit, review all Swipe decisions against actual outcomes.
+
+Before scanning transcripts, run `cd ~/code/scripts && uv run summarize.py transcript` on @LocalMCP2 to populate missing YAML `actions`. It should skip already summarized files; don't use `--force`. Check the result and report failures, then continue with existing transcripts even if summarization fails. Summaries are candidate leads, not proof: check the spoken transcript for what I actually committed to.
+
+Learn from what I actually pasted, rewrote, completed or rejected. Compare previous proposals with my files. Not pasted needn't mean rejected. Don't repeatedly suggest optional actions I ignored, but don't lose outstanding commitments.
+
+**Scan:**
+
+- Scan the last 3 days (SGT), or since the last successful audit if older. Include newly created or updated sources covering older events.
+- On Sundays, or if I say "deep", scan the last completed Sunday–Saturday and recheck every outstanding commitment from the last 30 days. Backfill older ones where necessary.
+- Scan transcript YAML `actions` AND the underlying conversations (including promises not captured in YAML), email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, recent AI conversations, etc. Search across all sources, not just Swipe. Check threads and replies for later completion. Summarizer actions may have other owners; distinguish what I owe, what I need to chase, and what needs no action from me.
+- Verify WhatsApp sender identity; do not rely solely on outgoing-message flags.
+- Use `~/code/scripts/context.py` and live sources when exports are stale.
+
+**Commitments:**
+
+- Find things I promised, direct requests to me, and important dependencies **I need to chase**.
+- Exclude purely delegated tasks with no follow-up needed from me, group questions, unsolicited ideas, marketing and expired logistics. Keep promises I made, handoffs I'm accountable for, and important dependencies I must chase, even if another person executes them.
+- Check upcoming calendar events and emails still in my inbox (live), but don't assume they replace a TODO. Exclude an action only if there's a reliable reminder and no separate prep or follow-up needed. Preserve actual commitments until their outcome is verified.
+- Recheck outstanding commitments in @todo.md. Commitments do not auto-expire unless explicitly stated.
+
+**Decisions:**
+
+- Read `~/Dropbox/Apps/swipe/decisions-*.jsonl`. Focus on new or changed decisions since the previous audit, but check earlier events to establish effective choices. Read pending.jsonl or processed.jsonl only where useful.
+- Respect undo, undecide, skip and changes of mind. Equal needn't mean "do both".
+- Pay MORE attention to comments than votes. Look for intentions, commitments, ideas, experiments, instructions, wording, predictions and reasons for my choices.
+- Unlike commitments, decisions can yield optional actions: things to build, write, explore, learn, teach, etc.
+- Don't manufacture an action for every vote or generalize scoped choices into preferences.
+- For delegated work, consider a message to its owner or a prep for my next meeting with them.
+- Suggest follow-up decisions only if they resolve meaningful uncertainty or new evidence makes them useful.
+
+**Reconcile:**
+
+- Follow threads and later evidence. Track the intended outcome, not the activity. A promise, failed delivery or meeting occurring doesn't prove completion.
+- Mark `[x]` only with proof the outcome happened or I explicitly marked it complete. Use `#SKIP` if it no longer applies.
+- Deduplicate against the ENTIRE @todo.md, including informal, differently worded, completed and skipped entries.
+- Consolidate related actions. Enrich existing TODOs rather than add duplicates. Don't reopen completed tasks without newer evidence.
+- Preserve pending #PREP entries until the event occurs or is cancelled. Check if the intended outcome still needs follow-up.
+
+**Make actions executable.** No new TODO without an asset.
+
+- If I need to tell someone something, write the actual message.
+- If an agent can do it, write the actual prompt or command.
+- For things to prepare for or raise at meetings, talks, etc., use #PREP. Use `By DD MMM YYYY` (the next relevant meeting/event date if known; otherwise a reasonable estimated date with `?`). Keep a #PREP with one point on one line; use sub-bullets only for multiple distinct points.
+- Include the most directly actionable URL, exact file path, prompt, command or message. Prefer the artifact I need to act on over the message requesting action.
+- Include the shortest useful source reference, e.g. `decisions-2026-12.jsonl:122` for Swipe, or the transcript filename and line number. Verify line numbers against the current files.
+
+Read my existing TODOs for style. Sample format:
+
+- [ ] P0: By 18 Jan 2027. Submit signed renewal form: ~/Documents/renewal/form.pdf
+- [ ] P1: By 19 Jan 2027. #PREP Client demo. Show the same document processed manually vs by AI. Measure time and errors. (decisions-2027-01.jsonl:42)
+- [ ] P2: By 21 Jan 2027? Message the project lead: Can we try this on 10 real cases before building the dashboard? (2027-01-18 Pilot Review.md:86)
+- [ ] P2: 18 Jan 2027. @Codex #Script Find duplicate downloads by content, not filename. Dry-run first. (decisions-2027-01.jsonl:57)
+- [ ] P3: 18 Jan 2027. @ChatGPT #Blog What changes when making a prototype costs less than explaining it? Find 3 real examples. (decisions-2027-01.jsonl:61)
+- [ ] P1: By 22 Jan 2027. #PREP Team workshop
+  - Demo a failed agent run and how to recover.
+  - Ask everyone to bring one task they'd like to stop doing. (2027-01-18 Workshop Planning.md:103)
+
+Prefix EVERY new TODO from this audit with P0, P1, P2 or P3, including Swipe, optional actions and #PREP. P0 = critical or high-risk; P1 = important; P2 = routine; P3 = minor. Pn distinguishes audit-generated TODOs from my own. Preserve existing prefixes (or their absence) when editing my existing TODOs; don't relabel my own work as audit-generated. Specify dates in DD MMM YYYY format. ASAP = today. Estimated deadlines end with `?`. Preserve existing deadlines unless newer evidence justifies a change.
+
+Optional actions: start with today's date and follow @todo.md's expiry rules. Don't invent urgency. #PREP is different: date it by when I need to be ready, not when the idea occurred.
+
+Keep TODOs brief: outcome, next action, minimal context, and one traceable reference. Remove repeated explanations, motivation and background that the linked source already contains. Preserve decisive constraints and exact wording worth reusing. Sort commitments first, by priority then due date. Prefer fewer, more useful actions.
+
+**Return copy-pasteable Markdown blocks.** Omit empty blocks.
+
+1. `~/Dropbox/notes/@todo.md` inserts: ONE block, indented to paste under the current month's Queue.
+2. `~/Dropbox/notes/@todo.md` edits: ONE block, including closures and skips. Use:
+
+   <!-- Replace: "Exact text fragment I can search for" -->
+     - [ ] ... full replacement action item ...
+       - ... sub-bullets if required ...
+
+   For closures, preserve the original text, mark `[x]` and add `#RESULT` with outcome and source. For skips, add `#SKIP` and `#REASON` with reason and source.
+
+3. `~/Dropbox/notes/daily-predictions.md` inserts: ONE block. Make predictions measurable and time-bound. Don't invent probabilities. Factual quiz guesses aren't predictions.
+4. `~/code/notes/preferences/review.md` inserts: ONE block. Follow its rules, including #WIP, evidence and section. Include only strong preference candidates arising from my decisions. Leave broader preference discovery to the weekly review.
+5. Other files ONLY if there's a compelling reason. Specify the exact destination and change.
+
+Briefly report important excluded or unresolved items, what the next decision generator should do differently, useful follow-up decisions, and coverage gaps.
+
+End with the previous audit used, coverage dates and latest Swipe event checked, followed by this checklist. Mark `[x]` only if actually done (or explicitly verified not applicable); leave `[ ]` for incomplete checks and briefly explain gaps. Don't claim coverage for sources you couldn't access.
+
+# Checklist
+
+- [ ] Ran transcript summarization and checked the result.
+- [ ] Scanned transcript actions and underlying conversations.
+- [ ] Scanned email: Straive.
+- [ ] Scanned email: personal Gmail.
+- [ ] Scanned email: IITM.
+- [ ] Scanned work Google Chat.
+- [ ] Scanned WhatsApp and verified sender identity.
+- [ ] Scanned recent AI conversations and previous audit feedback.
+- [ ] Checked Swipe decisions, comments and effective choices.
+- [ ] Checked live calendar and inbox for relevant reminders, deadlines and preps.
+- [ ] Reconciled outstanding commitments against later evidence and the entire @todo.md.
+- [ ] Checked predictions and preferences against existing entries where relevant.
+- [ ] Kept TODOs concise, executable, dated appropriately and sourced; every new TODO has Pn.
+- [ ] Returned grouped copy-paste blocks; did not apply proposed changes.
+
+Use relevant skills. Verify actual evidence. No task IDs, tables, separate metadata or review documents.
+
+Read-only except for the transcript summarization step above (which updates transcript metadata). Don't send messages, execute proposed tasks, create, modify or delete other files, or update processed.jsonl. I'll copy-paste what I want.
+```
+
+<!-- 10 Dec 2026: Incorporate decision log from Swipe - https://chatgpt.com/c/6b18b0cc-6350-83ec-bcc8-46f4483178df -->
 <!-- 01 Dec 2026: Revise to share output not update files - https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6b0bacea-230c-83ec-844c-bfc4cc7a9050>
 <!-- 02 Nov 2026: Source prompt - https://chatgpt.com/c/6ae80192-ef34-83ec-bfbc-b33a81cb645a -->
-
-```markdown
-Identify outstanding commitments that I might otherwise forget using @LocalMCP2.
-
-Scan the last completed Sunday–Saturday (SGT), and newer messages, across `~/Dropbox/notes/transcripts/`, email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, etc. Verify WhatsApp sender identity; do not rely solely on outgoing-message flags.
-
-Read `~/Dropbox/notes/@todo.md` first.
-Carry forward and recheck every outstanding commitment in the last 30 days.
-Backfill older outstanding commitments where necessary.
-
-Find things I promised, direct requests to me, and important dependencies **I need to chase**.
-Exclude tasks delegated to others, group questions, invitations, optional ideas, marketing, and expired logistics.
-Exclude actions covered by upcoming calendar events, and emails still in my inbox. Check live calendar and inbox status.
-
-Follow threads and later evidence; use `~/code/scripts/context.py` and live sources when exports are stale.
-Mark `[x]` only with proof the **outcome** happened or I explicitly marked it complete, `[ ]` if I still need to act, or `#SKIP` otherwise.
-A promise, failed delivery, or meeting occurring doesn't prove completion.
-Reconcile against completed entries in `@todo.md`.
-Don't reopen completed tasks without newer evidence.
-Commitments do not auto-expire unless explicitly stated.
-
-Use exactly this format, one line per action:
-
-- [ ] P1: By 30 Nov 2026. Complete mandatory data privacy CBT: https://learnovate.straive.com/login/index.php
-
-Rules:
-
-- P0 = critical or high-risk; P1 = important; P2 = routine commitment; P3 = minor.
-- Sort by priority, then earliest due date.
-- Always specify a concrete due date in DD MMM YYYY format. Preserve existing deadlines, including estimated deadlines, unless newer evidence justifies a change.
-  For new actions, ASAP = today's date. If no deadline is specified, assign a reasonable date with a question mark, e.g. `P1: By 30 Nov 2026?`.
-- Start with a specific, concise, executable action.
-- Always include the most directly actionable URL or exact file path. Prefer the artifact I need to act on over the message requesting action.
-- Include source/context links or file paths with line numbers where useful. Use the correct account for email links.
-- Verify references against original sources. Never invent links. Explicitly flag unavailable references.
-- Deduplicate against the entire @todo.md, including informal / differently worded / previously skipped ones.
-- No task IDs, verbose explanations, tables, or separate metadata fields.
-
-Return three separate Markdown code fences:
-
-- **OPEN**: Only new outstanding commitments not already tracked in @todo.md.
-- **CLOSED**: Existing TODO entries to mark complete, as `- [x] exact original text #RESULT outcome and source`. Preserve the original text so I can locate it.
-- **SKIP**: Existing TODO entries to remove or retire, as `- #SKIP exact original text #REASON reason and source`.
-
-Do not include unrelated personal TODOs or optional ideas in OPEN.
-Separately report excluded items that merit attention, and coverage gaps.
-
-This is a read-only audit. Don't send follow-ups or create, modify, or delete any files.
-```
