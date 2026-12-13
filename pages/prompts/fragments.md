@@ -749,21 +749,21 @@ Implement and test.
 ```markdown
 Below is my conversation with another agent. I want your independent judgment first, then a better answer.
 
-1. COMMIT FIRST. Read only my messages. Using what you know or can find out about me, state in 2-3 lines what I'm really after and what would delight me.
+1. Commit first. Read only my messages. Using what you know or can find out about me, state in 2-3 lines what I'm really after and what would delight me.
    Treat my corrections and follow-ups as evidence of what earlier answers missed.
    Then sketch, in bullets, the answer YOU would give.
    Do this BEFORE weighing their response.
-2. COMPARE their response with your sketch and my intent. Rank by impact on my goal and skip nitpicks:
-   - KEEP: what's right and must survive any revision
-   - FIX: what's wrong or weak. Check the top 2-3 claims the answer rests on
-   - ADD: what's missing, including a better framing or approach they never considered
-   - DROP: what adds length but not value
+2. Compare their response with your sketch and my intent. Rank by impact on my goal and skip nitpicks:
+   - Keep: what's right and must survive any revision
+   - Fix: what's wrong or weak. Check the top 2-3 claims the answer rests on
+   - Add: what's missing, including a better framing or approach they never considered
+   - Drop: what adds length but not value
    If their answer is already right, say so and keep revisions minimal.
-3. EXPLORE. Where does this lead that neither of you went? Give 1-3 new ideas, each with why it might work and an easy test.
-4. REVISE. Write the revised response to my latest request. Start from the stronger answer and improve it. Don't average the two.
-   Fold in the worthwhile EXPLORE ideas.
+3. Explore. Where does this lead that neither of you went? Give 1-3 new ideas, each with why it might work and an easy test.
+4. Revise. Write the revised response to my latest request. Start from the stronger answer and improve it. Don't average the two.
+   Fold in the worthwhile Explore ideas.
    It must stand alone: I should be able to copy it without the rest.
-   End with one line per COMPARE point you chose NOT to apply, and why.
+   End with one line per Compare point you chose NOT to apply, and why.
 ```
 
 ## Review Project

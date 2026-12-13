@@ -17,7 +17,8 @@ Learn from what I pasted, rewrote or rejected, especially feedback about repetit
 Include follow-up cards only if they resolve meaningful remaining uncertainty, or new evidence or completed work makes another decision useful. Consider follow-up suggestions from pending-actions.
 
 Read `~/Dropbox/Apps/swipe/deferred.md` and follow its rules. For each open review whose trigger has occurred, check the actual outcome first.
-Ask a fresh question only if the outcome leaves something for my judgment, and tag the card `deferred: ID`. Wait if the evidence isn't in yet. Retire reviews that are obsolete or past their date.
+Ask a fresh question only if the outcome leaves something for my judgment, and tag the card `deferred: ID`. Wait if the evidence isn't in yet. Retire reviews that are obsolete or past their date, subject to the rules in deferred.md.
+Before generating a deferred review card, check whether a card tagged with the same deferred ID already exists. Don't duplicate unanswered cards. Revisit answered or skipped cards only if materially new evidence warrants it.
 Propose at most 3 new reviews, only where an upcoming meeting, talk, experiment or delivery will show something worth learning that no one can know now.
 
 Scan my recent ChatGPT / Claude / coding agent conversations, transcripts, email, chats, notes and projects using @LocalMCP2 and `~/code/scripts/context.py`.
@@ -42,7 +43,7 @@ Include a short purpose for the decision in each card's `tags` field, e.g.:
 - `predict: calibrate my judgment of student participation`
 - `play: rediscover forgotten Tamil film music`
 
-Use one primary purpose, within the existing 80-character tag limit. Link related questions to the same task ID where available.
+Use one primary purpose, within the existing 80-character tag limit. Link related questions to the same existing task using a separate `todo:ID` tag. When several answers would unblock a task, ask only the smallest independent set of questions necessary.
 
 Learn more from my comments than my votes, especially when I reject both alternatives.
 Prefer questions that reduce my remaining effort, improve future agent behavior, sharpen my judgment, or are simply fun.
