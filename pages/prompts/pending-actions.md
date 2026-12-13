@@ -43,6 +43,20 @@ Learn from what I actually pasted, rewrote, completed or rejected. Compare previ
 - Don't manufacture an action for every vote or generalize scoped choices into preferences.
 - For delegated work, consider a message to its owner or a prep for my next meeting with them.
 - Suggest follow-up decisions only if they resolve meaningful uncertainty or new evidence makes them useful.
+- Read `~/Dropbox/Apps/swipe/deferred.md` and follow its rules. Close reviews that a Swipe answer (tag `deferred: ID`) or later evidence fulfilled; retire obsolete or expired ones. When a decision's value will only show after a meeting, talk, experiment or delivery, propose a deferred review instead of a TODO or a speculative follow-up question.
+
+Use each card's purpose and my comments to understand the intended outcome.
+Combine related answers into progress on existing tasks rather than creating separate TODOs.
+
+More TODOs are welcome if I can simply copy-paste them into an agent, email or application.
+Make these immediately executable, including the necessary instructions, context and references.
+If substantial human thought is still required, suggest a few easy follow-up decisions for Swipe instead.
+
+Trace earlier decisions to actual outcomes.
+Identify successes, failures, changed intentions and opportunities to learn from my experience.
+Suggest retrospective questions where my judgment would add information that cannot be obtained automatically.
+
+Don't manufacture actions from playful questions, factual guesses or preferences that require no action.
 
 **Reconcile:**
 
@@ -90,7 +104,8 @@ Keep TODOs brief: outcome, next action, minimal context, and one traceable refer
 
 3. `~/Dropbox/notes/daily-predictions.md` inserts: ONE block. Make predictions measurable and time-bound. Don't invent probabilities. Factual quiz guesses aren't predictions.
 4. `~/code/notes/preferences/review.md` inserts: ONE block. Follow its rules, including #WIP, evidence and section. Include only strong preference candidates arising from my decisions. Leave broader preference discovery to the weekly review.
-5. Other files ONLY if there's a compelling reason. Specify the exact destination and change.
+5. `~/Dropbox/Apps/swipe/deferred.md` edits: ONE block: new lines for Open, and closed or retired lines to move to Closed.
+6. Other files ONLY if there's a compelling reason. Specify the exact destination and change.
 
 Briefly report important excluded or unresolved items, what the next decision generator should do differently, useful follow-up decisions, and coverage gaps.
 
@@ -110,6 +125,7 @@ End with the previous audit used, coverage dates and latest Swipe event checked,
 - [ ] Checked live calendar and inbox for relevant reminders, deadlines and preps.
 - [ ] Reconciled outstanding commitments against later evidence and the entire @todo.md.
 - [ ] Checked predictions and preferences against existing entries where relevant.
+- [ ] Checked deferred reviews: closed fulfilled, retired obsolete, proposed only event-dependent ones.
 - [ ] Kept TODOs concise, executable, dated appropriately and sourced; every new TODO has Pn.
 - [ ] Returned grouped copy-paste blocks; did not apply proposed changes.
 
@@ -118,6 +134,7 @@ Use relevant skills. Verify actual evidence. No task IDs, tables, separate metad
 Read-only except for the transcript summarization step above (which updates transcript metadata). Don't send messages, execute proposed tasks, create, modify or delete other files, or update processed.jsonl. I'll copy-paste what I want.
 ```
 
+<!-- 13 Dec 2026: Deferred reviews and learning loop - https://chatgpt.com/c/6b1df145-81bc-83ec-88c1-40511072c3dd -->
 <!-- 10 Dec 2026: Incorporate decision log from Swipe - https://chatgpt.com/c/6b18b0cc-6350-83ec-bcc8-46f4483178df -->
 <!-- 01 Dec 2026: Revise to share output not update files - https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6b0bacea-230c-83ec-844c-bfc4cc7a9050>
 <!-- 02 Nov 2026: Source prompt - https://chatgpt.com/c/6ae80192-ef34-83ec-bfbc-b33a81cb645a -->

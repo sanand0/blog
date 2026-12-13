@@ -16,9 +16,36 @@ Check @todo.md, daily-predictions.md, preferences/review.md, actual project outc
 Learn from what I pasted, rewrote or rejected, especially feedback about repetitive, confusing or uninteresting questions.
 Include follow-up cards only if they resolve meaningful remaining uncertainty, or new evidence or completed work makes another decision useful. Consider follow-up suggestions from pending-actions.
 
+Read `~/Dropbox/Apps/swipe/deferred.md` and follow its rules. For each open review whose trigger has occurred, check the actual outcome first.
+Ask a fresh question only if the outcome leaves something for my judgment, and tag the card `deferred: ID`. Wait if the evidence isn't in yet. Retire reviews that are obsolete or past their date.
+Propose at most 3 new reviews, only where an upcoming meeting, talk, experiment or delivery will show something worth learning that no one can know now.
+
 Scan my recent ChatGPT / Claude / coding agent conversations, transcripts, email, chats, notes and projects using @LocalMCP2 and `~/code/scripts/context.py`.
 Focus on what's new since the last deck, but look for older unresolved decisions and interesting opportunities too.
 Read original sources. Check later evidence before assuming something is still pending.
+
+Look at how previous decisions were actually used: TODOs, agent results, subsequent conversations, deliverables and actual usage.
+Learn from what worked, failed, changed my mind or remained unfinished.
+
+Find tasks I've progressed on but not completed. Do the work you can yourself.
+Break the remaining human judgment into a few easy questions whose answers would enable an agent to progress or complete the task.
+
+Review recent `~/Documents/activities/`, `~/Documents/data/usage/usage.sqlite`, browsing history, phone usage, personal app logs, food logs and other available activity records.
+Group related events into meaningful experiences.
+Like Google Maps after a visit, ask what I enjoyed, disliked, intended, discovered, found frustrating or would repeat.
+Ask what logs cannot tell you. Don't mistake usage for enjoyment or research for experience.
+
+Include a short purpose for the decision in each card's `tags` field, e.g.:
+- `unblock: human bottleneck article`
+- `act: find next synthetic survey experiment`
+- `learn: food preferences`
+- `predict: calibrate my judgment of student participation`
+- `play: rediscover forgotten Tamil film music`
+
+Use one primary purpose, within the existing 80-character tag limit. Link related questions to the same task ID where available.
+
+Learn more from my comments than my votes, especially when I reject both alternatives.
+Prefer questions that reduce my remaining effort, improve future agent behavior, sharpen my judgment, or are simply fun.
 
 Look for a mix of:
 
@@ -41,7 +68,7 @@ Explain context the quotes miss.
 What would I need to know if I have NO CLUE of what this is about, or have forgotten?
 (For a factual guess, put the answer and explanation in `reveal`, not in the context.)
 
-Return ONLY one copyable JSONL code block, one compact JSON object per line, e.g.:
+Return one copyable JSONL code block, one compact JSON object per line, e.g.:
 
 `{"id":"q-2026-12-08-150300-x7k2-01","category":"Writing","question":"Which opening works better?","a":"Start with the unexpected result","b":"Start with the experiment","context":"> Exact excerpt. *- Source, date*","sources":["~/path/to/source.md"]}`
 
@@ -51,5 +78,7 @@ Generate unique IDs (q-YYYY-MM-DD-HHMMSS-random-01, etc.) and check against the 
 
 Interleave categories. Put the most interesting decisions first. Fewer good questions are better than 30 mediocre ones.
 
-Read-only. Don't edit the queue or act on any decisions. I'll append the JSONL myself.
+If any deferred review should be added, closed or retired, follow the JSONL with ONE Markdown block of `deferred.md` edits: new lines for Open, and closed or retired lines to move to Closed. Nothing else.
+
+Read-only. Don't edit the queue or deferred.md, or act on any decisions. I'll paste what I want myself.
 ```
