@@ -4,6 +4,7 @@ date: 2026-12-08T15:03:00+08:00
 description: Generate decisions I can make on my phone during a commute
 classes: wrap-code
 tags: [chatgpt, agents, productivity]
+shortcut: xdecisionqueue
 ---
 
 ```markdown

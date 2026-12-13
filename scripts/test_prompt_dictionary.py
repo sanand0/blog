@@ -28,6 +28,13 @@ Second line
         fragments("```\nUnmarked\n```")
 
 
+def test_missing_shortcut_warns_and_continues(tmp_path, capsys):
+    (tmp_path / "a.md").write_text("---\ntitle: Draft\n---\n```\nSkipped\n```\n")
+    (tmp_path / "b.md").write_text("---\nshortcut: xkeep\n---\n```\nIncluded\n```\n")
+    assert collect(tmp_path) == {"xkeep": "Included"}
+    assert "a.md has no shortcut field" in capsys.readouterr().err
+
+
 def test_zip(tmp_path):
     source = tmp_path / "source"
     source.mkdir()

@@ -4,6 +4,21 @@
 
 <!--
 cd ~/code/blog
+codex --model gpt-6.3-astra --config model_reasoning_effort=low
+-->
+
+`cd ~/code/blog/; just til talks mistakes questions linkedin update` failed. If it's an obvious issue, fix it.
+
+---
+
+Modify so that prompts without a shortcut field don't cause a failure - just a warning.
+
+<!-- codex resume 01a26e8f-a1a7-7453-8f4a-acc6fcf24208 -->
+
+## Fix issue, 6 Dec 2026
+
+<!--
+cd ~/code/blog
 claude --model opus --effort medium
 -->
 

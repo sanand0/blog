@@ -6,6 +6,31 @@ tags: [llms, ai-agents, verification, education]
 
 Questions people ask me, with names, organizations, and exact dates removed.
 
+## Week ending 13 Dec 2026 {#week-ending-2026-12-13}
+
+- **Question**: How can leaders spot AI writing, and is it worth doing? Asked for an article on the organizational consequences of AI-generated communication.\
+  **Answer**: Look for LLM smells: unnecessary groups of three, contrastive sentences, overdone punchlines, fashionable verbs. But spotting AI writing is a depreciating skill. I can fool a good detector just by reading an AI-written article aloud and changing a few words.
+- **Question**: How should organizations evaluate employees who increasingly rely on AI? Asked while discussing why recognizing AI-generated work matters.\
+  **Answer**: Some developers don't even know which programming language their agent used. Should their manager ask them to study the code or just ask their agent? Maybe the unit of work and evaluation should be the human PLUS their agents, and we should be able to question both.
+- **Question**: How do we prevent AI from playing telephone with our data? Asked about studies showing distortion when AI repeatedly rewrites information.\
+  **Answer**: LLMs tend to lose unusual information. Ask for verbatim quotes with source links, ask the same question in different ways (even different languages), and use AI to verify AI. Give the verifier something you KNOW is wrong and see if it catches it.
+- **Question**: How useful is a knowledge assistant if it cannot reliably give the single best answer? Asked while converting a generic persona bot into task-specific consulting skills.\
+  **Answer**: People will initially have more context than the bot. Give them four potentially relevant answers. Even if only one is useful, you've saved them the trouble of hunting for it. Deprioritize style; prioritize finding needles in the haystack.
+- **Question**: When should we start packaging an innovation into a solution or product? Asked after demonstrating multilingual outbound AI calling.\
+  **Answer**: Repeated demand justifies packaging. Before that, there must be initial demand. Before that, there must be a pitch. Before that, convince someone internally that it's worth pitching. Don't jump three stages. I'd rather have 20 innovations that people want to pitch than one prematurely productionized solution.
+- **Question**: How should someone without a programming background start experimenting with coding agents? Asked on joining the innovation team from Finance without having used GitHub.\
+  **Answer**: Why do you care about GitHub? Tell the agent to do something. Whether it uses GitHub or something else is its problem. Ask me, "I want X done, but it's not happening," rather than "What do I need to learn?"
+- **Question**: Is discovering that agents work more efficiently with CLIs than MCPs a valuable insight? Asked after observing agents repeatedly prefer CLI commands over mobile-control MCP tools.\
+  **Answer**: Useful to know, potentially low impact. Most developers are already building APIs and CLIs anyway. Identify exactly WHO should change WHAT based on your finding, and show evidence that their current approach is hurting them. Filter discoveries by impact, frequency and feasibility.
+- **Question**: What kinds of AI connectors offer the most interesting unexplored opportunities? Asked while looking for unusual applications beyond existing Claude connectors.\
+  **Answer**: Don't think connectors. Think environments agents haven't entered. Computers, browsers and phones already unlock enormous capabilities. What would it take to connect agents to car dashboards, smart TVs, physical devices, robotic simulations, or even other humans?
+- **Question**: How do you control agents when they produce things you don't fully understand? Asked after finding that agents were producing complex designs faster than he could comprehend them.\
+  **Answer**: Use the output and report the symptoms. Ask for simpler explanations. When you find a problem, ask the agent to treat it as an indication of a class of problems and find and fix the others.
+- **Question**: How do I guide an agent's architectural choices when I don't have enough technical expertise myself? Asked while discussing agents selecting unfamiliar technology stacks.\
+  **Answer**: Rather than spend a lot of effort acquiring that expertise, use an expert lens prompt: "There are experts who have already done this sort of stuff. Look at what they would do in this situation and give me their answer."
+- **Question**: How would you build an AI assistant that helps people respond during live client meetings? Asked because presenters sometimes lack the information needed to answer client questions immediately.\
+  **Answer**: Capture live captions and give a smart agent access to them. Let it answer questions, proactively suggest what to say, and use earlier meeting-preparation conversations to steer you towards your objectives. Build it for yourself first so you can iterate faster.
+
 ## Week ending 06 Dec 2026 {#week-ending-2026-12-06}
 
 - **Question**: Don't collaborative applications need a central server or a long-running process on someone's machine? Asked while designing peer-to-peer file sharing.\

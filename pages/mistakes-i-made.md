@@ -4,6 +4,21 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
+## Week ending 13 Dec 2026 {#week-ending-2026-12-13}
+
+- I said **"You have 20 minutes"** while describing the [time-use data journalism exercise](https://files.s-anand.net/pages/time-use-charts/) to journalists.\
+  **Correction**: Students had 45 minutes: 15 minutes to research independently and 30 minutes to agree on a story and create a poster.\
+  **LOW · FALSE**
+- I said **"using a smart model to fine-tune a model"** while demonstrating AI-assisted exercise analysis.\
+  **Correction**: I had an LLM benchmark existing pose detection models and write formulas that score joint angles. We didn't need to fine-tune the models themselves. This is an interesting example of using expensive intelligence once to create a cheap, reusable solution.\
+  **MEDIUM · FALSE**
+- I said **"that barely seems to be a problem these days"** while recounting Simon Willison's observations about prompt injection.\
+  **Correction**: Simon's prediction of a major prompt injection disaster hasn't come true yet. Models and safeguards are getting better, but that doesn't mean the problem has gone away. [His podcast discussion](https://simonwillison.net/2026/Nov/29/lennys-podcast/) is encouraging, not proof that agents are safe.\
+  **HIGH · OVERSTATED**
+- I said **"you can at most share one tab, but I can't share a DOM element"** while exploring improvements to browser-based screen sharing.\
+  **Correction**: Chrome already has an [Element Capture API](https://developer.chrome.com/docs/web-platform/element-capture) that lets web apps capture a specific HTML element, excluding the rest of the page. We may not need an extension or browser modification.\
+  **MEDIUM · OVERSTATED**
+
 ## Week ending 06 Dec 2026 {#week-ending-2026-12-06}
 
 - I said **"you only need 30 people"** to estimate a survey response with 2% prevalence to within five percentage points.\

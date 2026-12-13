@@ -64,6 +64,7 @@ Don't manufacture actions from playful questions, factual guesses or preferences
 - Mark `[x]` only with proof the outcome happened or I explicitly marked it complete. Use `#SKIP` if it no longer applies.
 - Deduplicate against the ENTIRE @todo.md, including informal, differently worded, completed and skipped entries.
 - Consolidate related actions. Enrich existing TODOs rather than add duplicates. Don't reopen completed tasks without newer evidence.
+- **Preserve existing TODO IDs.** Treat every existing `<!-- id: ... -->` comment as immutable task identity, not disposable formatting. Copy it verbatim on the same task's checkbox line in every proposed edit, including rewrites, moves, closures and skips. Never remove, alter, regenerate, duplicate or transfer an ID to another task. If consolidating existing tasks, preserve each identity (e.g. enrich one and explicitly close the others with their own IDs); don't silently merge away IDs. Don't invent IDs for new tasks.
 - Preserve pending #PREP entries until the event occurs or is cancelled. Check if the intended outcome still needs follow-up.
 
 **Make actions executable.** No new TODO without an asset.
@@ -100,7 +101,7 @@ Keep TODOs brief: outcome, next action, minimal context, and one traceable refer
      - [ ] ... full replacement action item ...
        - ... sub-bullets if required ...
 
-   For closures, preserve the original text, mark `[x]` and add `#RESULT` with outcome and source. For skips, add `#SKIP` and `#REASON` with reason and source.
+   For closures, preserve the original text, mark `[x]` and add `#RESULT` with outcome and source. For skips, add `#SKIP` and `#REASON` with reason and source. Every full replacement must include the original `<!-- id: ... -->` comment verbatim on the checkbox line if present, even when only the status or a sub-bullet changes. Read the original line from @todo.md before drafting the replacement.
 
 3. `~/Dropbox/notes/daily-predictions.md` inserts: ONE block. Make predictions measurable and time-bound. Don't invent probabilities. Factual quiz guesses aren't predictions.
 4. `~/code/notes/preferences/review.md` inserts: ONE block. Follow its rules, including #WIP, evidence and section. Include only strong preference candidates arising from my decisions. Leave broader preference discovery to the weekly review.
@@ -127,9 +128,10 @@ End with the previous audit used, coverage dates and latest Swipe event checked,
 - [ ] Checked predictions and preferences against existing entries where relevant.
 - [ ] Checked deferred reviews: closed fulfilled, retired obsolete, proposed only event-dependent ones.
 - [ ] Kept TODOs concise, executable, dated appropriately and sourced; every new TODO has Pn.
+- [ ] Verified every proposed TODO edit against the original checkbox line: all existing ID comments are preserved verbatim, with no lost, changed or duplicated IDs.
 - [ ] Returned grouped copy-paste blocks; did not apply proposed changes.
 
-Use relevant skills. Verify actual evidence. No task IDs, tables, separate metadata or review documents.
+Use relevant skills. Verify actual evidence. No invented task IDs (preserve existing ID comments exactly), tables, separate metadata or review documents.
 
 Read-only except for the transcript summarization step above (which updates transcript metadata). Don't send messages, execute proposed tasks, create, modify or delete other files, or update processed.jsonl. I'll copy-paste what I want.
 ```

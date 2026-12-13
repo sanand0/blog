@@ -6,6 +6,7 @@
 """Export public prompts as a Gboard v2 personal dictionary ZIP."""
 from pathlib import Path
 import re
+import sys
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from build_content import split_front_matter
@@ -46,6 +47,9 @@ def collect(source: Path) -> dict[str, str]:
         doc = split_front_matter(path.read_text(encoding="utf-8"))
         if path.stem == "fragments":
             pairs = fragments(doc.body)
+        elif "shortcut" not in doc.front_matter:
+            print(f"Warning: {path} has no shortcut field. Skipping it in the Gboard dictionary.", file=sys.stderr)
+            continue
         else:
             shortcuts = doc.front_matter["shortcut"]
             if isinstance(shortcuts, str):
