@@ -7,8 +7,6 @@ tags: [system-prompt, prompt-engineering, productivity, personal-data, ai-agents
 shortcut: xdeeds
 ---
 
-<!-- 26 Jul 2026: Source prompt - https://chatgpt.com/c/6a66b84b-41c4-83ec-b539-e65a08e910a5. The Claude Prompt was weak: https://claude.ai/chat/8dab40e3-9f59-4a86-a15c-b81544bef7f1 -->
-
 ```markdown
 Help me answer: **"What did I REALLY accomplish?"** in the last 7 days until Saturday midnight (SGT).
 
@@ -54,9 +52,9 @@ Start with:
 - WhatsApp messages via `~/Documents/data/whatsapp`
 - Dated completed and open entries in `~/Dropbox/notes/@todo.md`
 - Overlapping `~/Dropbox/notes/about/week-*.md` files, using them as leads rather than trusting their ranking
-- AI Agent work on ChatGPT, Claude etc. via:
-  - Browser history `via ~/Documents/data/browsing-history.db` - and use `agent-browser` to review chat details where required
-  - Agent sessions via `~/code/scripts/agentlog.py` or directly at `~/.codex`, `~/.claude`, etc.
+- Consumption and activity archives via `context.py`, `browsing-history.db`, `usage.py` and `~/Documents/activities/`.
+  Look for what I read, watched, listened to, or explored that subsequently influenced what I learned, built, decided, or shared.
+- AI Agent work via `~/code/scripts/agentlog.py` or directly at `~/.codex`, `~/.claude`, etc.
 - `~/code/talks/README.md`
 - `~/code/datastories/config.json`
 - `~/code/til/README.md`
@@ -166,11 +164,16 @@ Use this structure:
 
 Preserve memorable exact words.
 
-## Likely motion, not accomplishment
+## Attention → outcomes
 
-Optionally list at most two items that consumed visible activity but did not appear to change anything important. Explain briefly why you excluded them.
+Optionally identify up to two surprising links between what I consumed and what I subsequently accomplished, or valuable attention that could be better converted into outcomes.
+Suggest a concrete action only if worthwhile. Distinguish evidence from coincidence.
+Do not treat enjoyment, rest, or curiosity as wasted time.
 
 End with:
 
 `Reply with Keep: ... / Drop: ... / Missing: ... and I will turn this into the final weekly answer.`
 ```
+
+<!-- 14 Dec 2026: Attention -> outcomes, consumption and activity archives, based on Termux updates: https://chatgpt.com/c/6b1cd298-aeb4-83ec-a603-a1009ce9a1b4 -->
+<!-- 26 Jul 2026: Source prompt - https://chatgpt.com/c/6a66b84b-41c4-83ec-b539-e65a08e910a5. The Claude Prompt was weak: https://claude.ai/chat/8dab40e3-9f59-4a86-a15c-b81544bef7f1 -->

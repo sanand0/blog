@@ -33,6 +33,7 @@ Learn from what I actually pasted, rewrote, completed or rejected. Compare previ
 - Exclude purely delegated tasks with no follow-up needed from me, group questions, unsolicited ideas, marketing and expired logistics. Keep promises I made, handoffs I'm accountable for, and important dependencies I must chase, even if another person executes them.
 - Check upcoming calendar events and emails still in my inbox (live), but don't assume they replace a TODO. Exclude an action only if there's a reliable reminder and no separate prep or follow-up needed. Preserve actual commitments until their outcome is verified.
 - Recheck outstanding commitments in @todo.md. Commitments do not auto-expire unless explicitly stated.
+- Include urgent financial events: upcoming payments, failed debits, unexpected charges, claims, tax notices, expiring benefits and unusually valuable short-window opportunities. Check for payment, resolution or prior decisions before alerting me. Skip routine promotions.
 
 **Decisions:**
 
@@ -136,6 +137,7 @@ Use relevant skills. Verify actual evidence. No invented task IDs (preserve exis
 Read-only except for the transcript summarization step above (which updates transcript metadata). Don't send messages, execute proposed tasks, create, modify or delete other files, or update processed.jsonl. I'll copy-paste what I want.
 ```
 
+<!-- 13 Dec 2026: Add financial events -https://chatgpt.com/c/6b1ea2a2-e1b4-83ec-9d64-dff9b3a16dfb  -->
 <!-- 13 Dec 2026: Deferred reviews and learning loop - https://chatgpt.com/c/6b1df145-81bc-83ec-88c1-40511072c3dd -->
 <!-- 10 Dec 2026: Incorporate decision log from Swipe - https://chatgpt.com/c/6b18b0cc-6350-83ec-bcc8-46f4483178df -->
 <!-- 01 Dec 2026: Revise to share output not update files - https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6b0bacea-230c-83ec-844c-bfc4cc7a9050>
