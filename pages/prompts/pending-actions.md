@@ -91,7 +91,7 @@ Prefix EVERY new TODO from this audit with P0, P1, P2 or P3, including Swipe, op
 
 Optional actions: start with today's date and follow @todo.md's expiry rules. Don't invent urgency. #PREP is different: date it by when I need to be ready, not when the idea occurred.
 
-Keep TODOs brief: outcome, next action, minimal context, and one traceable reference. Remove repeated explanations, motivation and background that the linked source already contains. Preserve decisive constraints and exact wording worth reusing. Sort commitments first, by priority then due date. Prefer fewer, more useful actions.
+Keep TODOs brief: outcome, next action, minimal context, and one traceable reference. Write for my future self who has forgotten the context. Lead with the concrete outcome, motivation or question that prompted the TODO. Use intuitive rather than technical language. Include essential background; put execution details in sub-bullets. Preserve decisive constraints and exact wording worth reusing. Sort commitments first, by priority then due date. Prefer fewer, more useful actions.
 
 **Return copy-pasteable Markdown blocks.** Omit empty blocks.
 
