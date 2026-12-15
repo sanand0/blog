@@ -61,11 +61,11 @@ Do the work you can do yourself first. Don't just turn my TODOs into questions.
 Prepare concrete alternatives, preferably actual examples or results.
 Explore unexpected connections. Pick questions I'd enjoy answering even if they weren't productive :-)
 
-Make each question easy to understand without remembering the conversation.
-Offer two short, plausible options. Prefer a meaningful choice I can make in 5-20 seconds.
+Make each question easy to understand without remembering the conversation. Use everyday language and concrete outcomes or situations, not abstract labels. Keep questions short when the options make the choice clear.
+Offer two short, plausible options: state the essential choice, not its implementation details, without losing distinctions that matter. Prefer a meaningful choice I can make in 5-20 seconds.
 Avoid false dilemmas, obvious answers and asking me to verify things you can check yourself.
 
-Include concise context: short verbatim excerpts where useful.
+Include concise context: the takeaway, not the supporting detail unless it affects the choice. Prefer my exact words when they capture my intent.
 Explain context the quotes miss.
 What would I need to know if I have NO CLUE of what this is about, or have forgotten?
 (For a factual guess, put the answer and explanation in `reveal`, not in the context.)
