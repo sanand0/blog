@@ -211,6 +211,13 @@ e.g. (⚪), (⚫ ... reason ...), (🔴 Model & methods change rapidly. Review O
 IMPORTANT: Because Claude will almost certainly stall when generating such a large file at one shot, you MUST break this into parts, generating the .html in chunks or layered edits (keeping each chunk small, max 100KB of edits) and saving it, checking it, then updating it with the next iteration, and so on.
 ```
 
+## Clean and commit
+
+<!-- shortcut: xclean -->
+```markdown
+Clean up unnecessary files, config, code, etc. Commit (including prompts.md) and push.
+```
+
 ## Coding style prompt
 
 <!-- shortcut: xcodeprompt -->
@@ -269,6 +276,22 @@ Take what's better, drop what's worse, explore any new thoughts this leads you t
 
 <!--
 - 2026-08-24: https://chatgpt.com/c/6a8bb1eb-2400-83e8-a316-2b5736a2a7a1
+-->
+
+## Continue with plan
+
+<!-- shortcut: xcontinue -->
+```markdown
+Plan thoroughly.
+On each "Continue", do the most valuable remaining work.
+  Batch easy tasks; spend more turns on hard ones.
+  Explore alternatives, test assumptions, verify independently and re-plan as useful.
+Briefly state findings, next step and why, then wait.
+Before finishing, check against my request and corrections and fix gaps. Stop when further work has little value or you need me.
+```
+
+<!--
+- 2026-12-16: https://claude.ai/chat/0557b673-d0a9-3a06-bd65-e83349b4fc5b https://chatgpt.com/c/6b2255af-a670-83ec-bab9-97ac9fd20cb5
 -->
 
 ## Core concepts
