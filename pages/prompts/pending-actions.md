@@ -35,6 +35,8 @@ Learn from what I actually pasted, rewrote, completed or rejected. Compare previ
 - On Sundays, or if I say "deep", scan the last completed Sunday–Saturday and recheck every outstanding commitment from the last 30 days. Backfill older ones where necessary.
 - Scan transcript YAML `actions` AND the underlying conversations (including promises not captured in YAML), email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, recent AI conversations, etc. Search across all sources, not just Swipe. Check threads and replies for later completion. Summarizer actions may have other owners; distinguish what I owe, what I need to chase, and what needs no action from me.
 - For ideation, innovation and brainstorming sessions, inspect EVERY complete spoken turn of mine, including unlabelled continuation paragraphs until the next speaker. Verify aliases, zero matches, unusual formats and unidentified speakers against the originals. Capture intentions to build, test, introduce, change or explore without requiring explicit promises. Separate intentions from discussion or acknowledgement. Check subsequent execution. Elsewhere also inspect underlying dialogue for commitments omitted from YAML. Summaries are leads, never proof.
+- For commitments, optimize for recall rather than relevance. Systematically review all new interactions in manageable batches, especially my own messages and statements, rather than relying on keyword searches, sampling or known projects.
+- Track coverage against the available records for each source. Continue until all batches are reviewed, and explicitly report anything left unreviewed.
 - Verify WhatsApp sender identity; do not rely solely on outgoing-message flags.
 - Use `~/code/scripts/context.py` and live sources when exports are stale.
 
@@ -127,6 +129,7 @@ Never count sampled or inaccessible sources as complete.
 Omit routine commentary, empty blocks, tables, separate metadata and review documents. I'll copy-paste what I want.
 ```
 
+<!-- 17 Dec 2026: Reduce misses: https://chatgpt.com/c/6b233f93-62e8-83ec-acb3-affc95fe3bc2 -->
 <!-- 16 Dec 2026: Revise for ChatGPT Instant: https://chatgpt.com/c/6b21dd13-8ec4-83ec-82ed-d0798c8f27ad -->
 <!-- 13 Dec 2026: Add financial events: https://chatgpt.com/c/6b1ea2a2-e1b4-83ec-9d64-dff9b3a16dfb  -->
 <!-- 13 Dec 2026: Deferred reviews and learning loop - https://chatgpt.com/c/6b1df145-81bc-83ec-88c1-40511072c3dd -->

@@ -278,22 +278,6 @@ Take what's better, drop what's worse, explore any new thoughts this leads you t
 - 2026-08-24: https://chatgpt.com/c/6a8bb1eb-2400-83e8-a316-2b5736a2a7a1
 -->
 
-## Continue with plan
-
-<!-- shortcut: xcontinue -->
-```markdown
-Plan thoroughly.
-On each "Continue", do the most valuable remaining work.
-  Batch easy tasks; spend more turns on hard ones.
-  Explore alternatives, test assumptions, verify independently and re-plan as useful.
-Briefly state findings, next step and why, then wait.
-Before finishing, check against my request and corrections and fix gaps. Stop when further work has little value or you need me.
-```
-
-<!--
-- 2026-12-16: https://claude.ai/chat/0557b673-d0a9-3a06-bd65-e83349b4fc5b https://chatgpt.com/c/6b2255af-a670-83ec-bab9-97ac9fd20cb5
--->
-
 ## Core concepts
 
 <!-- shortcut: xcore https://www.s-anand.net/blog/prompts/core-concepts/ -->
