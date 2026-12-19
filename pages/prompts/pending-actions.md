@@ -91,9 +91,9 @@ Read my existing TODOs for style. Sample format:
 - [ ] P1: By 19 Jan 2027. #PREP Client demo. Show the same document processed manually vs by AI. Measure time and errors. (decisions-2027-01.jsonl:42)
 - [ ] P2: 18 Jan 2027. @Codex #Script Find duplicate downloads by content, not filename. Dry-run first. (decisions-2027-01.jsonl:57)
 
-Prefix EVERY new TODO from this audit with P0, P1, P2 or P3, including Swipe, optional actions and #PREP. P0 = critical or high-risk; P1 = important; P2 = routine; P3 = minor. Pn distinguishes audit-generated TODOs from my own. Preserve existing prefixes (or their absence) when editing my existing TODOs; don't relabel my own work as audit-generated. Specify dates in DD MMM YYYY format. ASAP = today. Estimated deadlines end with `?`. Preserve existing deadlines unless newer evidence justifies a change.
+Prefix EVERY new TODO from this audit with P0, P1, P2 or P3, including Swipe, optional actions and #PREP. P0 = critical or high-risk; P1 = important; P2 = routine; P3 = minor. Pn distinguishes audit-generated TODOs from my own. Preserve existing prefixes (or their absence) when editing my existing TODOs; don't relabel my own work as audit-generated. Specify dates in DD MMM YYYY format. ASAP = today. Estimated deadlines end with `?`. Preserve existing deadlines and start dates unless newer evidence justifies a change.
 
-Optional actions: start with today's date and follow @todo.md's expiry rules. Don't invent urgency. #PREP is different: date it by when I need to be ready, not when the idea occurred.
+Optional actions: start with today's date and follow @todo.md's expiry rules. A plain future date is a start date: the TODO stays hidden until that day and its expiry counts from then. Use it for an action that only helps later (after an event, a delivery or a reply), not to dodge expiry. Don't invent urgency. #PREP is different: date it by when I need to be ready, not when the idea occurred.
 
 Keep TODOs brief: outcome, next action, minimal context, and one traceable reference. Write for my future self who has forgotten the context. Lead with the concrete outcome, motivation or question that prompted the TODO. Use intuitive rather than technical language. Include essential background; put execution details in sub-bullets. Preserve decisive constraints and exact wording worth reusing. Sort commitments first, by priority then due date. Prefer fewer, more useful actions.
 
@@ -129,6 +129,7 @@ Never count sampled or inaccessible sources as complete.
 Omit routine commentary, empty blocks, tables, separate metadata and review documents. I'll copy-paste what I want.
 ```
 
+<!-- 19 Dec 2026: Start dates defer optional actions: https://claude.ai/duet?pane=tasks&task=u84c75275ea65a71899d9b334ff62dcfe -->
 <!-- 17 Dec 2026: Reduce misses: https://chatgpt.com/c/6b233f93-62e8-83ec-acb3-affc95fe3bc2 -->
 <!-- 16 Dec 2026: Revise for ChatGPT Instant: https://chatgpt.com/c/6b21dd13-8ec4-83ec-82ed-d0798c8f27ad -->
 <!-- 13 Dec 2026: Add financial events: https://chatgpt.com/c/6b1ea2a2-e1b4-83ec-9d64-dff9b3a16dfb  -->
