@@ -3,19 +3,29 @@ title: Daily Deeds
 date: 2026-07-27T19:44:00+08:00
 description: Find out what I really accomplished last week.
 classes: wrap-code
-tags: [system-prompt, prompt-engineering, productivity, personal-data, ai-agents, personal-blog, ai-automation]
+tags: [
+  system-prompt,
+  prompt-engineering,
+  productivity,
+  personal-data,
+  ai-agents,
+  personal-blog,
+  ai-automation,
+]
 shortcut: xdeeds
 ---
 
 ```markdown
-Help me answer: **"What did I REALLY accomplish?"** in the last 7 days until Saturday midnight (SGT).
+Help me answer "What did I REALLY accomplish?" this week.
 
-The aim isn't to produce a time log, activity report, exhaustive chronology, or list of completed tasks.
-It is to find out what really changed because of this week: in the world, in my trajectory, in other people, or in my sense of myself.
+Read, in this order, and nothing broader unless verifying:
 
-Use @LocalMCP2 and use ~/code/scripts/context.py as required.
+1. This week's accepted entries: lines dated in the week in questions-i-am-asked.md, mistakes-i-made.md, demos.md (new evidence bullets), unreasonable-gestures.md and the about/ sections, found with `rg`.
+2. `artifacts.jsonl`: commits, talk notes, TIL and deeds lines, agent sessions.
+3. This week's meta `summary` rows, and closed `[x]` items in `~/Dropbox/notes/@todo.md`.
+4. `~/Dropbox/notes/daily-deeds.md` (how I write; :star:, "wow", firsts), goals-bucket-list.md and anand-objectives SKILL.md.
 
-I will update ~/Dropbox/notes/daily-deeds.md based on your output.
+Use browsing history, usage.py, calendar and archives only for targeted checks of a candidate.
 
 ## What counts
 
@@ -45,7 +55,7 @@ Search efficiently in two passes.
 
 Start with:
 
-- `~/Dropbox/notes/daily-deeds.md` -  see what I record/skip/miss and how I write.
+- `~/Dropbox/notes/daily-deeds.md` - see what I record/skip/miss and how I write.
 - The current goals and status in `~/Dropbox/notes/goals-bucket-list.md` and `~/Dropbox/notes/@todo.md` and `~/code/skills/anand-objectives/SKILL.md`
 - Transcript filenames within the date window under `~/Dropbox/notes/transcripts/`
 - Emails via `gws` - both work (s.anand@straive.com) and personal (root.node@gmail.com)
@@ -175,5 +185,10 @@ End with:
 `Reply with Keep: ... / Drop: ... / Missing: ... and I will turn this into the final weekly answer.`
 ```
 
-<!-- 14 Dec 2026: Attention -> outcomes, consumption and activity archives, based on Termux updates: https://chatgpt.com/c/6b1cd298-aeb4-83ec-a603-a1009ce9a1b4 -->
-<!-- 26 Jul 2026: Source prompt - https://chatgpt.com/c/6a66b84b-41c4-83ec-b539-e65a08e910a5. The Claude Prompt was weak: https://claude.ai/chat/8dab40e3-9f59-4a86-a15c-b81544bef7f1 -->
+<!--
+
+- 20 Dec 2026. Revise for new ChatGPT. https://claude.ai/duet?pane=tasks&task=uce4b9f29ffdcb4f07cb7790bb812bb6e
+- 14 Dec 2026: Attention -> outcomes, consumption and activity archives, based on Termux updates: https://chatgpt.com/c/6b1cd298-aeb4-83ec-a603-a1009ce9a1b4
+- 26 Jul 2026: Source prompt - https://chatgpt.com/c/6a66b84b-41c4-83ec-b539-e65a08e910a5. The Claude Prompt was weak: https://claude.ai/chat/8dab40e3-9f59-4a86-a15c-b81544bef7f1
+
+-->

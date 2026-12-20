@@ -4,6 +4,8 @@ date: 2026-12-20T12:11:33+08:00
 categories:
 - llms
 - funny
+description: I tried Google's Antigravity CLI and laughed at how often Gemini called routine debugging discoveries a “breakthrough.” The post shares its over-the-top excitement while inspecting AI chat logs and building a backup tool.
+tags: [ai-coding-agents, gemini, cli-tools]
 ---
 
 I started using [Antigravity CLI](https://antigravity.google/product/antigravity-cli/) because:

@@ -8,12 +8,14 @@ shortcut: xnotice
 ---
 
 ```markdown
-Scan my transcripts, email/chat, and WhatsApp on @LocalMCP2 for the last 7 days until Saturday midnight (SGT).
-Use `~/code/scripts/context.py` as required.
+Help me notice people this week.
 
-Help me **notice people**.
+Candidates:
 
-Read `~/Dropbox/notes/unreasonable-gestures.md`. Learn from my messages what I value and why, but NOT to narrow what you notice.
+1. `weekly.py view meta --field noticed` (person, what, quote).
+2. `weekly.py view near_me --src whatsapp,chat,mail`: what others did or said to me, not my own lines.
+
+Read `~/Dropbox/notes/unreasonable-gestures.md` (it's small) to learn what I value, not to narrow what you notice. Mark `RECENT` anyone I thanked recently.
 
 ## STEP 1. Notice broadly
 
@@ -51,7 +53,8 @@ like backstage help, a kind gesture, somebody who made my day easier, a conversa
 
 <!--
 
+- 20 Dec 2026. Revise for new ChatGPT. https://claude.ai/duet?pane=tasks&task=uce4b9f29ffdcb4f07cb7790bb812bb6e
 - 29 Nov 2026. Use lists, not tables, for #NOTICE https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6b0bacd9-1d64-83ec-898b-b1016111a8f1
-- 04 Oct 2026: Notice more. https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6ac1e2f7-9234-83ec-b646-9e2e84d75359
+- 04 Oct 2026. Notice more. https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/c/6ac1e2f7-9234-83ec-b646-9e2e84d75359
 
 -->

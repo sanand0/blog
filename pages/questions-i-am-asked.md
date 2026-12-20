@@ -6,6 +6,41 @@ tags: [llms, ai-agents, verification, education]
 
 Questions people ask me, with names, organizations, and exact dates removed.
 
+## Week ending 20 Dec 2026 {#week-ending-2026-12-20}
+
+- **Question**: When is it worth using the smartest, most expensive AI model? Asked while discussing how I manage my AI usage limits.\
+  **Answer**: Use higher intelligence to improve lower intelligence. I had my smartest model analyze successful conversations with my weakest model and design a workflow where a deterministic program keeps prompting it to execute the next step until done.
+- **Question**: Does everyone need the same training to become an AI builder? Asked after a non-technical HR employee independently built and distributed an application.\
+  **Answer**: No. Some people you don't have to tell anything, some you tell what to get done without telling them how, and some you need to tell how as well.
+- **Question**: What should we measure when benchmarking autonomous agents on real work? Asked while proposing a benchmark giving agents unrestricted task execution without human guidance.\
+  **Answer**: Look for two things: something I thought was not possible is now possible, AND it is useful. Just knowing that an agent completed some arbitrary task doesn't tell us much.
+- **Question**: What changes when agents become capable enough to orchestrate humans? Asked while discussing models that generate ideas and delegate to other models.\
+  **Answer**: Explore both whether the agent can learn to replicate what you do and whether it can give YOU work. Instead of you managing an agent, it comes to you with the ten decisions where your context, intelligence or authority is needed.
+- **Question**: Should an AI-generated presentation be delivered as one narrated video? Asked while discussing avatar-based explanations of weekly innovation updates.\
+  **Answer**: No. Make the content an interactive HTML page with a small video explaining it, so I can jump to whichever portion interests me rather than sit through the whole video.
+- **Question**: How much of an AI demonstration should be aspirational versus immediately usable? Asked while choosing between reliable voice cloning and more ambitious video-generation examples.\
+  **Answer**: Spend 20% of the time showing impressive stuff, and 80% showing what people can do on their own machines today. As the ambitious stuff becomes easier, give that to them too.
+- **Question**: How can multiple personal AI agents collaborate even when my computer is switched off? Asked while demonstrating a shared task system connecting agents from different providers.\
+  **Answer**: Use a hosted shared task queue and the AI providers' own scheduling capabilities. Each agent wakes up periodically, checks if there's work for it, takes it up, does it and submits the result.
+- **Question**: How do I find more ambitious AI problems when most things I can think of are becoming easy? Asked while discussing how rapidly the boundaries of AI capability are moving.\
+  **Answer**: Find people who are harder to satisfy than you. Why am I taking the trouble of inventing hard problems when domain experts already have them?
+- **Question**: What does AI-enabled process re-engineering mean, as opposed to building an AI product? Asked after an AI-generated CAD demonstration failed to meet practical engineering requirements.\
+  **Answer**: I don't want to sell the steam engine; I want to be the person who tells the factory how to reorganize around it. Discover what's becoming easier and therefore which existing practices need to change; if something is still too hard, revisit it in three months.
+- **Question**: Is an agent's plan-check-repair loop the same as a continuous learning loop? Asked while reviewing a methodology for improving accuracy on enterprise data questions.\
+  **Answer**: No. Plan-check-repair happens within each question; outside that is another loop where we look at which questions weren't answered well, why, and what to improve.
+- **Question**: What should we improve next after automating a business report? Asked while reviewing an automatically generated marketing lead report.\
+  **Answer**: Do the reader's work. The report exists to trigger actions; draft the emails or execute the next step rather than just making the report look better.
+- **Question**: Should I develop my own mental model before asking AI to solve a complex problem? Asked while struggling to conceptualize a general-purpose information processing platform.\
+  **Answer**: Having a mental model helps. But why not ask AI to help you build that mental model itself, rather than waiting until you have one?
+- **Question**: How do we distinguish an AI accuracy problem from a missing-data problem? Asked after an enterprise-data benchmark appeared to plateau well below perfect accuracy.\
+  **Answer**: Make it explicit upfront which questions can at all be answered from the dataset.
+- **Question**: How can we make AI meeting copilots useful when their general advice isn't good enough? Asked after a live meeting copilot generated poor suggestions from conversation captions.\
+  **Answer**: Expand the sources and narrow the interventions. Look at meeting objectives, who hasn't spoken and audience attention; give one useful tip rather than competing to provide comprehensive advice.
+- **Question**: How can we gradually move from a manual coordination workflow to an autonomous agent? Asked after demonstrating an HR dashboard supporting background verification coordination.\
+  **Answer**: Start with a daily dry run: these are the emails I'll send, these are the chats and spreadsheet updates I'll make; tell me what to change, and I'll execute if you approve. Automate even the prompting once that works.
+- **Question**: Should we apply our intelligence on top of the wisdom of crowds or feed it into the crowd? Asked after the average student forecast was almost exactly the correct answer.\
+  **Answer**: Feed it into the crowd. In our experiment, applying individual intelligence on top of collective intelligence didn't improve things; consult the crowd before trusting your own intelligence.
+
 ## Week ending 13 Dec 2026 {#week-ending-2026-12-13}
 
 - **Question**: How can leaders spot AI writing, and is it worth doing? Asked for an article on the organizational consequences of AI-generated communication.\

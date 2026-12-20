@@ -4,6 +4,24 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
+## Week ending 20 Dec 2026 {#week-ending-2026-12-20}
+
+- I said **"They were outside Hiroshima and Nagasaki"** when asked about survivors of the atomic bombings.\
+  **Correction**: Many people survived within the cities themselves. Survivors, known as hibakusha, have documented their experiences extensively. [Survivor testimony at the United Nations](https://transcripts.un.org/en/asset/k15/k15w72eejc).\
+  **LOW · FALSE**
+- I said **"I don't need to download the model. It comes with the browser"** while explaining Edge's Prompt API.\
+  **Correction**: Edge manages the model download for us, but an initial download is still required. The model is then shared across websites, subject to hardware, storage and enterprise policy requirements. [Microsoft Prompt API documentation](https://learn.microsoft.com/en-us/microsoft-edge/web-ai/prompt-api).\
+  **MEDIUM · OVERSTATED**
+- I said **"90% of all decisions are emotion and subconscious. Logic then tries to retrofit"** while discussing personal decision-making.\
+  **Correction**: Emotions influence our decisions, and we sometimes rationalize our choices afterward. There is no established percentage of decisions attributable to unconscious or emotional processes. [Research review](https://doi.org/10.1017/S0140525X12003214).\
+  **MEDIUM · UNSUPPORTED**
+- I said **"each becomes its own SVG layer"** while explaining Nano Banana's image decomposition capabilities for packaging design.\
+  **Correction**: Google Flow's Image Extract tool separates an image into up to six transparent PNG layers. Its SVG Editor is a separate tool for generating vector artwork. [Google Flow documentation](https://support.google.com/flow/answer/16729550).\
+  **MEDIUM · FALSE**
+- I said **"WebMCP on the server side"** while explaining how agents interact with web applications, and implied general agent-browser support.\
+  **Correction**: MCP connects agents to external services; WebMCP exposes tools from within a browser tab. WebMCP is still an experimental browser standard, not a universally supported server-side protocol. [Chrome: When to use WebMCP and MCP](https://developer.chrome.com/docs/ai/webmcp/compare-mcp).\
+  **MEDIUM · FALSE**
+
 ## Week ending 13 Dec 2026 {#week-ending-2026-12-13}
 
 - I said **"You have 20 minutes"** while describing the [time-use data journalism exercise](https://files.s-anand.net/pages/time-use-charts/) to journalists.\

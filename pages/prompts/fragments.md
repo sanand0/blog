@@ -383,30 +383,7 @@ Moved to the [expert lens skill](https://github.com/sanand0/skills/blob/main/exp
 
 ## Fact check mistakes I made
 
-<!-- shortcut: xmistakes -->
-```markdown
-Fact-check claims I made in the last 7 days until Saturday midnight (SGT).
-
-Use @LocalMCP2 to scan my transcripts, sent emails, work chats, and WhatsApp.
-Verify questionable claims against current authoritative sources.
-Read `~/Dropbox/notes/mistakes-i-made.md` and skip mistakes already logged.
-
-Exhaustively scan every required source and verify every plausible candidate.
-Return EVERY genuine corrections prioritized by impact.
-Skip opinions, predictions, harmless approximations, and merely debatable claims.
-Ignore claims from bots in my name - e.g. "Daily Gen AI News Update to Chat" chat.
-
-Output prepend-ready rows in exactly as a Markdown code fence in this format, sorted by latest first:
-
-- DD Mon YYYY. #PUBLIC|#PRIVATE #HIGH|#MEDIUM|#LOW #FALSE|#OVERSTATED|#UNSUPPORTED I said **"short identifying claim"** in which context. #FIX What I should say instead. <!-- source: exact filename/source:line -->
-
-Use the date I made the claim. Keep quotes short.
-`#FIX` must state the corrected claim, not just explain the error. Provide evidence links wherever possible and relevant. Prefer primary sources.
-Write #FIX in my conversational style. Use simple words and short sentences. Prefer 1–2 sentences of what I should have said instead. Specifics, examples, evidence links help. Avoid jargon, unnecessary stuff.
-Mark `#PUBLIC` only if the entire visible text is safe to publish. If the text can be safely anonymized and still be informative and useful, do so.
-Mark `#PRIVATE` if it reveals or strongly implies non-public information about a person, client, organization, strategy, ...
-Ensure at least 5 items.
-```
+Movied to ~/code/blog/pages/prompts/mistakes-i-made.md
 
 ## Google Meet captions context
 

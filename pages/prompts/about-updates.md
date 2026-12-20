@@ -7,27 +7,13 @@ tags: [mcp, transcripts, system-prompt, markdown]
 shortcut: xabout
 ---
 
-<!--
-  Paste the About Updates prompt every Sunday at
-  https://chatgpt.com/g/g-p-6a40b2ac3dfc8191b48ad8d978d0e8bf-weekly/project
-
-  Source: https://chatgpt.com/c/6a433c6b-f598-83ec-b83f-97368077fd0b
-  Test run: https://chatgpt.com/c/6a437148-3824-83ec-92a7-3e89c920143a
--->
-
 ```markdown
-For the last 7 days ending Saturday midnight (SGT), share updates to `~/Dropbox/notes/about/*.md` reading from @LocalMCP2 (without modifying files):
+Propose updates to `~/Dropbox/notes/about/*.md` (don't modify files).
 
-- `~/Dropbox/notes/transcripts/**/*.md`
-- `~/Documents/data/s.anand@straive.com/{mail,calendar,chat}.jsonl`
-- `~/Documents/data/root.node@gmail.com/{mail,calendar}.jsonl`
-- `~/Documents/data/whatsapp/*.jsonl`
+Candidates: `weekly.py view meta --field people`, `--field summary` and `--field noticed`, plus `who` on non-meta ledger rows (mail, chat, WhatsApp, calendar). Count each person's meaningful interactions by day and channel. Match names to existing files by name, affiliation and aliases (`ls ~/Dropbox/notes/about/`).
+Deep-read only people who pass triage or are borderline, at their refs.
 
-Inspect `~/Dropbox/notes/about/` files. Try to match each person to an existing file based on name, affiliation, and context.
-
-If no matching file exists: create only if there are 3+ meaningful interactions across days/channels, or 1 exceptionally important interaction likely to guide future dealings, or a there's repeated meaningful interaction outside the week.
-Name the file based on the Person Name and Affiliation (where guessable, else skip). For example: Khushi Kapoor BPB.
-Only for new person files, historically backfill one-time. Search historically, not just 7 days, including in `~/Documents/Mail/ archives`, for that person (aliases, spelling, affiliation, ...) and add dated sections for substantial/future-useful interactions.
+New file only for 3+ meaningful interactions across days or channels, 1 exceptionally important one, or repeated meaningful interaction outside the week. Name it Person Name Affiliation. For a new file only, backfill history with `context.py entity` and `~/Documents/Mail/` archives, adding dated sections for substantial earlier interactions.
 
 Add one `## YYYY-MM-DD - short topic` section for the week, newest near the top after stable profile notes, picking latest date in case of multiple conversations.
 Include: substantial interactions that change how I should understand, work with, follow up with, or remember the person. Strong signals are: decisions, advice, critique, preferences, commitments, asks, opportunities, investments/startups, intros, conflict, personal context relevant to future interaction, repeated collaboration, or a person's distinctive operating style.
@@ -90,3 +76,11 @@ Avoid transcript summaries that belong in project notes. Person notes are for re
 
 </OUTPUT-FORMAT>
 ```
+
+<!--
+
+- 20 Dec 2026: Revise for new ChatGPT. https://claude.ai/duet?pane=tasks&task=uce4b9f29ffdcb4f07cb7790bb812bb6e
+- Source: https://chatgpt.com/c/6a433c6b-f598-83ec-b83f-97368077fd0b
+- Test run: https://chatgpt.com/c/6a437148-3824-83ec-92a7-3e89c920143a
+
+-->
