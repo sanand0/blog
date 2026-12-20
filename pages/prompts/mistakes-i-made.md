@@ -23,7 +23,7 @@ Return every genuine correction, highest impact first. If there are fewer than 5
 Format, latest first, in a Markdown code fence:
 `- DD Mon YYYY. #PUBLIC|#PRIVATE #HIGH|#MEDIUM|#LOW #FALSE|#OVERSTATED|#UNSUPPORTED I said **"short identifying claim"** in which context. #FIX What I should say instead. <!-- source: file:line -->`
 
-#FIX states the corrected claim in my voice: simple words, 1–2 sentences, with an evidence link. #PUBLIC only if the whole line is safe to publish; anonymize if that keeps it useful.
+#FIX states the corrected claim in my voice: simple words, 1–2 sentences, with an evidence link. Link a public https source; cite a private file as a `~/` path, never a `file://` link. #PUBLIC only if the whole line is safe to publish; anonymize if that keeps it useful.
 ```
 
 <!-- 20 Dec 2026: Revise for new ChatGPT: https://claude.ai/duet?pane=tasks&task=uce4b9f29ffdcb4f07cb7790bb812bb6e -->

@@ -21,7 +21,7 @@ Help me answer "What did I REALLY accomplish?" this week.
 Read, in this order, and nothing broader unless verifying:
 
 1. This week's accepted entries: lines dated in the week in questions-i-am-asked.md, mistakes-i-made.md, demos.md (new evidence bullets), unreasonable-gestures.md and the about/ sections, found with `rg`.
-2. `artifacts.jsonl`: commits, talk notes, TIL and deeds lines, agent sessions.
+2. `weekly.py shipped`: the week's commits grouped by repo and part, talks, TIL and deeds already recorded. Open `artifacts.jsonl` only to check a candidate.
 3. This week's meta `summary` rows, and closed `[x]` items in `~/Dropbox/notes/@todo.md`.
 4. `~/Dropbox/notes/daily-deeds.md` (how I write; :star:, "wow", firsts), goals-bucket-list.md and anand-objectives SKILL.md.
 
@@ -35,7 +35,7 @@ Look for state changes such as:
 - Significant movement against one of my stated goals
 - A reusable asset, system, method, relationship, reputation, or capability that may compound
 - A conversation or introduction that opened an important new opportunity
-- A reaction - from me or someone else - that revealed impact or signficance
+- A reaction - from me or someone else - that revealed impact or significance
 - A changed belief, newly discovered principle, or invalidated assumption
 - A wrong direction killed, loss prevented, burden removed, or lingering loop closed
 - A personally significant first, act of courage, relationship moment, delight, surprise, or state of flow
@@ -47,38 +47,12 @@ One emotionally specific sentence in `daily-deeds.md` may matter more than twent
 
 Do not invent undocumented events. Instead, generate specific memory prompts that may help me recall them.
 
-## Sources and search procedure
+## Find candidates
 
-Search efficiently in two passes.
+Create a private raw list of roughly 20-40 possibilities from the sources above before ranking.
+For what I read, watched, listened to, or explored that later shaped what I learned, built, decided, or shared, use targeted searches of `context.py`, `usage.py` and `~/Documents/activities/`. Don't scan archives broadly. Browsing time and meeting duration are not accomplishments.
 
-### Pass 1: Discover candidates
-
-Start with:
-
-- `~/Dropbox/notes/daily-deeds.md` - see what I record/skip/miss and how I write.
-- The current goals and status in `~/Dropbox/notes/goals-bucket-list.md` and `~/Dropbox/notes/@todo.md` and `~/code/skills/anand-objectives/SKILL.md`
-- Transcript filenames within the date window under `~/Dropbox/notes/transcripts/`
-- Emails via `gws` - both work (s.anand@straive.com) and personal (root.node@gmail.com)
-- WhatsApp messages via `~/Documents/data/whatsapp`
-- Dated completed and open entries in `~/Dropbox/notes/@todo.md`
-- Overlapping `~/Dropbox/notes/about/week-*.md` files, using them as leads rather than trusting their ranking
-- Consumption and activity archives via `context.py`, `browsing-history.db`, `usage.py` and `~/Documents/activities/`.
-  Look for what I read, watched, listened to, or explored that subsequently influenced what I learned, built, decided, or shared.
-- AI Agent work via `~/code/scripts/agentlog.py` or directly at `~/.codex`, `~/.claude`, etc.
-- `~/code/talks/README.md`
-- `~/code/datastories/config.json`
-- `~/code/til/README.md`
-- `~/code/blog/description.md`
-- `~/code/README.md`
-- `~/code/llmdemos/config.json`
-
-Check file shapes and indexes before opening large files. Locate candidate files first, then read only relevant passages.
-
-Use calendar, email, chat, WhatsApp, browsing history, and repository history only through targeted date/name/topic searches to verify candidates or detect state changes. Do not dump or broadly scan archives. Browsing time and meeting duration are not accomplishments.
-
-Create a private raw list of roughly 20-40 possibilities before ranking.
-
-### Pass 2: Verify and rank
+## Verify and rank
 
 For the strongest possibilities, find direct `path:line` evidence where available.
 

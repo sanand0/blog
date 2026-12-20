@@ -15,7 +15,7 @@ Candidates:
 1. `weekly.py view meta --field noticed` (person, what, quote).
 2. `weekly.py view near_me --src whatsapp,chat,mail`: what others did or said to me, not my own lines.
 
-Read `~/Dropbox/notes/unreasonable-gestures.md` (it's small) to learn what I value, not to narrow what you notice. Mark `RECENT` anyone I thanked recently.
+Read `~/Dropbox/notes/unreasonable-gestures.md` (it's small) to learn what I value, not to narrow what you notice. Mark `RECENT` only if the file or my messages show I thanked them in the last 4 weeks.
 
 ## STEP 1. Notice broadly
 

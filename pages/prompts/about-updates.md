@@ -29,8 +29,8 @@ Use more when the conversation materially changes how I should understand, work 
 
 Approach:
 
-- Use a retrieval ladder: candidate table first from transcript frontmatter/filenames, existing `about/*.md`, and `transcripts/description.md`; deep-read only candidates that pass triage or are borderline. Keep the normal scan to the 7-day window; only after deciding to create a new dossier, expand transcript retrieval across all history for that person.
-- Do not use raw mention counts to create files. Prior transcript index/title hits and meaningful cross-channel evidence matter more than full-body `rg` hits.
+- Keep the scan to the week. Search all history for a person only after deciding to create their dossier.
+- Do not use raw mention counts to create files. Meaningful cross-channel evidence matters more than full-body `rg` hits.
 - Use null-delimited file handling (`fd -0`, `xargs -0`, etc.) for all file loops because paths contain spaces.
 
 Capture:

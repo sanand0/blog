@@ -13,7 +13,8 @@ Propose new entries for `~/Dropbox/notes/questions-i-am-asked.md`.
 Candidates:
 
 1. `weekly.py view meta --field questions` (asker, question, answer, quote).
-2. `weekly.py view qa` rows that no meta item covers, including mail, chat and WhatsApp.
+2. `weekly.py view qa --src mail,chat,whatsapp`: replies to questions outside meetings.
+3. `weekly.py view qa --src transcript`, one transcript (`ctx`) at a time: pairs the meta items missed. The meta field catches only about 70-80% of the questions I keep, so don't skip this.
 
 Open the transcript around each quote to get why the question was asked and my full answer.
 
@@ -23,6 +24,8 @@ Dedup: for each candidate, `rg -i` 2–3 distinctive words in the file and compa
 
 Format, one per line, latest first, in a Markdown code fence:
 `- DD Mon YYYY. Name (Org): #PUBLIC|#PRIVATE Question? Asked while [what problem, demo, disagreement or decision prompted it, 5–20 words]. #ANS Answer. <!-- source: file:line -->`
+
+Cite `~/path:line` or `~/path:start-end`. For several places, repeat the full path: `~/a.jsonl:61; ~/a.jsonl:42`.
 
 - #ANS: answer first ("Yes", "No", "Start minimally"), 1–2 sentences, my blunt asset/workflow/verification voice. A rough real answer beats a polished generic one.
 - #PUBLIC only if question + answer are safe to publish without name, org and date. When in doubt, #PRIVATE. Don't generalize private context to make it public.
