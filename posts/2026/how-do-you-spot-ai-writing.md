@@ -3,6 +3,8 @@ title: How do you spot AI writing
 date: 2026-12-17T22:11:20+08:00
 categories:
   - llms
+description: I shared how I spot AI writing, why AI summaries can flatten unusual details, and ways to check their work. At Straive, I'm exploring how agents can help teams build useful solutions faster.
+tags: [llm-evaluation, fact-checking, ai-agents]
 ---
 
 <!-- Media request 2026-12-10 Forbes: "https://chatgpt.com/c/6b195979-95b4-83ec-875d-71abac44025c -->

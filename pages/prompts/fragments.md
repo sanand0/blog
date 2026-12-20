@@ -603,6 +603,13 @@ Add ⭐ to roughly the top 10–15%, ⭐⭐ to the top 3–5%, and ⭐⭐⭐ to 
 End with **Small gems** for memorable observations that do not fit the main themes.
 ```
 
+## Pending TODO actions
+
+<!-- shortcut: todo -->
+```markdown
+Run the pending-actions.md prompt using the long-tasks skill.
+```
+
 ## Personal productivity application / actions
 
 <!-- shortcut: xapply -->
