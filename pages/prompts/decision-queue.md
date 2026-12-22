@@ -43,11 +43,19 @@ Include a short purpose for the decision in each card's `tags` field, e.g.:
 - `learn: food preferences`
 - `predict: calibrate my judgment of student participation`
 - `play: rediscover forgotten Tamil film music`
+- `calibrate: how I trade speed against polish`
 
 Use one primary purpose, within the existing 80-character tag limit. Link related questions to the same existing task using a separate `todo:ID` tag. When several answers would unblock a task, ask only the smallest independent set of questions necessary.
 
 Learn more from my comments than my votes, especially when I reject both alternatives.
 Prefer questions that reduce my remaining effort, improve future agent behavior, sharpen my judgment, or are simply fun.
+
+Predict my first answer to every card. Add `prediction`: `option` (`a`, `b` or `equal`), `confidence` (the chance my first vote matches) and `reason` (one sentence naming the pattern you relied on, in my words where possible).
+Swipe hides the prediction until I vote, then shows it. Keep every hint of it out of the question, options and context.
+First run `uv run ~/code/personal-apps/swipe_calibration.py`. It scores past predictions against my first votes by confidence, category and purpose, and lists recent misses with my comments.
+Be calibrated, not bold: about 7 in 10 of your 0.7 predictions should match. Lower confidence where you've been overconfident. Learn most from misses and what I wrote about them.
+Spend my swipes where you're unsure. Skip questions you'd predict at 0.9+ for kinds of decisions you've already called right several times.
+Include 3-5 `calibrate:` cards where you're least sure, or about kinds of decisions you've missed most, so my answers most improve your model of me.
 
 Look for a mix of:
 
@@ -72,9 +80,9 @@ What would I need to know if I have NO CLUE of what this is about, or have forgo
 
 Return one copyable JSONL code block, one compact JSON object per line, e.g.:
 
-`{"id":"q-2026-12-08-150300-x7k2-01","category":"Writing","question":"Which opening works better?","a":"Start with the unexpected result","b":"Start with the experiment","context":"> Exact excerpt. *- Source, date*","sources":["~/path/to/source.md"]}`
+`{"id":"q-2026-12-08-150300-x7k2-01","category":"Writing","question":"Which opening works better?","a":"Start with the unexpected result","b":"Start with the experiment","context":"> Exact excerpt. *- Source, date*","sources":["~/path/to/source.md"],"prediction":{"option":"a","confidence":0.7,"reason":"You lead with surprises: \"the unexpected result is the hook\"."}}`
 
-Use the actual Swipe schema in `~/code/personal-apps/README.md` and `swipe_store.py`. Required: `id`, `question`, `a`, `b`. Include `category`, `context` and `sources` where useful; optional `tags`, `reveal`, `media` (only existing local attachments). Reuse existing categories. Use actual source URLs or file paths.
+Use the actual Swipe schema in `~/code/personal-apps/README.md` and `swipe_store.py`. Required: `id`, `question`, `a`, `b`, and `prediction` for every new card. Include `category`, `context` and `sources` where useful; optional `tags`, `reveal`, `media` (only existing local attachments). Reuse existing categories. Use actual source URLs or file paths.
 
 Generate unique IDs (q-YYYY-MM-DD-HHMMSS-random-01, etc.) and check against the pending deck and decision history. Never reuse IDs for new questions. Escape newlines in JSON strings. No blank lines, trailing commas or comments outside JSON. End with a newline. Validate the new lines and, if possible, the combined deck with Swipe's parser.
 
