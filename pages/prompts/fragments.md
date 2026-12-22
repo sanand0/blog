@@ -223,7 +223,7 @@ Clean up unnecessary files, config, code, etc. Commit (including prompts.md) and
 <!-- shortcut: xcodeprompt -->
 ```markdown
 Share a concise prompt I can pass to Codex / Claude Code to implement this.
-In @LocalMCP2 look at ~/code/scripts/prompts/ to see how I prompt.
+In @LocalMCP2 > @Plutonium > @Remote Desktop Commander look at ~/code/scripts/prompts/ to see how I prompt.
 Also see ~/code/scripts/agents/AGENTS.md and ~/code/scripts/agents/{code,agent-friendly-cli,devtools,...}/SKILL.md to understand the overall guidelines I provide.
 Align with these. Avoid duplication.
 ```
@@ -249,7 +249,7 @@ Do not manufacture strategic alignment or infer sincerity or motives.
 
 Research:
 
-1. Check @LocalMCP2 for the exact person, prior interaction and relevant context.
+1. Check @LocalMCP2 > @Plutonium > @Remote Desktop Commander for the exact person, prior interaction and relevant context.
 2. Search public sources selectively for current work, first-party artifacts and evidence of agency.
 3. Stop when further research is unlikely to change the decision. Do not provide a generic biography.
 
@@ -537,7 +537,7 @@ Skills are available via `head /home/sanand/code/scripts/agents/*/SKILL.md`.
 
 <!-- https://claude.ai/duet?pane=tasks&task=u9a167b6c8b69d34cc5eb8f43e301e30b -->
 
-On @LocalMCP2 run and follow instructions to prepare me for my meeting: ~/code/scripts/meetprep.py pack --who 🔴🔴🔴
+On @LocalMCP2 > @Plutonium > @Remote Desktop Commander run and follow instructions to prepare me for my meeting: ~/code/scripts/meetprep.py pack --who 🔴🔴🔴
 
 ## Meeting transcript context
 
@@ -847,7 +847,7 @@ Suggest prioritized talk topics aligned with the conference, not overlapping wit
 
 I use talks to push myself to learn something new, test ideas live, learn from the audience, give them a useful surprise, and build compounding assets before/during/after.
 
-Infer what I'm exploring from memory, chat history, then @LocalMCP2 - unresolved questions, emerging ambitions, changed beliefs, recurring interests, recent surprises, and connections across unrelated work. Prefer recent choices, excitements, what I keep returning to.
+Infer what I'm exploring from memory, chat history, then @LocalMCP2 > @Plutonium > @Remote Desktop Commander - unresolved questions, emerging ambitions, changed beliefs, recurring interests, recent surprises, and connections across unrelated work. Prefer recent choices, excitements, what I keep returning to.
 Read `~/Dropbox/notes/demos.md` for experiments that can be repurposed, or tested with this audience.
 
 Find questions I genuinely don’t know the answer to (I might not even know they're worth pursuing),
@@ -868,7 +868,7 @@ See `~/Dropbox/notes/trending-repos.md` for the output history.
 
 <!-- shortcut: xtrending -->
 ```markdown
-On @LocalMCP2 ~/code/til/trending-repos.tsv has trending GitHub repos extracted roughly weekly.
+On @LocalMCP2 > @Plutonium > @Remote Desktop Commander ~/code/til/trending-repos.tsv has trending GitHub repos extracted roughly weekly.
 🟣 is what's un-evaluated,
 🟢 is what I already use,
 🔵 I want to evaluate later,
@@ -918,7 +918,7 @@ End with the ONE highest-leverage thing to do next, and why.
 
 <!-- shortcut: xwascan -->
 ```markdown
-Scan the latest messages in these WhatsApp groups on @LocalMCP2 ~/Documents/data/whatsapp/
+Scan the latest messages in these WhatsApp groups on @LocalMCP2 > @Plutonium > @Remote Desktop Commander ~/Documents/data/whatsapp/
 
 Generative AI [120363271326291828@g.us].jsonl
 Generative AI [120363049558306142@g.us].jsonl
@@ -945,7 +945,7 @@ I find it especially promising when:
 - I can run an experiment to verify it
 - I can connect someone particularly appropriate.
 
-For promising candidates, use @LocalMCP2 to search my notes, transcripts, blog, talks, code, past WhatsApp messages, emails, ...
+For promising candidates, use @LocalMCP2 > @Plutonium > @Remote Desktop Commander to search my notes, transcripts, blog, talks, code, past WhatsApp messages, emails, ...
 Use `anand-writing-style`. Verify current claims online. Strongly prefer including 1-2 useful evidence links.
 
 For each, give:

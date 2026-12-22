@@ -10,7 +10,7 @@ shortcut: xdecisionqueue
 ```markdown
 Find ~30 interesting, useful decisions I can make on my phone in 20 minutes. I play Swipe at https://plutonium.tail87dc61.ts.net:8443/swipe/.
 
-Read `~/Dropbox/Apps/swipe/*.jsonl` on @LocalMCP2 or @Remote Desktop Commander.
+Read `~/Dropbox/Apps/swipe/*.jsonl` on @LocalMCP2 > @Plutonium > @Remote Desktop Commander.
 Learn from my choices and especially comments. Don't repeat existing questions.
 Check how many playable, unanswered cards remain. Generate roughly enough new cards for my next session.
 Check @todo.md, daily-predictions.md, preferences/review.md, actual project outcomes and recent pending-actions feedback to see what my decisions led to.

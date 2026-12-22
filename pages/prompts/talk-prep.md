@@ -33,7 +33,7 @@ Research the audience beyond generic personas fail and demographics using:
 
 Research my work that will be relevant to the audience:
 
-- Read @LocalMCP2 for my blog, TIL, talks, workshops, transcripts, notes, email/chat, code, ...
+- Read @LocalMCP2 > @Plutonium > @Remote Desktop Commander for my blog, TIL, talks, workshops, transcripts, notes, email/chat, code, ...
 - Run a broad pass to discover themes I've explored over the last year or so. Filter for relevance. Then deep-dive into the most relevant ones.
 - Ideate/brainstorm on what to cover. Drop weak ones, follow any new ideas that emerge, and share options.
 

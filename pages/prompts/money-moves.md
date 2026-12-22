@@ -10,7 +10,7 @@ shortcut: xmoney
 ```markdown
 Review my finances and suggest the highest-impact, lowest-effort money moves.
 
-Use @LocalMCP2 and relevant skills: possibility-scan, anand-objectives, blind-spot, expert-lens, ideation-protocol, verification-gate, ...
+Use @LocalMCP2 > @Plutonium > @Remote Desktop Commander and relevant skills: possibility-scan, anand-objectives, blind-spot, expert-lens, ideation-protocol, verification-gate, ...
 
 Help me use money better. Include opportunities to spend MORE.
 

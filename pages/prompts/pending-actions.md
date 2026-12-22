@@ -10,7 +10,7 @@ shortcut: xtodo
 ```markdown
 Find commitments I might otherwise forget, and actions worth taking based on my decisions.
 
-Use @LocalMCP2 and if that fails, use @Remote Desktop Commander. Read `~/Dropbox/notes/@todo.md` and its rules first.
+Use the first that works: @LocalMCP2 > @Plutonium > @Remote Desktop Commander. Read `~/Dropbox/notes/@todo.md` and its rules first.
 Each task has at most one date:
 `DD MMM YYYY.` is a start date (hidden until then),
 `On DD MMM YYYY.` a reminder,
@@ -29,7 +29,7 @@ Work in order: inventory → extract → reconcile → draft → verify.
 Keep a compact internal list of source locator, owner, intended outcome and disposition (insert, edit, close, skip, already covered, delegated, no action or unresolved).
 Finish discovery before drafting. Never return this list.
 
-**Collect from ~/code/scripts on LocalMCP2.**
+**Collect from ~/code/scripts.**
 
 - Run `uv run pending-actions.py summarize` before scanning transcripts. It wraps `uv run summarize.py transcript` without --force. Check exit and status counts, report failures and continue with existing files. Don't print individual skips.
 - Run `uv run pending-actions.py inventory --after EVENT_ID` with the previous successful Swipe checkpoint. Use --since ISO_DATE for an older audit and --deep for a requested deep scan. Sundays expand automatically. If only file:line is known verify the event and recover its ID. If unavailable omit --after and backfill with --since to the first relevant event. Never silently advance past gaps.

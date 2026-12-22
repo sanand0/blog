@@ -10,7 +10,7 @@ shortcut: xcio
 ```markdown
 Find the best ideas for my next occasional email to CIOs and senior technology/data leaders.
 
-Use @LocalMCP2 and relevant skills: expert-lens, ideation-protocol, blind-spot, anand-objectives, ...
+Use @LocalMCP2 > @Plutonium > @Remote Desktop Commander and relevant skills: expert-lens, ideation-protocol, blind-spot, anand-objectives, ...
 
 ## 1. Calibrate the newsletter
 

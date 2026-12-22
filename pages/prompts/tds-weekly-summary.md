@@ -10,7 +10,7 @@ shortcut: xtds
 ```markdown
 Analyze TDS student discussions for the most recently completed Wednesday–Tuesday week (IST).
 
-Use @LocalMCP2 to read:
+Use @LocalMCP2 > @Plutonium > @Remote Desktop Commander to read:
 
 - Discourse: Refresh `~/code/exam/dumps/discourse-YYYY.md` using `~/code/exam/dumps/update_discourse.py` with credentials from `~/code/exam/.env`.
 - WhatsApp: `~/Documents/data/whatsapp/TDS _ Sept 2026 [120363430988346355@g.us].jsonl` and/or `wacli`
