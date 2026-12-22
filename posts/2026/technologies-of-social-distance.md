@@ -3,6 +3,8 @@ title: Technologies of Social Distance
 date: 2026-12-21T15:59:45+08:00
 categories:
 - links
+description: I trace how everyday technologies, from fireplaces to AI companions, have made it easier to avoid social contact. Agents may widen that distance online, though technology can also help bring people together.
+tags: [technology, ai-agents]
 ---
 
 This panel from [xkcd: Internet Friends](https://xkcd.com/3338/):

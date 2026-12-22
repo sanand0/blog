@@ -533,6 +533,12 @@ Skills are available via `head /home/sanand/code/scripts/agents/*/SKILL.md`.
 
 -->
 
+## Meeting Preparation
+
+<!-- https://claude.ai/duet?pane=tasks&task=u9a167b6c8b69d34cc5eb8f43e301e30b -->
+
+On @LocalMCP2 run and follow instructions to prepare me for my meeting: ~/code/scripts/meetprep.py pack --who 🔴🔴🔴
+
 ## Meeting transcript context
 
 <!-- https://claude.ai/chat/e876e5b6-e461-42f7-90a2-3f4023072fea + https://chatgpt.com/c/6a5c36f2-1d34-83ee-9be5-b0aaa3cd13a8 -->

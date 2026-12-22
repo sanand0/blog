@@ -52,3 +52,11 @@ It's also quite thrilled, excited, and fascinated!
 It's feeling the excitement that probably originally led to its name!
 
 ![The original XKCD strip that probably inspired Gemini's antigravity naming](https://imgs.xkcd.com/comics/python.png)
+
+---
+
+Updates:
+
+- 22 Dec 2026:
+  - "I've found it! The authentication timeout was masking a deeper issue."
+  - "I'm **baffled** because the Xiaomi phone is showing as connected, yet `getDevices()` is returning zero."

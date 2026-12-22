@@ -198,6 +198,10 @@ proposals:
     sources:
       posts/2026/calvin-957-in-scrabble.md:
         content_hash: f5e94ff61b42c08bd7a51691f310f562b492829a1bee7b1eb88d1b9a5bf5c282
+  social-isolation:
+    sources:
+      posts/2026/technologies-of-social-distance.md:
+        content_hash: cf693ad7d3d539d18e76ae6203053ebdc5f16b3ffeabb782537cd26c713a8411
   startup-postmortems:
     sources:
       posts/2026/learnings-from-building-babbage-insight.md:
