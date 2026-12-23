@@ -173,35 +173,11 @@ Based on my browsing history below, summarize what I did, grouping into logical 
 Ask me questions for whatever's unclear.
 ```
 
-## Half-life fact check
+## CDP on Edge Browser at localhost:9222
 
-<!--- https://chatgpt.com/c/6a577f6d-7c98-83ee-b6ae-a7f13369caf1 -->
-
-<!-- shortcut: xhalf -->
+<!-- shortcut: cdp -->
 ```markdown
-Review the notes below. Output only claims needing #ForNow (likely to change within months) or #Wrong (false, unsupported, or incorrect) tags, quoting the shortest identifying fragment.
-Skip claims that already have a #ForNow or #Wrong tag - or this is clearly implied by the context.
-For each #Wrong add a ≤6-word reason and correct obvious errors; omit everything else.
-
-Note: Stable things are likely governed by slow variables (regulation, cognitive limits, expertise pipelines, culture, infrastructure, coordination, fixed supply) or durable things (science, human nature).
-#ForNow things are true now but technology, fashion, geopolitics, popular opinions, etc. change quickly.
-```
-
-Older version:
-
-<!-- https://claude.ai/chat/e7d1e20f-b7b7-4e1a-9cd8-d6b40be16079 -->
-
-<!-- shortcut: xhalfold -->
-```markdown
-Research and categorize each claim's accuracy half-life with a concise (2-6, max 10 word) reason and next review time (if required) added inline. Categorize as:
-
-- ⚪ True: fact, not a claim requiring half life.
-- ⚫ No: insufficient evidence, unproven, or incorrect. Review now.
-- 🔴 Fluid: true now but can change quickly. Review in a few months.
-- 🟡 Stable: governed by a slow variable (regulation, cognitive limits, expertise pipelines, culture, infrastructure, coordination, fixed supply). Review in a few years.
-- 🟢 Durable: rests on science or human nature. Review not required.
-
-e.g. (⚪), (⚫ ... reason ...), (🔴 Model & methods change rapidly. Review Oct 2026), (🟡 ... reason. Review in 2027) (🟢 ... reason...)
+Feel free to use my logged in Edge browser via CDP on localhost:9222. Use devtools skill, prefer background browsing.
 ```
 
 ## Claude Code Chunk / Fragment data story
@@ -418,6 +394,37 @@ Style:
 ```
 
 <!-- Evaluated on GPT 5.5 High - 17 Jun 2026. https://chatgpt.com/c/6a32b2d0-6a3c-83e8-ab4c-334bfe093759 -->
+
+## Half-life fact check
+
+<!--- https://chatgpt.com/c/6a577f6d-7c98-83ee-b6ae-a7f13369caf1 -->
+
+<!-- shortcut: xhalf -->
+```markdown
+Review the notes below. Output only claims needing #ForNow (likely to change within months) or #Wrong (false, unsupported, or incorrect) tags, quoting the shortest identifying fragment.
+Skip claims that already have a #ForNow or #Wrong tag - or this is clearly implied by the context.
+For each #Wrong add a ≤6-word reason and correct obvious errors; omit everything else.
+
+Note: Stable things are likely governed by slow variables (regulation, cognitive limits, expertise pipelines, culture, infrastructure, coordination, fixed supply) or durable things (science, human nature).
+#ForNow things are true now but technology, fashion, geopolitics, popular opinions, etc. change quickly.
+```
+
+Older version:
+
+<!-- https://claude.ai/chat/e7d1e20f-b7b7-4e1a-9cd8-d6b40be16079 -->
+
+<!-- shortcut: xhalfold -->
+```markdown
+Research and categorize each claim's accuracy half-life with a concise (2-6, max 10 word) reason and next review time (if required) added inline. Categorize as:
+
+- ⚪ True: fact, not a claim requiring half life.
+- ⚫ No: insufficient evidence, unproven, or incorrect. Review now.
+- 🔴 Fluid: true now but can change quickly. Review in a few months.
+- 🟡 Stable: governed by a slow variable (regulation, cognitive limits, expertise pipelines, culture, infrastructure, coordination, fixed supply). Review in a few years.
+- 🟢 Durable: rests on science or human nature. Review not required.
+
+e.g. (⚪), (⚫ ... reason ...), (🔴 Model & methods change rapidly. Review Oct 2026), (🟡 ... reason. Review in 2027) (🟢 ... reason...)
+```
 
 ## Hotel preference
 

@@ -146,6 +146,10 @@ proposals:
     sources:
       posts/2026/singing-a-vote-of-thanks.md:
         content_hash: dd0f746ffc923abd4676dabeb4a6497b05cae46d9d3d0a8b4e37ea2716d31497
+  negotiation:
+    sources:
+      posts/2026/how-students-split-marks.md:
+        content_hash: f05a593330e7e7cc84d5c3ab07b149a3aded736ac97da0a4f657110bfbfb3104
   offline-ai:
     sources:
       posts/2026/ai-on-flights.md:
