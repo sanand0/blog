@@ -14,7 +14,7 @@ Read `~/Dropbox/Apps/swipe/*.jsonl` on @LocalMCP2 > @Plutonium > @Remote Desktop
 Learn from my choices and especially comments. Don't repeat existing questions.
 Check how many playable, unanswered cards remain. Generate roughly enough new cards for my next session.
 Check @todo.md, daily-predictions.md, preferences/review.md, actual project outcomes and recent pending-actions feedback to see what my decisions led to.
-Learn from what I pasted, rewrote or rejected, especially feedback about repetitive, confusing or uninteresting questions.
+Learn from what I answered, skipped, commented on, edited or removed from earlier decks, especially feedback about repetitive, confusing or uninteresting questions.
 Include follow-up cards only if they resolve meaningful remaining uncertainty, or new evidence or completed work makes another decision useful. Consider follow-up suggestions from pending-actions.
 
 Read `~/Dropbox/Apps/swipe/deferred.md` and follow its rules. For each open review whose trigger has occurred, check the actual outcome first.
@@ -78,7 +78,7 @@ Explain context the quotes miss.
 What would I need to know if I have NO CLUE of what this is about, or have forgotten?
 (For a factual guess, put the answer and explanation in `reveal`, not in the context.)
 
-Return one copyable JSONL code block, one compact JSON object per line, e.g.:
+Write each new card as one compact JSON object per line, e.g.:
 
 `{"id":"q-2026-12-08-150300-x7k2-01","category":"Writing","question":"Which opening works better?","a":"Start with the unexpected result","b":"Start with the experiment","context":"> Exact excerpt. *- Source, date*","sources":["~/path/to/source.md"],"prediction":{"option":"a","confidence":0.7,"reason":"You lead with surprises: \"the unexpected result is the hook\"."}}`
 
@@ -88,7 +88,17 @@ Generate unique IDs (q-YYYY-MM-DD-HHMMSS-random-01, etc.) and check against the 
 
 Interleave categories. Put the most interesting decisions first. Fewer good questions are better than 30 mediocre ones.
 
-If any deferred review should be added, closed or retired, follow the JSONL with ONE Markdown block of `deferred.md` edits: new lines for Open, and closed or retired lines to move to Closed. Nothing else.
+**Apply changes** to these two files only, and don't act on any decisions:
 
-Read-only. Don't edit the queue or deferred.md, or act on any decisions. I'll paste what I want myself.
+1. `~/Dropbox/Apps/swipe/pending.jsonl`: append the new cards after the existing lines, keeping existing lines byte for byte.
+2. `~/Dropbox/Apps/swipe/deferred.md`: add Open lines; move closed or retired lines to Closed.
+
+How to write:
+
+- Before changing a file, copy it alongside as `FILE.bak-decision-queue-YYYYMMDD-HHMMSS`. Keep the newest three such backups per file and delete older ones.
+- For pending.jsonl, re-read it just before writing, write existing plus new lines to a temporary sibling, validate that whole file with Swipe's parser (`parse_deck` in `swipe_store.py`), then atomically replace the original. If it changed since you read it, start the write again from the new version.
+- For deferred.md, re-read it just before each change and make small exact replacements (edit_block), never a whole-file rewrite.
+- Afterwards, diff each file against its backup and confirm only the intended lines changed. If a write went wrong, restore the backup and report it.
+
+End with a short report: how many cards you added and how many playable cards are now unanswered, the 3 most interesting new questions, the `calibrate:` cards and why you're unsure about them, what the calibration script showed, deferred reviews added, closed or retired, and backup paths.
 ```
