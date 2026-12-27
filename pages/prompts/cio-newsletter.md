@@ -44,7 +44,8 @@ Prioritize:
 - `~/code/talks/README.md` and linked talks;
 - `~/code/blog/description.md` and targeted posts;
 - `~/code/til/README.md`;
-- `~/code/llmdemos/config.json`;
+- `~/code/innovation-team/demos/*.md` - "What we learned" and "Limits", only if I tested or shaped it;
+- `~/code/aibuilders/notes/*.md` - only ideas I raised or tested;
 - `~/code/llmevals/README.md`;
 - email or chat only when it supplies a firsthand incident, reaction, decision, result, or failure.
 
@@ -91,4 +92,5 @@ Then provide:
 Do not draft the newsletter. Be concise, skeptical, and specific. Never invent a result or imply external approval.
 ```
 
+- 25 Dec 2026: Replace llmdemos with the Innovation Team and AI Builders notes. [Claude](https://claude.ai/duet?pane=tasks&task=ub51f8c2be6fc8e77c8766c6be5058d54)
 - 27 Jul 2026: Created. [ChatGPT](https://chatgpt.com/c/6a6725d0-00a8-83ec-be3b-573764e9e2c6)

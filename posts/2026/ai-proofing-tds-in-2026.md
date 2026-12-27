@@ -4,6 +4,8 @@ date: 2026-12-27T15:24:00+05:30
 categories:
 - education
 - llms
+description: I describe how I adapt IITM's Tools in Data Science course for students using AI, with exams that teach agent management, verification, collaboration, creativity, and learning. Practice sessions were linked to higher exam scores.
+tags: [ai-in-education, tools-in-data-science, ai-agents, verification]
 ---
 
 My [Tools in Data Science course](https://tds.s-anand.net/) at [IITM](https://study.iitm.ac.in/ds/course_pages/BSSE2002.html) aims to teach even when students can use AI and collaborate.

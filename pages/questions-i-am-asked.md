@@ -6,6 +6,51 @@ tags: [llms, ai-agents, verification, education]
 
 Questions people ask me, with names, organizations, and exact dates removed.
 
+## Week ending 27 Dec 2026 {#week-ending-2026-12-27}
+
+- **Question**: What should we ask an autonomous agent to explore if we give it hours of unsupervised execution time? Asked while designing experiments with long-running agents in sandbox environments.\
+  **Answer**: If you're an expert in an area, let it discover something new that you can evaluate in seconds—Tamil film songs, for me. Otherwise, construct a benchmark first; let the agent decide how to improve against it.
+- **Question**: How detailed should AI skills be as models get smarter? Asked after observing that additional instructions sometimes hurt the performance of stronger models.\
+  **Answer**: Invest effort in a skill if it does something important that models cannot do today. If it needs ongoing maintenance, keep it small and let others improve it.
+- **Question**: How do we distribute AI workflows across teams using different tools and operating systems? Asked while considering how marketing could reuse the innovation team's work without replicating its setup.\
+  **Answer**: Let people work however they want, but publish the results in a shared folder in a decent format, ideally Markdown. Distribute a small skill pointing to the material—not copies of it—so access follows the end user's permissions.
+- **Question**: How can developers get better at presenting what their agents have built? Asked after his explanation of an interactive demonstration was less clear than the demonstration itself.\
+  **Answer**: You don't necessarily need to be the person who explains your creation; let it explain itself. If you must present, ask the agent what to show, say and click in 30 seconds, and practice that.
+- **Question**: How do you run an innovation team that continually explores emerging AI capabilities? Asked after attending a meeting where team members demonstrated unrelated new AI experiments.\
+  **Answer**: Their brief is "Amaze me." Every day, I either connect them to someone, ask them to apply it in another context, or ask them to park and document it; the last sentence is always, "Show me something new tomorrow."
+- **Question**: Should we scale innovation or scale innovations? Asked while discussing resistance to getting everyone in a large organization to innovate.\
+  **Answer**: Try the latter. A few people making small changes that catch on might be both easier and more effective than getting everybody to innovate.
+- **Question**: Do people need to understand a methodology before adopting it? Asked while discussing resistance to adopting an unfamiliar innovation methodology.\
+  **Answer**: Not anymore. Earlier, a human had to absorb the methodology; now the agent applies it and the human picks or approves the outcome.
+- **Question**: How do we evaluate whether an AI workflow really works with a small model? Asked while designing an assessment where students could use frontier models to circumvent constraints.\
+  **Answer**: Own the execution environment. Otherwise, they'll just run the dataset through Claude; use a time-limited VM and delegate setting it up to agents.
+- **Question**: What do we do when domain experts haven't provided the promised test data? Asked while waiting for sample papers to benchmark a reference verification workflow.\
+  **Answer**: Don't wait. Give the agent the meeting transcript, tell it the samples won't arrive for two weeks, ask it to find the best alternative sources and assemble a corpus, and proceed.
+- **Question**: How will junior developers gain code-review expertise if agents write all the code? Asked after learning that I had largely stopped writing or closely reading code myself.\
+  **Answer**: Arguably, we'll develop that experience faster. Where I used to review a pull request every two or three days, I can now review one every two or three minutes, judging the size and nature of the changes.
+- **Question**: How should we think about hardware innovation when AI makes software so easy to build? Asked while discussing the limitations of controlling televisions and other consumer devices with agents.\
+  **Answer**: Stop thinking of a TV as a TV; think of it as a server with a screen, processor and network connection whose software is malleable. We may be limited by hardware, but we're also limited by our imagination—and the latter is more in our control.
+- **Question**: What makes a problem resistant to being solved entirely by an AI agent? Asked while designing assessments that frontier coding agents could not simply solve in one shot.\
+  **Answer**: Three possibilities: something the agent does not know, something it cannot access, or something it is not smart enough to do. All three boundaries are moving, so don't expect the same question to remain agent-resistant indefinitely.
+- **Question**: When should a salesperson involve the innovation team? Asked while understanding how innovation could support client conversations without being part of delivery.\
+  **Answer**: Two situations: when a client asks for something that looks impossible, or when you want to show them something they didn't even know was possible.
+- **Question**: How do we automate the decisions people make after reading an AI-generated report? Asked after marketing automated its trackers but managers still analyzed them and decided what to do.\
+  **Answer**: Log every decision you make based on the tracker for five or six iterations. Give those examples to an agent and say, "Why should I have to sit and read and do this? You do it."
+- **Question**: How do we ensure automatically recorded meeting action items actually get followed up? Asked after automating action-item capture but discovering that many items remained unaddressed.\
+  **Answer**: Run a separate loop daily: read the tracker, emails and chats, and update each action's status and next steps. Refine the prompt over a few days rather than treating action-item capture as the end of the workflow.
+- **Question**: How do we scale AI-based quality checklists across an organization? Asked while extending a brand-content reviewer to maintain consistency across multiple brands.\
+  **Answer**: Automatically scan new material, score it against the checklist and email the relevant people about issues. Your job is to maintain the checklist and the flow, not run every review; it should work even when you're on leave.
+- **Question**: How do we make AI-generated marketing graphics editable without regenerating the entire image? Asked while exploring how to change logos and colors in generated advertisements.\
+  **Answer**: Tell the agent to create an HTML image rather than a static image.
+- **Question**: What does voice-based AI interaction enable for people who already know how to use coding agents? Asked after observing that screen-aware voice agents seemed primarily useful to nontechnical users.\
+  **Answer**: Some things are easier to point at and say than to type, especially while collaborating and reviewing an agent's work on a shared screen. The modality changes the workflow; a television could become a useful computing device.
+- **Question**: How do you pick which technologies to adopt? Asked while comparing analytical databases and their respective strengths.\
+  **Answer**: Minimize friction. A tool that runs on any OS, any cloud, or even in a browser with one click, and whose commands you can guess without reading the documentation, is incredibly powerful.
+- **Question**: How should we present an AI solution's technology stack to a CIO? Asked while reviewing the architecture and technology slides of a sales presentation.\
+  **Answer**: The CIO wants to know whether it works on THEIR stack, not yours. Show a matrix of technology ecosystems versus features, including what works and what's still work in progress.
+- **Question**: How do we demonstrate that one agentic architecture is more deterministic and traceable than another? Asked while evaluating how to demonstrate repeatability of AI-generated analytical answers.\
+  **Answer**: Ask each system the same question repeatedly and measure what percentage of answers match its most common answer. Make every experimental input, output and ideally the actual executed code inspectable.
+
 ## Week ending 20 Dec 2026 {#week-ending-2026-12-20}
 
 - **Question**: When is it worth using the smartest, most expensive AI model? Asked while discussing how I manage my AI usage limits.\
@@ -433,8 +478,6 @@ Questions people ask me, with names, organizations, and exact dates removed.
 
 - **Question**: How do I safely let an agent modify my files when it could get things wrong?\
   **Answer**: Make backups and let it work on a copy. Try it five or ten times; once it repeatedly earns your trust, gradually remove the safety net.
-- **Question**: When should I turn an ad-hoc agent workflow into automation?\
-  **Answer**: If I run it once every two months, I don't mind the agent writing the code again. If it's every two weeks or two days, save the script and automate it.
 - **Question**: When should I turn an ad-hoc agent workflow into automation?\
   **Answer**: If I run it once every two months, I don't mind the agent writing the code again. If it's every two weeks or two days, save the script and automate it.
 - **Question**: How do we decide which agents to train when client problems keep changing?\
@@ -1125,8 +1168,6 @@ Questions people ask me, with names, organizations, and exact dates removed.
   **Answer**: Yes. Source links are not enough. Include quotes behind the claims for fast verification.
 - **Question**: How deterministic is a financial agent for executive use?\
   **Answer**: Code is deterministic. Output and interpretations still need validation. I'd keep the UI light and focus on verification.
-- **Question**: For financial analysis and report writing, which AI tool is better - Gemini, ChatGPT, Claude, or Copilot?\
-  **Answer**: This month: Claude beats ChatGPT beats Gemini. Next month, it may change. Use paid frontier models. Compare outputs regularly.
 - **Question**: Our client says any AI use requires permission. What do we do?\
   **Answer**: Start where it's easiest: new work - with no incumbent or competition, public data, secondary research. Prove value. THEN ask for permission.
 - **Question**: If we give AI all the input, can it create a 50-60% ready sell-side or buy-side research report?\
@@ -1155,8 +1196,6 @@ Questions people ask me, with names, organizations, and exact dates removed.
   **Answer**: Generate a common board pack for everyone, then let individuals drill down privately. Standardize the baseline, but don't limit curiosity.
 - **Question**: After AI generates an HTML or PowerPoint answer, can users continue the conversation?\
   **Answer**: Yes. The report is not the end; it's just a by-product.
-- **Question**: Why don't we train a custom model with all our knowledge already inside it?\
-  **Answer**: Don't. Custom training is costly and slow. Save your knowledge in SKILL.md, databases, folders, custom code... that's cheaper and faster.
 
 ## Week ending 10 May 2026 {#week-ending-2026-05-10}
 

@@ -4,6 +4,54 @@ description: What I got wrong, and what I should say instead. This excludes opin
 tags: [fact-checks, corrections]
 ---
 
+## Week ending 27 Dec 2026 {#week-ending-2026-12-27}
+
+- I said **"practically every conference room TV can be controlled in a similar fashion"** after a demonstration of wireless Android TV control.\
+  **Correction**: Android TVs are one opportunity. Samsung TVs run [Tizen](https://developer.samsung.com/smarttv/develop/faq/specifications-and-feature-support.html), and LG TVs run [webOS](https://webostv.developer.lge.com/faq/general-what-webos-tv). We need to establish what each platform allows before generalizing.\
+  **MEDIUM · OVERSTATED**
+- I said **"MotherDuck or DuckDB, which ended up getting acquired by Amazon"** while discussing emerging analytics platforms.\
+  **Correction**: Amazon acquired DuckLabs, the company employing DuckDB's core developers. MotherDuck is a separate company, and DuckDB's intellectual property remains with the nonprofit DuckDB Foundation. [DuckDB FAQ](https://duckdb.org/faq).\
+  **MEDIUM · FALSE**
+- I said DuckDB was **"faster than ClickHouse"** while comparing analytical databases.\
+  **Correction**: DuckDB beats ClickHouse on some benchmarks, particularly in-memory analytics, but not universally. For example, ClickHouse's [SQL Mandelbrot benchmark](https://presentations.clickhouse.com/2026-release-26.7/) reports 518 ms versus DuckDB's 1,954 ms. Benchmark the workload before choosing.\
+  **MEDIUM · OVERSTATED**
+- I said **"Installation will require a wire"** while discussing deploying an APK to an Android phone.\
+  **Correction**: Android 11 onwards supports installing and debugging apps wirelessly via ADB, without an initial USB connection. [Android documentation](https://developer.android.com/studio/run/device).\
+  **MEDIUM · FALSE**
+- I said **"That is something that Google Flow definitely does"** while advising participants to automate recording action items in spreadsheets.\
+  **Correction**: The tool is [Google Workspace Studio](https://workspace.google.com/studio/), formerly Workspace Flows. Google Flow is a separate AI filmmaking tool.\
+  **LOW · FALSE**
+- I said **"starts up Windows within WebAssembly ... the entire ecosystem can be ported"** while demonstrating wasmr.\
+  **Correction**: wasmr runs Windows applications using Boxedwine, an x86 emulator, and Wine, a Windows compatibility layer, rather than running Windows itself. Not every Windows application is compatible. [wasmr architecture](https://github.com/amanetize/wasmr).\
+  **MEDIUM · OVERSTATED**
+- I said **"you take a geometric mean of those, that gets far closer to correct"** while recommending token probabilities as confidence estimates.\
+  **Correction**: Our experiment found first-token logprobs better at prioritizing reviews, not necessarily at estimating correctness probabilities: raw Brier scores were 0.148 for logprobs versus 0.119 for stated confidence (lower is better). We did not establish that geometrically averaging probabilities across multiple tokens improves calibration. [Our experiment](https://sanand0.github.io/llmevals/confidence-calibration/).\
+  **HIGH · OVERSTATED**
+- I said **"More than 2/3 of this group was not able to set up an agent"** while interpreting the GA6 Night Chart results.\
+  **Correction**: Of 728 students, 493 scored zero, including 19 who saved a report link. This shows a large gap in successful unattended execution, but doesn't establish whether students couldn't schedule agents, chose not to attempt the question, or encountered other failures. Evidence: `~/code/tds-network-games/.private/ga6-grading/final/ga6-q2-night-chart.tsv`.\
+  **HIGH · OVERSTATED**
+- I said **"28% correlation"** between students' ad and animation preferences.\
+  **Correction**: The correlation of 0.28 was between ads and posters. The ad-animation correlation was almost exactly zero (-0.003). Evidence: `~/code/tds-network-games/.private/ga6-grading/ga6-creation-analysis.json`.\
+  **MEDIUM · FALSE**
+- I said **"Cost, or number of tokens, makes no difference to preference"** while interpreting the GA6 animation results.\
+  **Correction**: The observed rank correlation between generation cost and preference was just 0.053. Spending more wasn't a useful predictor of preference in this experiment, but that doesn't establish that additional spending has no causal effect. Evidence: `~/code/tds-network-games/.private/ga6-grading/ga6-creation-analysis.json`.\
+  **MEDIUM · OVERSTATED**
+- I said **"zero position bias"** based on the GA6 peer review votes.\
+  **Correction**: Across 11,765 decisive votes, 49.7% favored the left entry. There is little evidence of aggregate directional bias, but individual biases, random clicking, and opposing preferences could still produce an even split. Evidence: `~/code/tds-network-games/.private/ga6-grading/d1/cards-export.json`.\
+  **MEDIUM · OVERSTATED**
+- I said **"96% of the 627 groups that submitted"** agreed on how to split their marks.\
+  **Correction**: There were 627 students across 215 groups. Of these, 603 students in 201 groups agreed on a valid split: 96.2% of students and 93.5% of groups. Evidence: `~/code/tds-network-games/.private/ga6-grading/final/p2-split-the-marks.tsv`.\
+  **MEDIUM · FALSE**
+- I said **"Chat wasn't metered, but now is"** in The Excitement of Antigravity.\
+  **Correction**: Higher-reasoning ChatGPT conversations now share my Codex usage allowance. Instant text chats, including web searches and Python execution, remain unlimited subject to abuse safeguards. [OpenAI documentation](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).\
+  **MEDIUM · OVERSTATED**
+- I said **"DolphinGemma is an embedding model"** in Things I Learned.\
+  **Correction**: DolphinGemma is a 400-million-parameter generative audio language model trained to predict subsequent dolphin sounds, not a dedicated embedding model. [Google's announcement](https://blog.google/innovation-and-ai/products/dolphingemma/).\
+  **LOW · FALSE**
+- I said **"reliably auto-allows every command"** in Things I Learned, describing Antigravity's permission settings.\
+  **Correction**: The setting automatically approved many commands, but I found exceptions where dynamically generated commands still triggered permission prompts. Evidence: `~/Dropbox/notes/transcripts/2026-12-21 TDS Course Ideation.md:284`.\
+  **LOW · OVERSTATED**
+
 ## Week ending 20 Dec 2026 {#week-ending-2026-12-20}
 
 - I said **"They were outside Hiroshima and Nagasaki"** when asked about survivors of the atomic bombings.\

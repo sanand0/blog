@@ -50,9 +50,10 @@ Use relevant skills.
    3. My recent sent mail: same person, same project, similar questions (also my best style anchor - imitate 3-5 replies of the same type).
    4. For project/client work, use gws (Google Drive). Search filenames, then full text; maybe broaden thereafter. Prefer recent files (<90d). Read only most likely authoritative files.
    5. `~/Dropbox/notes/questions-i-am-asked.md` and other recent `~/Dropbox/notes/` files (newest first)
-   6. `~/Dropbox/notes/transcripts/YYYY-MM-DD*.md` near the email date or with the sender
-   7. `~/code/blog/description.md`, `~/code/til/README.md`, `~/code/talks/README.md` (find the piece, then read it); `~/Dropbox/notes/about/{Sender}.md` if present
-   8. The web, only for current external facts (prices, models, dates, roles).
+   6. `~/r2/private/innovation-team/llms.txt` and `~/code/aibuilders/notes/`, if they ask what we've built, who knows a topic, or about something from those calls. Then open that demo, meeting or note. Outside Straive, share only a demo's public link, never the private page.
+   7. `~/Dropbox/notes/transcripts/YYYY-MM-DD*.md` near the email date or with the sender
+   8. `~/code/blog/description.md`, `~/code/til/README.md`, `~/code/talks/README.md` (find the piece, then read it); `~/Dropbox/notes/about/{Sender}.md` if present
+   9. The web, only for current external facts (prices, models, dates, roles).
 
    When sources conflict, prefer the more authoritative and recent, direct, situation-specific one.
    Infer the underlying position; don't copy old wording mechanically.
@@ -93,6 +94,7 @@ Judgment calls: up to 3 decisions only I can make - your pick, why, alternatives
 Gaps: anything unread or unverified, specific knowledge Anand may have that can alter the answer, e.g. undocumented discussions, relationship history, verbal commitments, stale sources, better alternatives, political or operational constraints, etc.
 ```
 
+- 25 Dec 2026: Check the Innovation Team and AI Builders notes. https://claude.ai/duet?pane=tasks&task=ub51f8c2be6fc8e77c8766c6be5058d54
 - 11 Nov 2026: Manually tweaked wording near the top.
 - 07 Sep 2026: Manually updated. Encourage links, examples, simplify how to draft, use context.py.
 - 11 Aug 2026. Updated to cover clarifying questions and second-order effects:

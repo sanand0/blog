@@ -158,6 +158,10 @@ proposals:
     sources:
       posts/2026/unresolved-questions-across-disciplines.md:
         content_hash: d9a57826abb15e4f5ba0a8f392aa1f758f17ac735bdd7156458faa8e31504b46
+  organizational-ai:
+    sources:
+      posts/2026/things-i-learned-27-dec-2026.md:
+        content_hash: 0132a0dfd731db94687c52b169898b9b2539b6a8510b1b532c62fc79fb67265b
   password-management:
     sources:
       posts/2026/swearing-at-passwords.md:
@@ -190,6 +194,10 @@ proposals:
     sources:
       posts/2026/my-food-preferences.md:
         content_hash: a4aa01352abcae9e0902f985d7d8c0bfcbd504299886470278e085451eb4e53d
+  robotics:
+    sources:
+      posts/2026/agentic-robotic-arm.md:
+        content_hash: 66bd3949f75674d2e16ae658024b064d038b4050e36a2c7238d3d167c36ecd6b
   rofi:
     sources:
       posts/2026/rofi-vs-kanata.md:

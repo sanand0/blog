@@ -53,7 +53,7 @@ tags:
   chatgpt:
     description: Posts about chatgpt.
     aliases: []
-    count: 56
+    count: 58
   web-history:
     description: Posts about web history.
     aliases:
@@ -97,7 +97,7 @@ tags:
     description: Posts about education.
     aliases:
     - education analytics
-    count: 42
+    count: 43
   mumbai:
     description: Posts about mumbai.
     aliases: []
@@ -129,7 +129,7 @@ tags:
   ai-agents:
     description: Posts about AI agents.
     aliases: []
-    count: 93
+    count: 96
   claude:
     description: Posts about claude.
     aliases: []
@@ -137,7 +137,7 @@ tags:
   claude-code:
     description: Posts about claude code.
     aliases: []
-    count: 31
+    count: 32
   intellectual-property:
     description: Posts about intellectual property.
     aliases: []
@@ -1055,7 +1055,7 @@ tags:
     description: Posts about tools in data science.
     aliases:
     - data tools
-    count: 8
+    count: 9
   translation:
     description: Posts about translation.
     aliases:
@@ -1290,7 +1290,7 @@ tags:
   ai-in-education:
     description: Posts about AI in education.
     aliases: []
-    count: 25
+    count: 26
   analytics:
     description: Posts about analytics.
     aliases: []
@@ -1383,7 +1383,7 @@ tags:
     description: Posts about experiments.
     aliases:
     - experiment
-    count: 18
+    count: 19
   fbi:
     description: Posts about fbi.
     aliases: []
@@ -1603,7 +1603,7 @@ tags:
   verification:
     description: Posts about verification.
     aliases: []
-    count: 12
+    count: 13
   video-compression:
     description: Posts about video compression.
     aliases: []
@@ -1627,7 +1627,7 @@ tags:
   ai-coding-agents:
     description: Posts about AI coding agents.
     aliases: []
-    count: 30
+    count: 31
   altavista:
     description: Posts about altavista.
     aliases: []
@@ -2232,7 +2232,7 @@ tags:
     aliases:
     - agent workflows
     - agentic workflow
-    count: 11
+    count: 12
   agents:
     description: Posts about agents.
     aliases: []
@@ -2399,7 +2399,7 @@ tags:
     description: Posts about course design.
     aliases:
     - house design
-    count: 5
+    count: 6
   cricket:
     description: Posts about cricket.
     aliases: []
@@ -4673,7 +4673,7 @@ tags:
   technology:
     description: Posts about technology.
     aliases: []
-    count: 9
+    count: 10
   television:
     description: Posts about television.
     aliases: []

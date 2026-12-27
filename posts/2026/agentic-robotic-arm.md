@@ -3,6 +3,8 @@ title: Agentic Robotic Arm
 date: 2026-12-23T21:40:35+08:00
 categories:
 - llms
+description: I used Gemini and Claude Code to connect a LewanSoul xArm 1S to my laptop and get it moving. While I was out, the arm danced, did aerobics, and picked up my cycle light on camera.
+tags: [ai-coding-agents, claude-code]
 ---
 
 I bought a [LewanSoul Robot Arm](https://www.amazon.sg/dp/B0CHY63V9P) in May - for this year's ["Build a robot" goal](https://www.s-anand.net/blog/my-year-in-2025/).
