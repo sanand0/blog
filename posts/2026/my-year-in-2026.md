@@ -71,7 +71,7 @@ Here's **why**, in ways I can _feel_, but may not mean much to you.
 4. **Unlearn 12 things**. Revise my learning about important things, intentionally.
 5. **100 student project impacts**. Because they _can_, and if it doesn't help the real world, what's the point?
 6. **Publish a research paper**. Might as well, before it becomes trivial.
-7. **12 new superpowers**. [Change _any_ software](https://www.s-anand.net/blog/adding-composer-to-vlc-playlist/). [Build mobile apps](https://tools.s-anand.net/music/). [Clone me on email](https://www.s-anand.net/blog/an-email-interface-to-ai/). [Make a robot dance](/home/sanand/code/blog/posts/2026/agentic-robotic-arm.md). What now?
+7. **12 new superpowers**. [Change _any_ software](https://www.s-anand.net/blog/adding-composer-to-vlc-playlist/). [Build mobile apps](https://tools.s-anand.net/music/). [Clone me on email](https://www.s-anand.net/blog/an-email-interface-to-ai/). [Make a robot dance](https://www.s-anand.net/blog/agentic-robotic-arm/). What now?
 8. **Auto-research**. Can it work while I sleep? Do something useful? Find something new?
 9. **A useful robot**. Make physical AI meaningful, not just easy.
 10. **Direct a movie**. Long-term ambition. To make someone laugh, cry, or think.
