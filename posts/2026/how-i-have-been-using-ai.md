@@ -4,6 +4,8 @@ date: 2026-12-29T20:29:27+05:30
 categories:
 - llms
 - how-i-do-things
+description: I shared nine practical ways I use AI in everyday life, from finding a tax ruling that saved me Rs 14 lakhs to making a birthday sandwich cake for my daughter.
+tags: [productivity, llms, verification]
 ---
 
 Business Today wanted a forward-looking story on how AI can simplify everyday life - practical ways the common person can best use AI. About 200 words. This is what I shared.

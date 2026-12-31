@@ -20,6 +20,10 @@ proposals:
     sources:
       posts/2026/finding-old-friends-with-gemini.md:
         content_hash: 7f54f4473f7d951b7b65c7694da52107ba77081dd42c7485a1c1a53a986c9498
+  ai-use-cases:
+    sources:
+      posts/2026/how-i-have-been-using-ai.md:
+        content_hash: 823cb145addb427dbfe1c8be179885a04dc7f2cc117b72ef21fc6d418628b9a6
   ambiversion:
     sources:
       pages/notes/extrovert-or-introvert.md:

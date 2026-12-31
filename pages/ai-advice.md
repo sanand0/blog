@@ -18,6 +18,7 @@ Here's AI advice I generally give people.
 - If it's easy, anyone can do it. _Struggle_ differentiates, creating value. AI SHIFTS where that struggle is.
 - Delegate _blindly_ what AI does well (if it doesn't hurt others). Use saved time to learn required skills.
 
+<!-- 29 Dec 2026: Downgraded accountability, since Prachi convinced me that agents could learn this. Added influence -->
 <!-- 19 Nov 2026: Added self-awareness based on https://sidu.in/essays/after-ai-there-is-no-average.html -->
 <!-- 29 Sep 2026: Added ambition; updated ownership/agency to include exploring and pushing boundaries with curiosity -->
 <!-- 15 Oct 2026: Karpathy's AI-gap HN thread - added gyms, who pays when skills erode, reputation, physical-world skills - https://claude.ai/chat/ec4d1185-b285-41f6-b1c3-8eb44448c52a +  -->
@@ -26,9 +27,7 @@ Here's AI advice I generally give people.
 Critical skills AI might never learn or be allowed to.
 
 - **Relationship skills.** Empathy, bonding, trust, etc. Humans are wired to value humans.
-- **Accountability.** Giving a commitment, standing behind it, managing the risk that involves. Regulation & social norms reduce AI encroachment.
-  - **Caution.** Sensing the blast radius of a decision _at scale_. What's the acceptable risk we can take?
-  - **Reversibility**: What parts can't we undo and what's the impact?
+- **Influence.** Persuasion, authority, charisma, connections, ... the ability to change communities and systems to your vision.
 - **Governance.** Values. Ethics. What _should_ we do? How do we decide? How do we make it happen? Who/what represents or decides for us?
 - **Scepticism.** Detecting false confidence, especially for new ways in which AI can fail.
 - **Noticing.** Spotting important, interesting, risky, ... stuff before anyone asks for it.
@@ -42,6 +41,9 @@ Growing skills that AI might not learn easily.
 
 - **Management.** Shift from doing the work yourself to managing "teams" of AI agents and interns to handle execution. Learn problem breakdown, team organization, etc.
   - Sequencing: Evals first? Clean data first? Infra first? Reversibility first?
+- **Accountability.** Giving a commitment, standing behind it, managing the risk that involves. Regulation & social norms reduce AI encroachment.
+  - **Caution.** Sensing the blast radius of a decision _at scale_. What's the acceptable risk we can take?
+  - **Reversibility**: What parts can't we undo and what's the impact?
 - **Ambition.** Defining audacious, inspiring goals. Things hard for agents to execute, need humans following a leader / vision.
 - **Initiative.** Agency. Proactively seeking problems, making decisions no one asked for, exploring and pushing boundaries with curiosity, getting things done, and continuously improving. AI may not be allowed to practice this freely.
 - **Problem selection.** Learn to quickly discover what's useful for yourself and others. AI can select and test fast, but can't tell _who_ cares.

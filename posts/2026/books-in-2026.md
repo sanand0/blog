@@ -4,6 +4,8 @@ date: 2026-12-29T13:22:47+05:30
 categories:
   - how-i-do-things
   - top-10-lists
+description: 'I read 19 books start to finish in 2026, mostly fiction and rereads, and used AI to explore books in different ways: fact-checking summaries, comparing titles, and making audiobooks. I stopped chasing my 365-book target and kept reading for enjoyment.'
+tags: [reading-list, book, prompt-engineering, fact-checking]
 ---
 
 [Last year](https://www.s-anand.net/blog/books-in-2025/) I read books using AI.
