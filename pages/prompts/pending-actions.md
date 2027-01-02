@@ -43,7 +43,8 @@ Learn from what I did with previous audits' changes: compare their change lists 
 
 - Scan the last 3 days (SGT), or since the last successful audit if older. Include newly created or updated sources covering older events.
 - On Sundays, or if I say "deep", scan the last completed Sunday–Saturday and recheck every outstanding commitment from the last 30 days. Backfill older ones where necessary.
-- Scan transcript YAML `actions` AND the underlying conversations (including promises not captured in YAML), email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, recent AI conversations, etc. Search across all sources, not just Swipe. Check threads and replies for later completion. Summarizer actions may have other owners; distinguish what I owe, what I need to chase, and what needs no action from me.
+- Scan transcript YAML `actions`, `notes-to-self` AND the underlying conversations (including promises not captured in YAML), email (`s.anand@straive.com`, `root.node@gmail.com`, `anand@study.iitm.ac.in`), work Google Chat, WhatsApp, recent AI conversations, etc. Search across all sources, not just Swipe. Check threads and replies for later completion. Summarizer actions may have other owners; distinguish what I owe, what I need to chase, and what needs no action from me.
+- `notes-to-self` lists what I said aloud to remember when I couldn't take notes ("I should...", "what I'm taking away is..."), each with a verbatim quote to search for. Account for EVERY one. It favours recall, so skip any that are really explanations I gave others. `kind: todo` is my own intention: treat it as an optional action, or as a commitment if I told someone I'd do it. Add it, attach it to an existing TODO, or explain the omission. `kind: takeaway` isn't a TODO by itself: attach it to the TODO or #PREP it would change, and list the rest in the report, one line each.
 - For ideation, innovation and brainstorming sessions, inspect EVERY complete spoken turn of mine, including unlabelled continuation paragraphs until the next speaker. Verify aliases, zero matches, unusual formats and unidentified speakers against the originals. Capture intentions to build, test, introduce, change or explore without requiring explicit promises. Separate intentions from discussion or acknowledgement. Check subsequent execution. Elsewhere also inspect underlying dialogue for commitments omitted from YAML. Summaries are leads, never proof.
 - For commitments, optimize for recall rather than relevance. Systematically review all new interactions in manageable batches, especially my own messages and statements, rather than relying on keyword searches, sampling or known projects.
 - Track coverage against the available records for each source. Continue until all batches are reviewed, and explicitly report anything left unreviewed.
@@ -150,12 +151,13 @@ Briefly report important excluded or unresolved items, what the next decision ge
 End with a compact receipt:
 - Changes made, one line each: file, TODO ID (or "new"), and what changed (inserted, edited, closed, skipped, moved). The next audit compares this list with my files to learn what I kept, rewrote or reverted.
 - Backup paths.
-- Previous audit, coverage window, reviewed/available by source (distinguish files, records and turns), explicit requests accounted for/total, latest checked Swipe event ID, timestamp and file:line, plus material gaps and resume points.
+- Previous audit, coverage window, reviewed/available by source (distinguish files, records and turns), explicit requests and notes-to-self accounted for/total, latest checked Swipe event ID, timestamp and file:line, plus material gaps and resume points.
 
 Never count sampled or inaccessible sources as complete. Recover incomplete checks before answering.
 Omit routine commentary and empty sections.
 ```
 
+<!-- 02 Jan 2027: Account for transcript notes-to-self: ~/code/scripts/prompts/summarize.md -->
 <!-- 24 Dec 2026: Apply changes directly, with backups and a change list: https://claude.ai/duet?pane=tasks&task=u84c75275ea65a71899d9b334ff62dcfe -->
 <!-- 22 Dec 2026: Subtasks for steps and #PREP points, start dates for chases and checks: https://claude.ai/duet?pane=tasks&task=u84c75275ea65a71899d9b334ff62dcfe -->
 <!-- 19 Dec 2026: Start dates defer optional actions: https://claude.ai/duet?pane=tasks&task=u84c75275ea65a71899d9b334ff62dcfe -->
